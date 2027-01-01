@@ -36,7 +36,7 @@
     },
     {
       "id": 3,
-      "discovery": "Storage: SQLite reads and searches 4-5x faster than JSON, writes slower",
+      "discovery": "Storage: SQLite reads 4x and searches 2-2.5x faster than JSON, writes slower",
       "impact": "Experimental backend option"
     },
     {
