@@ -25,7 +25,7 @@ Memories fade quickly without review. The Red Queen Protocol solves this with fo
 - **Evaluator** — Scores accuracy, identifies gaps
 - **Evolver** — Strengthens weak memories with better imagery
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. These came from memories with a similar name. A separate name check now warns about them: in a second test it cut false answers from 18 of 60 to 0 of 60.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. These came from memories with a similar name. A separate name check now warns about them: when the AI was given one wrong memory, it cut false answers from 18 of 60 to 0 of 60. In 8 real recalls with the whole palace at hand, the AI made no such mistake even without the check.
 
 ## Installation
 
@@ -273,7 +273,7 @@ Display:
 
 Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the insight that constant adversarial testing is required just to maintain knowledge—without it, memories decay and hallucinations creep in.
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. These came from memories with a similar name. A separate name check now warns about them: in a second test it cut false answers from 18 of 60 to 0 of 60.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. These came from memories with a similar name. A separate name check now warns about them: when the AI was given one wrong memory, it cut false answers from 18 of 60 to 0 of 60. In 8 real recalls with the whole palace at hand, the AI made no such mistake even without the check.
 
 Four specialized agents continuously challenge and strengthen memories:
 

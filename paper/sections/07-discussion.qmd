@@ -6,7 +6,7 @@ The saving in text is real when the alternative is to load every memory. That wa
 
 The index is the main cost. Each step has to load a list, and that list grows with the palace. A root index that names only domains, not memories, would load less.
 
-Verification tokens are cheap, since the check is a text search. What they show is narrow: whether an answer quotes a memory. In our test they caught none of 36 false answers, because each quoted the token of the wrong memory it was built on. Comparing the name in the memory with the name in the question was more useful: with that warning, the same two models gave no false answers in a second test.
+Verification tokens are cheap, since the check is a text search. What they show is narrow: whether an answer quotes a memory. In our test they caught none of 36 false answers, because each quoted the token of the wrong memory it was built on. Comparing the name in the memory with the name in the question was more useful: with that warning, the same two models gave no false answers in a second test. In full recalls of a small palace they made no such mistakes even without it.
 
 SMASHIN SCOPE images come from memory techniques for people. We have not tested whether they help a model find or use a memory.
 

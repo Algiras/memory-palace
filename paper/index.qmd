@@ -13,7 +13,8 @@ abstract: |
   reviews weak memories need by 35%. In 300 answers from two
   models, a missing phrase always meant that no memory was loaded, but the check caught none of the
   36 false answers, which all quoted the memory of a similar name. A warning about similar names cut such answers
-  from 18 of 60 to 0 of 60 in a second test. No user study has been done. This version replaces one from February 2026 that
+  from 18 of 60 to 0 of 60 when the model saw only that memory, but in 8 full recalls of a small
+  palace such answers did not occur even without it. No user study has been done. This version replaces one from February 2026 that
   contained figures without evidence.
 ---
 
