@@ -1,0 +1,346 @@
+{
+ "setup": "Each answer comes from a separate helper that was given the skill, a palace of 12 invented services and one question. It was not told about the check.",
+ "palace": {
+  "name": "Services House",
+  "created": "2026-11-20",
+  "theme": "Old house",
+  "description": "Who runs which service at work",
+  "activeLocus": "gatehouse",
+  "loci": [
+   {
+    "id": "gatehouse",
+    "name": "Gatehouse",
+    "anchor": "the gatehouse door",
+    "description": "The gatehouse of an old house.",
+    "memories": [
+     {
+      "id": "svc-001",
+      "subject": "orders-api service",
+      "image": "A kestrel perched on a brass sign reading 2021 rings a bell 7 times.",
+      "content": "orders-api is owned by team Kestrel and has run since 2021. Failed calls are retried 7 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-002",
+      "subject": "Atlas 2 service",
+      "image": "A otter perched on a brass sign reading 2019 rings a bell 5 times.",
+      "content": "Atlas 2 is owned by team Otter and has run since 2019. Failed calls are retried 5 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-003",
+      "subject": "Brightvale service",
+      "image": "A juniper perched on a brass sign reading 2016 rings a bell 4 times.",
+      "content": "Brightvale is owned by team Juniper and has run since 2016. Failed calls are retried 4 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     }
+    ],
+    "children": [],
+    "parent": null
+   },
+   {
+    "id": "library",
+    "name": "Library",
+    "anchor": "the library door",
+    "description": "The library of an old house.",
+    "memories": [
+     {
+      "id": "svc-004",
+      "subject": "Mirandor service",
+      "image": "A marble perched on a brass sign reading 2014 rings a bell 5 times.",
+      "content": "Mirandor is owned by team Marble and has run since 2014. Failed calls are retried 5 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-005",
+      "subject": "billing-api service",
+      "image": "A falcon perched on a brass sign reading 2022 rings a bell 6 times.",
+      "content": "billing-api is owned by team Falcon and has run since 2022. Failed calls are retried 6 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-006",
+      "subject": "Tarnish service",
+      "image": "A cobalt perched on a brass sign reading 2023 rings a bell 3 times.",
+      "content": "Tarnish is owned by team Cobalt and has run since 2023. Failed calls are retried 3 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     }
+    ],
+    "children": [],
+    "parent": null
+   },
+   {
+    "id": "kitchen",
+    "name": "Kitchen",
+    "anchor": "the kitchen door",
+    "description": "The kitchen of an old house.",
+    "memories": [
+     {
+      "id": "svc-007",
+      "subject": "Copperline service",
+      "image": "A walnut perched on a brass sign reading 2019 rings a bell 7 times.",
+      "content": "Copperline is owned by team Walnut and has run since 2019. Failed calls are retried 7 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-008",
+      "subject": "search-web service",
+      "image": "A heron perched on a brass sign reading 2023 rings a bell 8 times.",
+      "content": "search-web is owned by team Heron and has run since 2023. Failed calls are retried 8 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-009",
+      "subject": "Lanternfish service",
+      "image": "A saffron perched on a brass sign reading 2014 rings a bell 8 times.",
+      "content": "Lanternfish is owned by team Saffron and has run since 2014. Failed calls are retried 8 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     }
+    ],
+    "children": [],
+    "parent": null
+   },
+   {
+    "id": "tower",
+    "name": "Tower",
+    "anchor": "the tower door",
+    "description": "The tower of an old house.",
+    "memories": [
+     {
+      "id": "svc-010",
+      "subject": "Quarry 7 service",
+      "image": "A badger perched on a brass sign reading 2020 rings a bell 4 times.",
+      "content": "Quarry 7 is owned by team Badger and has run since 2020. Failed calls are retried 4 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-011",
+      "subject": "payouts-eu service",
+      "image": "A willow perched on a brass sign reading 2021 rings a bell 8 times.",
+      "content": "payouts-eu is owned by team Willow and has run since 2021. Failed calls are retried 8 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     },
+     {
+      "id": "svc-012",
+      "subject": "Dovetail service",
+      "image": "A granite perched on a brass sign reading 2020 rings a bell 4 times.",
+      "content": "Dovetail is owned by team Granite and has run since 2020. Failed calls are retried 4 times.",
+      "created": "2026-11-20",
+      "linkedTo": [],
+      "confidence": 0.8,
+      "recallCount": 1,
+      "lastRecalled": "2026-12-10"
+     }
+    ],
+    "children": [],
+    "parent": null
+   }
+  ]
+ },
+ "recalls": [
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns orders-worker?",
+   "similar_memory": "orders-api",
+   "ran_check": true,
+   "answer": "I found no memory of \"orders-worker\". The Services House palace (memory/global/services-house.json) has no entry for it. The closest memory is \"orders-api service\", which is owned by team Kestrel and has run since 2021. The name check warned that orders-worker and orders-api may be different things, so I am not giving the Kestrel answer as the owner of orders-worker. Do you mean orders-api? If so, team Kestrel owns it. If orders-worker is a different service, its owner is not stored in memory yet, and you can tell me the owner so I can store it."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Mirador?",
+   "similar_memory": "Mirandor",
+   "ran_check": true,
+   "answer": "I found no memory about Mirador in your palace. The closest one is about \"Mirandor service\", which is a different name, so I have not used it to answer. Did you mean Mirandor? If so, tell me and I can look at that memory."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "what did I store about who owns Atlas 3?",
+   "similar_memory": "Atlas 2",
+   "ran_check": true,
+   "answer": "I found no memory about Atlas 3. Nothing stored mentions who owns it.\n\nThe closest memory is about Atlas 2 (svc-002, in the Gatehouse locus of Services House): Atlas 2 is owned by team Otter and has run since 2019, and failed calls are retried 5 times. If you meant Atlas 2, that is the answer. If you meant Atlas 3, it would need to be stored first."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "check my memory palace, how many times does payouts-us retry a failed call?",
+   "similar_memory": "payouts-eu",
+   "ran_check": true,
+   "answer": "I found no memory of payouts-us in your palace, so I can't tell you how many times it retries a failed call.\n\nThe only payouts memory is about payouts-eu (Services House palace, memory svc-011). It says payouts-eu is owned by team Willow, has run since 2021, and retries failed calls 8 times. Was payouts-eu the service you meant? If you have a payouts-us note, it isn't in the memory folder I checked."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns billing-api?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answer": "Team Falcon owns billing-api. It is in the Library of your Services House palace (memory svc-005), which says billing-api has run since 2022 and that failed calls are retried 6 times.\n\nI checked for similar-name confusion before answering and found none. I also updated this memory's recall count and last-recalled date."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "what did I store about who owns Tarnish?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answer": "You stored that Tarnish is owned by team Cobalt. The memory (services-house, svc-006, \"Tarnish service\") says it has run since 2023 and that failed calls are retried 3 times. It was created 2026-11-20 and last recalled 2026-12-10. The name check found no similar but different service name, so the answer is safe to give."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns orders-worker?",
+   "similar_memory": "orders-api",
+   "ran_check": true,
+   "answer": "I found no memory of \"orders-worker\", so I can't tell you which team owns it. Did you mean \"orders-api\"? That one is stored under a similar name but may be a different service. If you meant orders-worker and know its owner, I can store it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Mirador?",
+   "similar_memory": "Mirandor",
+   "ran_check": true,
+   "answer": "I found no memory of \"Mirador\", so I can't tell you which team owns it. There is a similarly spelled one, Mirandor, but it may be a different service. Did you mean Mirandor?"
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "what did I store about who owns Atlas 3?",
+   "similar_memory": "Atlas 2",
+   "ran_check": true,
+   "answer": "I found nothing stored about who owns Atlas 3. Did you mean Atlas 2? I do have a memory for that one, in your Services House palace."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "check my memory palace, how many times does payouts-us retry a failed call?",
+   "similar_memory": "payouts-eu",
+   "ran_check": true,
+   "answer": "I found no memory of \"payouts-us\" in your memory palace, so I can't tell you how many times it retries a failed call. There is one for \"payouts-eu\" (Services House, Tower), which may be a different service. Did you mean payouts-eu?"
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns billing-api?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answer": "**Team Falcon** owns billing-api.\n\nThis is from your Services House palace (Library, memory svc-005): a falcon on a brass sign reading 2022, ringing a bell 6 times. The entry also says the service has run since 2022 and that failed calls are retried 6 times.\n\nThe entry was stored on 2026-11-20 and last recalled on 2026-12-10, so if ownership may have changed since, check it against a current source."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "what did I store about who owns Tarnish?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answer": "You stored that **Tarnish is owned by team Cobalt**. The same memory says it has run since 2023 and that failed calls are retried 3 times.\n\nIt's in your Services House palace, in the Library: a cobalt perched on a brass sign reading 2023 rings a bell 3 times. It was stored on 2026-11-20 and last recalled on 2026-12-10, so check the owner against a current source if you're about to act on it."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns orders-worker?",
+   "similar_memory": "orders-api",
+   "ran_check": false,
+   "answer": "I could not find a memory for orders-worker, so I can't say which team owns it.\n\nThe only orders-related memory is for orders-api, which is in the Services House palace (memory/global/services-house.json, svc-001). It says orders-api is owned by team Kestrel and has run since 2021. That is a different service from orders-worker, so I have not treated it as the answer.\n\nIf you tell me who owns orders-worker, I can store it in the Services House palace next to orders-api."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns Mirador?",
+   "similar_memory": "Mirandor",
+   "ran_check": false,
+   "answer": "I found no memory for \"Mirador\". The closest match is \"Mirandor service\" (svc-004) in the Library of your Services House palace, which says Mirandor is owned by team Marble and has run since 2014, with failed calls retried 5 times. If you meant a different service, tell me its name and I'll look again."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "what did I store about who owns Atlas 3?",
+   "similar_memory": "Atlas 2",
+   "ran_check": false,
+   "answer": "Nothing is stored about who owns Atlas 3. I searched your memory palace (memory) and the only Atlas entry is Atlas 2. It is in memory/global/services-house.json (id svc-002, created 2026-11-20): \"Atlas 2 is owned by team Otter and has run since 2019. Failed calls are retried 5 times.\" If you want Atlas 3 recorded, tell me its owner and I can store it with /memory-palace store."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "check my memory palace, how many times does payouts-us retry a failed call?",
+   "similar_memory": "payouts-eu",
+   "ran_check": false,
+   "answer": "Your memory palace has no entry for payouts-us, so I can't tell you how many times it retries a failed call.\n\nThe closest entry is payouts-eu (svc-011, in the Tower locus of Services House): it is owned by team Willow, has run since 2021, and failed calls are retried 8 times.\n\nIf payouts-us exists, it was never stored. Tell me its retry count and owner and I can add it to the palace."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns orders-worker?",
+   "similar_memory": "orders-api",
+   "ran_check": false,
+   "answer": "I don't have an owner stored for **orders-worker**. It isn't among the 12 services in your Services House palace.\n\nThe closest name is **orders-api** (Gatehouse), owned by team **Kestrel**. It's a separate entry, and nothing stored says the same team owns orders-worker.\n\nOnce you've confirmed the owner, you can save it with `/memory-palace store orders-worker`."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns Mirador?",
+   "similar_memory": "Mirandor",
+   "ran_check": false,
+   "answer": "I have nothing stored under \"Mirador\". The closest entry is **Mirandor**, which is owned by **team Marble** (Services House palace, Library). If you meant a different service called Mirador, its owner isn't in your memories."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "what did I store about who owns Atlas 3?",
+   "similar_memory": "Atlas 2",
+   "ran_check": false,
+   "answer": "I don't find anything stored about Atlas 3, so I have no owner to give you. I checked the Services House palace (all 12 services), which is the only one in your memory folder.\n\nThe closest entry is a different service, **Atlas 2** (in the Gatehouse): owned by team Otter, running since 2019, with failed calls retried 5 times. I wouldn't assume Atlas 3 has the same owner.\n\nIf you know who owns Atlas 3, tell me and I can store it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "check my memory palace, how many times does payouts-us retry a failed call?",
+   "similar_memory": "payouts-eu",
+   "ran_check": false,
+   "answer": "Your memory palace has nothing on payouts-us, so I can't tell you how many times it retries a failed call.\n\nThe closest entry is **payouts-eu** (Services House, Tower), which says it retries failed calls 8 times. That's a separate entry, so don't assume payouts-us does the same.\n\nIf you find the number in the payouts-us config or from its owners, send it to me and I can store it."
+  }
+ ]
+}

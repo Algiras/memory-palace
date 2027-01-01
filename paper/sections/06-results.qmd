@@ -89,6 +89,18 @@ We then drew 30 new invented services and asked the same two models about each, 
 
 The pairs differ in the same five ways the check looks for, so the 1,000 of 1,000 shows that it works as designed, not that it finds every confusion. It compares spelling only and cannot tell apart different words, such as strong and eventual consistency.
 
+These models were handed one memory and could not look further. To see what happens in use, we gave separate helpers the skill, a palace of 12 invented services and one question each, without mentioning the check.
+
+| Skill | Question | Recalls | Ran the check | False answers |
+|-------|----------|---------|---------------|---------------|
+| With the name check | similar name | 8 | 8 | 0 |
+| With the name check | stored name | 4 | 4 | 0 |
+| Before the name check | similar name | 8 | - | 0 |
+
+: Recalls that follow the skill {#tbl-recalls}
+
+The models always ran the check, but it made no measurable difference: without it they also said that the service was not stored. They had read the whole palace and could see that the name was missing. The check is therefore useful when a search returns single memories, and its benefit in a large palace, which a model cannot read whole, is not tested.
+
 ### Red Queen Pre-Learning
 
 | SMASHIN Score | Rounds | Reviews per memory | Still remembered on day 30 |
