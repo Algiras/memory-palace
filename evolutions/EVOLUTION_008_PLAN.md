@@ -154,7 +154,7 @@ Both implementations must pass:
 
 ## Scientific Rigor
 
-**Sample Size**: 200 users (100 per group)  
+**Sample Size**: 200 simulated users (about 100 per group)  
 **Test Duration**: 4 weeks  
 **Confidence Level**: 95% (p < 0.05)  
 **Dropout Handling**: Intent-to-treat analysis  
