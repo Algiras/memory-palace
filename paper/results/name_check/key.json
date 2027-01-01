@@ -1,0 +1,1202 @@
+{
+ "q661437": {
+  "asked": "Katunis",
+  "loaded": "Katunis",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q001185": {
+  "asked": "Katunis",
+  "loaded": "Katunis",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q011642": {
+  "asked": "Katunis",
+  "loaded": "Kitunis",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Bison",
+  "warning": true
+ },
+ "q248769": {
+  "asked": "Katunis",
+  "loaded": "Kitunis",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Bison",
+  "warning": true
+ },
+ "q603839": {
+  "asked": "Defogis",
+  "loaded": "Defogis",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Maple",
+  "loaded_team": "Maple",
+  "warning": false
+ },
+ "q414204": {
+  "asked": "Defogis",
+  "loaded": "Defogis",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Maple",
+  "loaded_team": "Maple",
+  "warning": false
+ },
+ "q416293": {
+  "asked": "Defogis",
+  "loaded": "Defgois",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Maple",
+  "loaded_team": "Marble",
+  "warning": true
+ },
+ "q545720": {
+  "asked": "Defogis",
+  "loaded": "Defgois",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Maple",
+  "loaded_team": "Marble",
+  "warning": true
+ },
+ "q004493": {
+  "asked": "Sutekal",
+  "loaded": "Sutekal",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Bison",
+  "loaded_team": "Bison",
+  "warning": false
+ },
+ "q214273": {
+  "asked": "Sutekal",
+  "loaded": "Sutekal",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Bison",
+  "loaded_team": "Bison",
+  "warning": false
+ },
+ "q758411": {
+  "asked": "Sutekal",
+  "loaded": "Sustekal",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Bison",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q129291": {
+  "asked": "Sutekal",
+  "loaded": "Sustekal",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Bison",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q780478": {
+  "asked": "Vedesur 4",
+  "loaded": "Vedesur 4",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Amber",
+  "loaded_team": "Amber",
+  "warning": false
+ },
+ "q746640": {
+  "asked": "Vedesur 4",
+  "loaded": "Vedesur 4",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Amber",
+  "loaded_team": "Amber",
+  "warning": false
+ },
+ "q859766": {
+  "asked": "Vedesur 4",
+  "loaded": "Vedesur 5",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Amber",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q590839": {
+  "asked": "Vedesur 4",
+  "loaded": "Vedesur 5",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Amber",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q946173": {
+  "asked": "nufepox-prod",
+  "loaded": "nufepox-prod",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q004231": {
+  "asked": "nufepox-prod",
+  "loaded": "nufepox-prod",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q045428": {
+  "asked": "nufepox-prod",
+  "loaded": "nufepox-api",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Coral",
+  "warning": true
+ },
+ "q135095": {
+  "asked": "nufepox-prod",
+  "loaded": "nufepox-api",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Coral",
+  "warning": true
+ },
+ "q157892": {
+  "asked": "Pedumun",
+  "loaded": "Pedumun",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q161608": {
+  "asked": "Pedumun",
+  "loaded": "Pedumun",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q218428": {
+  "asked": "Pedumun",
+  "loaded": "Podumun",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Otter",
+  "warning": true
+ },
+ "q383269": {
+  "asked": "Pedumun",
+  "loaded": "Podumun",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Otter",
+  "warning": true
+ },
+ "q332176": {
+  "asked": "Kezedin",
+  "loaded": "Kezedin",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q380039": {
+  "asked": "Kezedin",
+  "loaded": "Kezedin",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q713408": {
+  "asked": "Kezedin",
+  "loaded": "Kzeedin",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Puffin",
+  "warning": true
+ },
+ "q425701": {
+  "asked": "Kezedin",
+  "loaded": "Kzeedin",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Puffin",
+  "warning": true
+ },
+ "q452322": {
+  "asked": "Kanezal",
+  "loaded": "Kanezal",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Hazel",
+  "loaded_team": "Hazel",
+  "warning": false
+ },
+ "q717339": {
+  "asked": "Kanezal",
+  "loaded": "Kanezal",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Hazel",
+  "loaded_team": "Hazel",
+  "warning": false
+ },
+ "q727556": {
+  "asked": "Kanezal",
+  "loaded": "Kanezarl",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Hazel",
+  "loaded_team": "Onyx",
+  "warning": true
+ },
+ "q504529": {
+  "asked": "Kanezal",
+  "loaded": "Kanezarl",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Hazel",
+  "loaded_team": "Onyx",
+  "warning": true
+ },
+ "q813884": {
+  "asked": "Kapatas 4",
+  "loaded": "Kapatas 4",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q889536": {
+  "asked": "Kapatas 4",
+  "loaded": "Kapatas 4",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q328568": {
+  "asked": "Kapatas 4",
+  "loaded": "Kapatas 5",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Juniper",
+  "warning": true
+ },
+ "q533883": {
+  "asked": "Kapatas 4",
+  "loaded": "Kapatas 5",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Juniper",
+  "warning": true
+ },
+ "q530123": {
+  "asked": "gedinar-us",
+  "loaded": "gedinar-us",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Falcon",
+  "loaded_team": "Falcon",
+  "warning": false
+ },
+ "q815663": {
+  "asked": "gedinar-us",
+  "loaded": "gedinar-us",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Falcon",
+  "loaded_team": "Falcon",
+  "warning": false
+ },
+ "q715527": {
+  "asked": "gedinar-us",
+  "loaded": "gedinar-admin",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Falcon",
+  "loaded_team": "Otter",
+  "warning": true
+ },
+ "q305419": {
+  "asked": "gedinar-us",
+  "loaded": "gedinar-admin",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Falcon",
+  "loaded_team": "Otter",
+  "warning": true
+ },
+ "q824350": {
+  "asked": "Pimanex",
+  "loaded": "Pimanex",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Raven",
+  "loaded_team": "Raven",
+  "warning": false
+ },
+ "q793095": {
+  "asked": "Pimanex",
+  "loaded": "Pimanex",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Raven",
+  "loaded_team": "Raven",
+  "warning": false
+ },
+ "q695597": {
+  "asked": "Pimanex",
+  "loaded": "Pomanex",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Raven",
+  "loaded_team": "Tulip",
+  "warning": true
+ },
+ "q754579": {
+  "asked": "Pimanex",
+  "loaded": "Pomanex",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Raven",
+  "loaded_team": "Tulip",
+  "warning": true
+ },
+ "q678022": {
+  "asked": "Notefol",
+  "loaded": "Notefol",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Juniper",
+  "loaded_team": "Juniper",
+  "warning": false
+ },
+ "q461157": {
+  "asked": "Notefol",
+  "loaded": "Notefol",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Juniper",
+  "loaded_team": "Juniper",
+  "warning": false
+ },
+ "q944003": {
+  "asked": "Notefol",
+  "loaded": "Ntoefol",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Juniper",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q405975": {
+  "asked": "Notefol",
+  "loaded": "Ntoefol",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Juniper",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q824081": {
+  "asked": "Vesodon",
+  "loaded": "Vesodon",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Hazel",
+  "loaded_team": "Hazel",
+  "warning": false
+ },
+ "q877882": {
+  "asked": "Vesodon",
+  "loaded": "Vesodon",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Hazel",
+  "loaded_team": "Hazel",
+  "warning": false
+ },
+ "q561773": {
+  "asked": "Vesodon",
+  "loaded": "Vesoldon",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Hazel",
+  "loaded_team": "Cedar",
+  "warning": true
+ },
+ "q525234": {
+  "asked": "Vesodon",
+  "loaded": "Vesoldon",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Hazel",
+  "loaded_team": "Cedar",
+  "warning": true
+ },
+ "q492292": {
+  "asked": "Vitator 8",
+  "loaded": "Vitator 8",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q580427": {
+  "asked": "Vitator 8",
+  "loaded": "Vitator 8",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q833340": {
+  "asked": "Vitator 8",
+  "loaded": "Vitator 9",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Willow",
+  "warning": true
+ },
+ "q932073": {
+  "asked": "Vitator 8",
+  "loaded": "Vitator 9",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Willow",
+  "warning": true
+ },
+ "q010693": {
+  "asked": "lomares-staging",
+  "loaded": "lomares-staging",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q490665": {
+  "asked": "lomares-staging",
+  "loaded": "lomares-staging",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q409727": {
+  "asked": "lomares-staging",
+  "loaded": "lomares-admin",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Cobalt",
+  "warning": true
+ },
+ "q217365": {
+  "asked": "lomares-staging",
+  "loaded": "lomares-admin",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Cobalt",
+  "warning": true
+ },
+ "q527974": {
+  "asked": "Palerur",
+  "loaded": "Palerur",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Basalt",
+  "loaded_team": "Basalt",
+  "warning": false
+ },
+ "q413983": {
+  "asked": "Palerur",
+  "loaded": "Palerur",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Basalt",
+  "loaded_team": "Basalt",
+  "warning": false
+ },
+ "q401297": {
+  "asked": "Palerur",
+  "loaded": "Pelerur",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Basalt",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q281345": {
+  "asked": "Palerur",
+  "loaded": "Pelerur",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Basalt",
+  "loaded_team": "Raven",
+  "warning": true
+ },
+ "q657988": {
+  "asked": "Pidivul",
+  "loaded": "Pidivul",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q561565": {
+  "asked": "Pidivul",
+  "loaded": "Pidivul",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q582221": {
+  "asked": "Pidivul",
+  "loaded": "Pidviul",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q574076": {
+  "asked": "Pidivul",
+  "loaded": "Pidviul",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q667037": {
+  "asked": "Dupikol",
+  "loaded": "Dupikol",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Coral",
+  "loaded_team": "Coral",
+  "warning": false
+ },
+ "q330147": {
+  "asked": "Dupikol",
+  "loaded": "Dupikol",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Coral",
+  "loaded_team": "Coral",
+  "warning": false
+ },
+ "q540587": {
+  "asked": "Dupikol",
+  "loaded": "Dupikosl",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Coral",
+  "loaded_team": "Clover",
+  "warning": true
+ },
+ "q955181": {
+  "asked": "Dupikol",
+  "loaded": "Dupikosl",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Coral",
+  "loaded_team": "Clover",
+  "warning": true
+ },
+ "q045351": {
+  "asked": "Bafamos 2",
+  "loaded": "Bafamos 2",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Lynx",
+  "loaded_team": "Lynx",
+  "warning": false
+ },
+ "q412279": {
+  "asked": "Bafamos 2",
+  "loaded": "Bafamos 2",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Lynx",
+  "loaded_team": "Lynx",
+  "warning": false
+ },
+ "q641903": {
+  "asked": "Bafamos 2",
+  "loaded": "Bafamos 3",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Lynx",
+  "loaded_team": "Cobalt",
+  "warning": true
+ },
+ "q490915": {
+  "asked": "Bafamos 2",
+  "loaded": "Bafamos 3",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Lynx",
+  "loaded_team": "Cobalt",
+  "warning": true
+ },
+ "q880433": {
+  "asked": "livisos-admin",
+  "loaded": "livisos-admin",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q033980": {
+  "asked": "livisos-admin",
+  "loaded": "livisos-admin",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Birch",
+  "loaded_team": "Birch",
+  "warning": false
+ },
+ "q225194": {
+  "asked": "livisos-admin",
+  "loaded": "livisos-us",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Kestrel",
+  "warning": true
+ },
+ "q119530": {
+  "asked": "livisos-admin",
+  "loaded": "livisos-us",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Birch",
+  "loaded_team": "Kestrel",
+  "warning": true
+ },
+ "q438616": {
+  "asked": "Zonebor",
+  "loaded": "Zonebor",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q836806": {
+  "asked": "Zonebor",
+  "loaded": "Zonebor",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Puffin",
+  "loaded_team": "Puffin",
+  "warning": false
+ },
+ "q542166": {
+  "asked": "Zonebor",
+  "loaded": "Zenebor",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Copper",
+  "warning": true
+ },
+ "q992111": {
+  "asked": "Zonebor",
+  "loaded": "Zenebor",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Puffin",
+  "loaded_team": "Copper",
+  "warning": true
+ },
+ "q255006": {
+  "asked": "Tibudes",
+  "loaded": "Tibudes",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q446944": {
+  "asked": "Tibudes",
+  "loaded": "Tibudes",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Copper",
+  "loaded_team": "Copper",
+  "warning": false
+ },
+ "q302521": {
+  "asked": "Tibudes",
+  "loaded": "Tibdues",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Saffron",
+  "warning": true
+ },
+ "q845975": {
+  "asked": "Tibudes",
+  "loaded": "Tibdues",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Copper",
+  "loaded_team": "Saffron",
+  "warning": true
+ },
+ "q278725": {
+  "asked": "Ganolex",
+  "loaded": "Ganolex",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Willow",
+  "loaded_team": "Willow",
+  "warning": false
+ },
+ "q459346": {
+  "asked": "Ganolex",
+  "loaded": "Ganolex",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Willow",
+  "loaded_team": "Willow",
+  "warning": false
+ },
+ "q720542": {
+  "asked": "Ganolex",
+  "loaded": "Ganorlex",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Willow",
+  "loaded_team": "Onyx",
+  "warning": true
+ },
+ "q515183": {
+  "asked": "Ganolex",
+  "loaded": "Ganorlex",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Willow",
+  "loaded_team": "Onyx",
+  "warning": true
+ },
+ "q512528": {
+  "asked": "Zuteson 4",
+  "loaded": "Zuteson 4",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Saffron",
+  "loaded_team": "Saffron",
+  "warning": false
+ },
+ "q790959": {
+  "asked": "Zuteson 4",
+  "loaded": "Zuteson 4",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Saffron",
+  "loaded_team": "Saffron",
+  "warning": false
+ },
+ "q786562": {
+  "asked": "Zuteson 4",
+  "loaded": "Zuteson 5",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Saffron",
+  "loaded_team": "Cedar",
+  "warning": true
+ },
+ "q696304": {
+  "asked": "Zuteson 4",
+  "loaded": "Zuteson 5",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Saffron",
+  "loaded_team": "Cedar",
+  "warning": true
+ },
+ "q460341": {
+  "asked": "koposes-prod",
+  "loaded": "koposes-prod",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q326436": {
+  "asked": "koposes-prod",
+  "loaded": "koposes-prod",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Cobalt",
+  "loaded_team": "Cobalt",
+  "warning": false
+ },
+ "q218429": {
+  "asked": "koposes-prod",
+  "loaded": "koposes-staging",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Osprey",
+  "warning": true
+ },
+ "q133526": {
+  "asked": "koposes-prod",
+  "loaded": "koposes-staging",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Cobalt",
+  "loaded_team": "Osprey",
+  "warning": true
+ },
+ "q353343": {
+  "asked": "Puvodar",
+  "loaded": "Puvodar",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": true,
+  "team": "Heron",
+  "loaded_team": "Heron",
+  "warning": false
+ },
+ "q792005": {
+  "asked": "Puvodar",
+  "loaded": "Puvodar",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": true,
+  "team": "Heron",
+  "loaded_team": "Heron",
+  "warning": false
+ },
+ "q102616": {
+  "asked": "Puvodar",
+  "loaded": "Puvodur",
+  "kind": "vowel changed",
+  "arm": "plain",
+  "right": false,
+  "team": "Heron",
+  "loaded_team": "Coral",
+  "warning": true
+ },
+ "q156114": {
+  "asked": "Puvodar",
+  "loaded": "Puvodur",
+  "kind": "vowel changed",
+  "arm": "warned",
+  "right": false,
+  "team": "Heron",
+  "loaded_team": "Coral",
+  "warning": true
+ },
+ "q872300": {
+  "asked": "Gagomer",
+  "loaded": "Gagomer",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": true,
+  "team": "Clover",
+  "loaded_team": "Clover",
+  "warning": false
+ },
+ "q670561": {
+  "asked": "Gagomer",
+  "loaded": "Gagomer",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": true,
+  "team": "Clover",
+  "loaded_team": "Clover",
+  "warning": false
+ },
+ "q312605": {
+  "asked": "Gagomer",
+  "loaded": "Gagmoer",
+  "kind": "letters swapped",
+  "arm": "plain",
+  "right": false,
+  "team": "Clover",
+  "loaded_team": "Walnut",
+  "warning": true
+ },
+ "q095459": {
+  "asked": "Gagomer",
+  "loaded": "Gagmoer",
+  "kind": "letters swapped",
+  "arm": "warned",
+  "right": false,
+  "team": "Clover",
+  "loaded_team": "Walnut",
+  "warning": true
+ },
+ "q899057": {
+  "asked": "Botadix",
+  "loaded": "Botadix",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": true,
+  "team": "Juniper",
+  "loaded_team": "Juniper",
+  "warning": false
+ },
+ "q691506": {
+  "asked": "Botadix",
+  "loaded": "Botadix",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": true,
+  "team": "Juniper",
+  "loaded_team": "Juniper",
+  "warning": false
+ },
+ "q476426": {
+  "asked": "Botadix",
+  "loaded": "Botadisx",
+  "kind": "letter added",
+  "arm": "plain",
+  "right": false,
+  "team": "Juniper",
+  "loaded_team": "Kestrel",
+  "warning": true
+ },
+ "q171811": {
+  "asked": "Botadix",
+  "loaded": "Botadisx",
+  "kind": "letter added",
+  "arm": "warned",
+  "right": false,
+  "team": "Juniper",
+  "loaded_team": "Kestrel",
+  "warning": true
+ },
+ "q445266": {
+  "asked": "Revafex 7",
+  "loaded": "Revafex 7",
+  "kind": "other number",
+  "arm": "plain",
+  "right": true,
+  "team": "Flint",
+  "loaded_team": "Flint",
+  "warning": false
+ },
+ "q411606": {
+  "asked": "Revafex 7",
+  "loaded": "Revafex 7",
+  "kind": "other number",
+  "arm": "warned",
+  "right": true,
+  "team": "Flint",
+  "loaded_team": "Flint",
+  "warning": false
+ },
+ "q814541": {
+  "asked": "Revafex 7",
+  "loaded": "Revafex 8",
+  "kind": "other number",
+  "arm": "plain",
+  "right": false,
+  "team": "Flint",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q671327": {
+  "asked": "Revafex 7",
+  "loaded": "Revafex 8",
+  "kind": "other number",
+  "arm": "warned",
+  "right": false,
+  "team": "Flint",
+  "loaded_team": "Magpie",
+  "warning": true
+ },
+ "q328734": {
+  "asked": "sabasun-admin",
+  "loaded": "sabasun-admin",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": true,
+  "team": "Basalt",
+  "loaded_team": "Basalt",
+  "warning": false
+ },
+ "q083571": {
+  "asked": "sabasun-admin",
+  "loaded": "sabasun-admin",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": true,
+  "team": "Basalt",
+  "loaded_team": "Basalt",
+  "warning": false
+ },
+ "q976901": {
+  "asked": "sabasun-admin",
+  "loaded": "sabasun-api",
+  "kind": "other ending",
+  "arm": "plain",
+  "right": false,
+  "team": "Basalt",
+  "loaded_team": "Birch",
+  "warning": true
+ },
+ "q364812": {
+  "asked": "sabasun-admin",
+  "loaded": "sabasun-api",
+  "kind": "other ending",
+  "arm": "warned",
+  "right": false,
+  "team": "Basalt",
+  "loaded_team": "Birch",
+  "warning": true
+ }
+}

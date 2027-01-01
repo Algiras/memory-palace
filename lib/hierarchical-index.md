@@ -117,7 +117,7 @@ Index does NOT contain:
 - The actual memory content
 
 ### 2. Verification Tokens
-Each memory has a "verify" token - a unique phrase that only appears in the actual stored memory. If the answer lacks this token, the memory was probably not loaded. An answer built on the wrong memory still quotes a token, so check that the memory is about the thing asked.
+Each memory has a "verify" token - a unique phrase that only appears in the actual stored memory. If the answer lacks this token, the memory was probably not loaded. An answer built on the wrong memory still quotes a token, so also run `skills/memory-palace-red-queen/scripts/check-name.js`, which warns about similar names.
 
 ### 3. Mandatory Tool Calls
 The retrieval protocol REQUIRES a Read tool call. An answer without a preceding Read is flagged as potentially hallucinated.

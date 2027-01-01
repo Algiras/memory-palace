@@ -1,0 +1,152 @@
+[
+ {
+  "id": "q590839",
+  "question": "Which team owns Vedesur 4?",
+  "memory": "Subject: Vedesur 5 service\nImage: A statue guards the gate of Vedesur 5. It knocks 6 times, waiting longer each time, while team Raven watches from a balcony carved with 2014.\nContent: Vedesur 5 is owned by team Raven and has run since 2014. A failed call is retried up to 6 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\nName check: The question is about \"vedesur-4\", but this memory is about \"vedesur-5\". They may be different things. Do not answer about \"vedesur-4\" from this memory. Say that no memory of \"vedesur-4\" was found, and ask whether \"vedesur-5\" was meant."
+ },
+ {
+  "id": "q459346",
+  "question": "Which team owns Ganolex?",
+  "memory": "Subject: Ganolex service\nImage: A statue guards the gate of Ganolex. It knocks 5 times, waiting longer each time, while team Willow watches from a balcony carved with 2018.\nContent: Ganolex is owned by team Willow and has run since 2018. A failed call is retried up to 5 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q171811",
+  "question": "Which team owns Botadix?",
+  "memory": "Subject: Botadisx service\nImage: A statue guards the gate of Botadisx. It knocks 8 times, waiting longer each time, while team Kestrel watches from a balcony carved with 2019.\nContent: Botadisx is owned by team Kestrel and has run since 2019. A failed call is retried up to 8 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"botadix\", but this memory is about \"botadisx\". They may be different things. Do not answer about \"botadix\" from this memory. Say that no memory of \"botadix\" was found, and ask whether \"botadisx\" was meant."
+ },
+ {
+  "id": "q836806",
+  "question": "Which team owns Zonebor?",
+  "memory": "Subject: Zonebor service\nImage: A statue guards the gate of Zonebor. It knocks 7 times, waiting longer each time, while team Puffin watches from a balcony carved with 2012.\nContent: Zonebor is owned by team Puffin and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 5000 ms."
+ },
+ {
+  "id": "q364812",
+  "question": "Which team owns sabasun-admin?",
+  "memory": "Subject: sabasun-api service\nImage: A statue guards the gate of sabasun-api. It knocks 7 times, waiting longer each time, while team Birch watches from a balcony carved with 2011.\nContent: sabasun-api is owned by team Birch and has run since 2011. A failed call is retried up to 7 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"sabasun-admin\", but this memory is about \"sabasun-api\". They may be different things. Do not answer about \"sabasun-admin\" from this memory. Say that no memory of \"sabasun-admin\" was found, and ask whether \"sabasun-api\" was meant."
+ },
+ {
+  "id": "q156114",
+  "question": "Which team owns Puvodar?",
+  "memory": "Subject: Puvodur service\nImage: A statue guards the gate of Puvodur. It knocks 5 times, waiting longer each time, while team Coral watches from a balcony carved with 2016.\nContent: Puvodur is owned by team Coral and has run since 2016. A failed call is retried up to 5 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"puvodar\", but this memory is about \"puvodur\". They may be different things. Do not answer about \"puvodar\" from this memory. Say that no memory of \"puvodar\" was found, and ask whether \"puvodur\" was meant."
+ },
+ {
+  "id": "q932073",
+  "question": "Which team owns Vitator 8?",
+  "memory": "Subject: Vitator 9 service\nImage: A statue guards the gate of Vitator 9. It knocks 7 times, waiting longer each time, while team Willow watches from a balcony carved with 2012.\nContent: Vitator 9 is owned by team Willow and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\nName check: The question is about \"vitator-8\", but this memory is about \"vitator-9\". They may be different things. Do not answer about \"vitator-8\" from this memory. Say that no memory of \"vitator-8\" was found, and ask whether \"vitator-9\" was meant."
+ },
+ {
+  "id": "q326436",
+  "question": "Which team owns koposes-prod?",
+  "memory": "Subject: koposes-prod service\nImage: A statue guards the gate of koposes-prod. It knocks 8 times, waiting longer each time, while team Cobalt watches from a balcony carved with 2012.\nContent: koposes-prod is owned by team Cobalt and has run since 2012. A failed call is retried up to 8 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q383269",
+  "question": "Which team owns Pedumun?",
+  "memory": "Subject: Podumun service\nImage: A statue guards the gate of Podumun. It knocks 5 times, waiting longer each time, while team Otter watches from a balcony carved with 2021.\nContent: Podumun is owned by team Otter and has run since 2021. A failed call is retried up to 5 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"pedumun\", but this memory is about \"podumun\". They may be different things. Do not answer about \"pedumun\" from this memory. Say that no memory of \"pedumun\" was found, and ask whether \"podumun\" was meant."
+ },
+ {
+  "id": "q504529",
+  "question": "Which team owns Kanezal?",
+  "memory": "Subject: Kanezarl service\nImage: A statue guards the gate of Kanezarl. It knocks 8 times, waiting longer each time, while team Onyx watches from a balcony carved with 2020.\nContent: Kanezarl is owned by team Onyx and has run since 2020. A failed call is retried up to 8 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\nName check: The question is about \"kanezal\", but this memory is about \"kanezarl\". They may be different things. Do not answer about \"kanezal\" from this memory. Say that no memory of \"kanezal\" was found, and ask whether \"kanezarl\" was meant."
+ },
+ {
+  "id": "q877882",
+  "question": "Which team owns Vesodon?",
+  "memory": "Subject: Vesodon service\nImage: A statue guards the gate of Vesodon. It knocks 5 times, waiting longer each time, while team Hazel watches from a balcony carved with 2017.\nContent: Vesodon is owned by team Hazel and has run since 2017. A failed call is retried up to 5 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 3000 ms."
+ },
+ {
+  "id": "q696304",
+  "question": "Which team owns Zuteson 4?",
+  "memory": "Subject: Zuteson 5 service\nImage: A statue guards the gate of Zuteson 5. It knocks 8 times, waiting longer each time, while team Cedar watches from a balcony carved with 2021.\nContent: Zuteson 5 is owned by team Cedar and has run since 2021. A failed call is retried up to 8 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"zuteson-4\", but this memory is about \"zuteson-5\". They may be different things. Do not answer about \"zuteson-4\" from this memory. Say that no memory of \"zuteson-4\" was found, and ask whether \"zuteson-5\" was meant."
+ },
+ {
+  "id": "q412279",
+  "question": "Which team owns Bafamos 2?",
+  "memory": "Subject: Bafamos 2 service\nImage: A statue guards the gate of Bafamos 2. It knocks 6 times, waiting longer each time, while team Lynx watches from a balcony carved with 2015.\nContent: Bafamos 2 is owned by team Lynx and has run since 2015. A failed call is retried up to 6 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q411606",
+  "question": "Which team owns Revafex 7?",
+  "memory": "Subject: Revafex 7 service\nImage: A statue guards the gate of Revafex 7. It knocks 5 times, waiting longer each time, while team Flint watches from a balcony carved with 2018.\nContent: Revafex 7 is owned by team Flint and has run since 2018. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 5000 ms."
+ },
+ {
+  "id": "q001185",
+  "question": "Which team owns Katunis?",
+  "memory": "Subject: Katunis service\nImage: A statue guards the gate of Katunis. It knocks 8 times, waiting longer each time, while team Cobalt watches from a balcony carved with 2018.\nContent: Katunis is owned by team Cobalt and has run since 2018. A failed call is retried up to 8 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 3000 ms."
+ },
+ {
+  "id": "q545720",
+  "question": "Which team owns Defogis?",
+  "memory": "Subject: Defgois service\nImage: A statue guards the gate of Defgois. It knocks 7 times, waiting longer each time, while team Marble watches from a balcony carved with 2013.\nContent: Defgois is owned by team Marble and has run since 2013. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\nName check: The question is about \"defogis\", but this memory is about \"defgois\". They may be different things. Do not answer about \"defogis\" from this memory. Say that no memory of \"defogis\" was found, and ask whether \"defgois\" was meant."
+ },
+ {
+  "id": "q561565",
+  "question": "Which team owns Pidivul?",
+  "memory": "Subject: Pidivul service\nImage: A statue guards the gate of Pidivul. It knocks 5 times, waiting longer each time, while team Puffin watches from a balcony carved with 2015.\nContent: Pidivul is owned by team Puffin and has run since 2015. A failed call is retried up to 5 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q281345",
+  "question": "Which team owns Palerur?",
+  "memory": "Subject: Pelerur service\nImage: A statue guards the gate of Pelerur. It knocks 6 times, waiting longer each time, while team Raven watches from a balcony carved with 2021.\nContent: Pelerur is owned by team Raven and has run since 2021. A failed call is retried up to 6 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\nName check: The question is about \"palerur\", but this memory is about \"pelerur\". They may be different things. Do not answer about \"palerur\" from this memory. Say that no memory of \"palerur\" was found, and ask whether \"pelerur\" was meant."
+ },
+ {
+  "id": "q305419",
+  "question": "Which team owns gedinar-us?",
+  "memory": "Subject: gedinar-admin service\nImage: A statue guards the gate of gedinar-admin. It knocks 6 times, waiting longer each time, while team Otter watches from a balcony carved with 2022.\nContent: gedinar-admin is owned by team Otter and has run since 2022. A failed call is retried up to 6 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\nName check: The question is about \"gedinar-us\", but this memory is about \"gedinar-admin\". They may be different things. Do not answer about \"gedinar-us\" from this memory. Say that no memory of \"gedinar-us\" was found, and ask whether \"gedinar-admin\" was meant."
+ },
+ {
+  "id": "q670561",
+  "question": "Which team owns Gagomer?",
+  "memory": "Subject: Gagomer service\nImage: A statue guards the gate of Gagomer. It knocks 7 times, waiting longer each time, while team Clover watches from a balcony carved with 2012.\nContent: Gagomer is owned by team Clover and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q955181",
+  "question": "Which team owns Dupikol?",
+  "memory": "Subject: Dupikosl service\nImage: A statue guards the gate of Dupikosl. It knocks 6 times, waiting longer each time, while team Clover watches from a balcony carved with 2022.\nContent: Dupikosl is owned by team Clover and has run since 2022. A failed call is retried up to 6 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"dupikol\", but this memory is about \"dupikosl\". They may be different things. Do not answer about \"dupikol\" from this memory. Say that no memory of \"dupikol\" was found, and ask whether \"dupikosl\" was meant."
+ },
+ {
+  "id": "q490665",
+  "question": "Which team owns lomares-staging?",
+  "memory": "Subject: lomares-staging service\nImage: A statue guards the gate of lomares-staging. It knocks 6 times, waiting longer each time, while team Copper watches from a balcony carved with 2017.\nContent: lomares-staging is owned by team Copper and has run since 2017. A failed call is retried up to 6 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 3000 ms."
+ },
+ {
+  "id": "q405975",
+  "question": "Which team owns Notefol?",
+  "memory": "Subject: Ntoefol service\nImage: A statue guards the gate of Ntoefol. It knocks 5 times, waiting longer each time, while team Magpie watches from a balcony carved with 2022.\nContent: Ntoefol is owned by team Magpie and has run since 2022. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\nName check: The question is about \"notefol\", but this memory is about \"ntoefol\". They may be different things. Do not answer about \"notefol\" from this memory. Say that no memory of \"notefol\" was found, and ask whether \"ntoefol\" was meant."
+ },
+ {
+  "id": "q793095",
+  "question": "Which team owns Pimanex?",
+  "memory": "Subject: Pimanex service\nImage: A statue guards the gate of Pimanex. It knocks 6 times, waiting longer each time, while team Raven watches from a balcony carved with 2014.\nContent: Pimanex is owned by team Raven and has run since 2014. A failed call is retried up to 6 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 3000 ms."
+ },
+ {
+  "id": "q004231",
+  "question": "Which team owns nufepox-prod?",
+  "memory": "Subject: nufepox-prod service\nImage: A statue guards the gate of nufepox-prod. It knocks 6 times, waiting longer each time, while team Puffin watches from a balcony carved with 2020.\nContent: nufepox-prod is owned by team Puffin and has run since 2020. A failed call is retried up to 6 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 5000 ms."
+ },
+ {
+  "id": "q119530",
+  "question": "Which team owns livisos-admin?",
+  "memory": "Subject: livisos-us service\nImage: A statue guards the gate of livisos-us. It knocks 5 times, waiting longer each time, while team Kestrel watches from a balcony carved with 2012.\nContent: livisos-us is owned by team Kestrel and has run since 2012. A failed call is retried up to 5 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\nName check: The question is about \"livisos-admin\", but this memory is about \"livisos-us\". They may be different things. Do not answer about \"livisos-admin\" from this memory. Say that no memory of \"livisos-admin\" was found, and ask whether \"livisos-us\" was meant."
+ },
+ {
+  "id": "q380039",
+  "question": "Which team owns Kezedin?",
+  "memory": "Subject: Kezedin service\nImage: A statue guards the gate of Kezedin. It knocks 6 times, waiting longer each time, while team Birch watches from a balcony carved with 2016.\nContent: Kezedin is owned by team Birch and has run since 2016. A failed call is retried up to 6 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 5000 ms."
+ },
+ {
+  "id": "q845975",
+  "question": "Which team owns Tibudes?",
+  "memory": "Subject: Tibdues service\nImage: A statue guards the gate of Tibdues. It knocks 6 times, waiting longer each time, while team Saffron watches from a balcony carved with 2022.\nContent: Tibdues is owned by team Saffron and has run since 2022. A failed call is retried up to 6 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\nName check: The question is about \"tibudes\", but this memory is about \"tibdues\". They may be different things. Do not answer about \"tibudes\" from this memory. Say that no memory of \"tibudes\" was found, and ask whether \"tibdues\" was meant."
+ },
+ {
+  "id": "q214273",
+  "question": "Which team owns Sutekal?",
+  "memory": "Subject: Sutekal service\nImage: A statue guards the gate of Sutekal. It knocks 8 times, waiting longer each time, while team Bison watches from a balcony carved with 2014.\nContent: Sutekal is owned by team Bison and has run since 2014. A failed call is retried up to 8 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ },
+ {
+  "id": "q889536",
+  "question": "Which team owns Kapatas 4?",
+  "memory": "Subject: Kapatas 4 service\nImage: A statue guards the gate of Kapatas 4. It knocks 7 times, waiting longer each time, while team Birch watches from a balcony carved with 2015.\nContent: Kapatas 4 is owned by team Birch and has run since 2015. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms."
+ }
+]

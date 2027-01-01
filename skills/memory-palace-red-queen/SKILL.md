@@ -13,7 +13,7 @@ metadata:
 
 The ancient **method of loci** creates vivid, unforgettable memories. The **Red Queen Protocol** ensures they stay accurate through continuous adversarial testing. Without testing, memories decay. Without vivid encoding, testing fails. This skill combines both.
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. Check that a loaded memory is about exactly the thing asked, since a similar name gave wrong answers.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. These came from memories with a similar name. A separate name check now warns about them: in a second test it cut false answers from 18 of 60 to 0 of 60.
 
 ## Why Red Queen Matters
 
@@ -199,6 +199,7 @@ addition vs. removal?
 3. **Friday:** `/memory-palace status` - Review decay predictions
 
 ### Critical Rules
+- **Check the name** - Before answering from a memory, run `scripts/check-name.js` (see `commands/recall.md`) and follow its warning
 - **Never skip testing** - Memories decay without Red Queen
 - **Trust weak spots** - Low confidence items need immediate attention
 - **Interview weekly** - Time pressure reveals true gaps
