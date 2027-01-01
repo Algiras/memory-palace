@@ -40,6 +40,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Test the skill
+        run: node --test red-queen-integration-test.js experiments/performance/optimizations.test.js skills/memory-palace-red-queen/scripts/check-name.test.js
+
       - name: Build Documentation Site
         run: |
           cd docs

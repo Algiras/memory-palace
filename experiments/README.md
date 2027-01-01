@@ -50,7 +50,7 @@ node search.js
 
 ### 3. Performance Optimizations
 **Location**: `performance/`  
-**Status**: Experimental. No saved benchmark result
+**Status**: Experimental. Plain JSON loads 1000 memories in about 1 ms, so none of this is needed for speed
 
 Benchmark suite and optimization implementations for speed and memory efficiency.
 
@@ -76,7 +76,7 @@ node benchmarks.js
 | **Baseline (JSON)** | 1x | 1x | 100% | Production |
 | **SQLite** | 4x reads, slower writes | 3.2x | 100% | Experimental |
 | **Embeddings** | Not measured | Not measured | Semantic | ✅ Ready |
-| **Performance** | Not measured | Not measured | 100% | Experimental |
+| **Performance** | [Measured in part](performance/README.md) | 60% smaller with gzip | 100% | Experimental |
 
 ---
 
@@ -87,13 +87,13 @@ node benchmarks.js
 cd experiments
 
 # SQLite benchmarks
-sqlite/node storage.js --benchmark
+node sqlite/storage.js --benchmark
 
 # Embeddings demo
-embeddings/node search.js
+node embeddings/search.js
 
 # Performance benchmarks
-performance/node benchmarks.js
+node performance/benchmarks.js
 ```
 
 ### Integrate into Production

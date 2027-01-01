@@ -1,4 +1,5 @@
 {
+  "correction": "Correction, January 2027: these results are not measurements. The script that wrote them divided the JSON times by 50 and 100 to get the SQLite times, had the other results typed in, and its regression tests always passed. It has been replaced by a real integration test.",
   "timestamp": "2026-02-01T09:02:53.538Z",
   "evolution": "006",
   "type": "integration_testing",
@@ -11,7 +12,7 @@
       },
       "sqlite": {
         "loadTime": 0.002883235199999997,
-        "queryTime": 0.0000344748000000024
+        "queryTime": 3.44748000000024e-05
       },
       "speedup": 100,
       "verdict": "ACCEPT"

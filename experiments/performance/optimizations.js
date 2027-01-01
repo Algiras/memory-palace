@@ -17,6 +17,7 @@
  */
 
 const fs = require('fs').promises;
+const os = require('os');
 const path = require('path');
 const { createReadStream, createWriteStream } = require('fs');
 const { Transform } = require('stream');
@@ -126,7 +127,7 @@ class OptimizedPalace {
             enableBinaryFormat: options.enableBinaryFormat !== false && msgpack !== null,
             
             // Configuration
-            basePath: options.basePath || path.join(__dirname, '../../palaces'),
+            basePath: options.basePath || path.join(__dirname, '../../skills/memory-palace-red-queen/palaces'),
             cacheSize: options.cacheSize || 100,
             chunkSize: options.chunkSize || 50, // Memories per chunk
             compressionLevel: options.compressionLevel || 6,
@@ -186,6 +187,11 @@ class OptimizedPalace {
             this.palaceData = JSON.parse(content);
         }
         
+        // Index every locus before any is unloaded
+        if (this.options.enableIndexing) {
+            this._buildIndexes();
+        }
+        
         // If lazy loading enabled, unload non-active loci
         if (this.options.enableLazyLoading && this.palaceData.loci) {
             const activeLocusId = this.palaceData.activeLocus;
@@ -206,11 +212,6 @@ class OptimizedPalace {
         } else {
             // Load all loci
             this.palaceData.loci?.forEach(l => this.loadedLoci.add(l.id));
-        }
-        
-        // Build indexes if enabled
-        if (this.options.enableIndexing) {
-            this._buildIndexes();
         }
         
         this.stats.loadTime = performance.now() - startTime;
@@ -236,10 +237,11 @@ class OptimizedPalace {
             throw new Error(`Locus not found: ${locusId}`);
         }
         
-        // If streaming enabled, load from chunk
-        if (this.options.enableStreaming && this.options.enableChunking) {
-            const chunkId = this._getChunkId(locusId);
-            const chunk = await this._loadChunk(chunkId);
+        // Load from a chunk if chunks were created
+        const chunk = this.options.enableStreaming && this.options.enableChunking
+            ? await this._loadChunk(this._getChunkId(locusId))
+            : null;
+        if (chunk) {
             const loadedLocus = chunk.find(l => l.id === locusId);
             if (loadedLocus) {
                 locus.memories = loadedLocus.memories;
@@ -261,6 +263,17 @@ class OptimizedPalace {
         this._log(`✓ Locus loaded: ${locus.name} (${locus.memories?.length || 0} memories)`);
         
         return locus;
+    }
+
+    /**
+     * Load every locus, so that a saved copy is complete
+     */
+    async loadAll() {
+        for (const locus of this.palaceData.loci || []) {
+            if (locus._unloaded) await this.loadLocus(locus.id);
+            delete locus._unloaded;
+            delete locus._memoryCount;
+        }
     }
 
     /**
@@ -286,6 +299,7 @@ class OptimizedPalace {
      * Split palace into chunks for efficient loading
      */
     async createChunks(outputDir = null) {
+        await this.loadAll();
         const chunksDir = outputDir || path.join(this.options.basePath, `${this.palaceName}_chunks`);
         
         this._log(`🔨 Creating chunks in: ${chunksDir}`);
@@ -379,7 +393,12 @@ class OptimizedPalace {
             content = decompressed.toString('utf8');
         } catch (e) {
             // Fallback to uncompressed
-            content = await fs.readFile(chunkPath, 'utf8');
+            try {
+                content = await fs.readFile(chunkPath, 'utf8');
+            } catch (error) {
+                if (error.code === 'ENOENT') return null;
+                throw error;
+            }
         }
         
         const chunk = JSON.parse(content);
@@ -549,6 +568,7 @@ class OptimizedPalace {
         if (!msgpack) {
             throw new Error('msgpack-lite not installed. Run: npm install msgpack-lite');
         }
+        await this.loadAll();
         
         const output = outputPath || path.join(this.options.basePath, `${this.palaceName}.mpack`);
         
@@ -598,6 +618,7 @@ class OptimizedPalace {
      * Compress and save palace
      */
     async saveCompressed(outputPath = null) {
+        await this.loadAll();
         const output = outputPath || path.join(this.options.basePath, `${this.palaceName}.json.gz`);
         
         this._log(`🗜️  Compressing palace: ${output}`);
@@ -703,6 +724,7 @@ class OptimizedPalace {
      * Stream write palace for large files
      */
     async streamSave(outputPath = null) {
+        await this.loadAll();
         const output = outputPath || path.join(this.options.basePath, `${this.palaceName}.json`);
         
         this._log(`💾 Streaming save: ${output}`);
@@ -921,7 +943,7 @@ async function runDemo() {
     console.log('═══════════════════════════════════════════════════');
     
     const palaceName = 'system-design-citadel';
-    const palacePath = path.join(__dirname, '../../palaces', `${palaceName}.json`);
+    const outputDir = await fs.mkdtemp(path.join(os.tmpdir(), 'palace-demo-'));
     
     // Step 1: Load and analyze
     console.log('\n📚 Step 1: Loading palace...');
@@ -975,19 +997,19 @@ async function runDemo() {
     
     // Test compression
     console.log('\n   Testing Compression:');
-    const compressed = await palace.saveCompressed();
+    const compressed = await palace.saveCompressed(path.join(outputDir, `${palaceName}.json.gz`));
     console.log(`   - Saved compressed: ${compressed.compressedSize} bytes (${(compressed.reduction * 100).toFixed(1)}% smaller)`);
     
     // Test MessagePack if available
     if (msgpack && palace.options.enableBinaryFormat) {
         console.log('\n   Testing MessagePack:');
-        const mpack = await palace.saveAsMessagePack();
+        const mpack = await palace.saveAsMessagePack(path.join(outputDir, `${palaceName}.mpack`));
         console.log(`   - Saved as MessagePack: ${mpack.mpackSize} bytes (${(mpack.reduction * 100).toFixed(1)}% smaller than JSON)`);
     }
     
     // Test chunking
     console.log('\n   Testing Chunking:');
-    const manifest = await palace.createChunks();
+    const manifest = await palace.createChunks(path.join(outputDir, 'chunks'));
     console.log(`   - Created ${manifest.totalChunks} chunks`);
     
     // Final stats
@@ -1000,6 +1022,7 @@ async function runDemo() {
     
     // Cleanup
     await palace.close();
+    await fs.rm(outputDir, { recursive: true });
     
     console.log('\n═══════════════════════════════════════════════════');
     console.log('✅ Demo complete!');
