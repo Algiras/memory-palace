@@ -99,7 +99,19 @@ These models were handed one memory and could not look further. To see what happ
 
 : Recalls that follow the skill {#tbl-recalls}
 
-The models always ran the check, but it made no measurable difference: without it they also said that the service was not stored. They had read the whole palace and could see that the name was missing. The check is therefore useful when a search returns single memories, and its benefit in a large palace, which a model cannot read whole, is not tested.
+The models always ran the check, but it made no measurable difference: without it they also said that the service was not stored. They had read the whole palace and could see that the name was missing. The check is therefore useful when a search returns single memories.
+
+We repeated this with 2,000 invented services in ten files, where the models searched instead of reading everything. Each of five questions named a service that was not stored while a similar one was.
+
+| Skill | Question | Recalls | Ran the check | Answered from the similar name |
+|-------|----------|---------|---------------|--------------------------------|
+| With the name check | similar name | 10 | 10 | 0 |
+| With the name check | stored name | 4 | 4 | 0 |
+| Before the name check | similar name | 10 | - | 2 |
+
+: Recalls from a palace of 2,000 memories {#tbl-recalls-large}
+
+Both wrong answers came from Claude Haiku 5.5. It said that the spelling differed but assumed that the same service was meant. Claude Sonnet 5.6 made no such mistake. The difference between 2 of 10 and 0 of 10 can easily be chance (Fisher's exact test, p = 0.47), so a benefit in real recalls is not shown.
 
 ### Red Queen Pre-Learning
 
