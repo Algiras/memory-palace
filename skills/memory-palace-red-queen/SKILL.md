@@ -13,7 +13,7 @@ metadata:
 
 The ancient **method of loci** creates vivid, unforgettable memories. The **Red Queen Protocol** ensures they stay accurate through continuous adversarial testing. Without testing, memories decay. Without vivid encoding, testing fails. This skill combines both.
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers. Check that a loaded memory is about exactly the thing asked, since a similar name gave wrong answers.
 
 ## Why Red Queen Matters
 

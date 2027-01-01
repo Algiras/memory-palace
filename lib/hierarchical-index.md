@@ -100,7 +100,7 @@ The `verify` field is a checksum - if LLM's answer doesn't include "47 couples",
 
 - **2 hops maximum** - Root → Domain → Memory
 - **Forced file reads** - Index only contains pointers, not content
-- **Verification checksums** - Can detect if LLM hallucinated
+- **Verification tokens** - Show whether a memory was loaded, not whether the answer is true
 - **Compressed entry point** - 400-char root fits anywhere
 
 ## Anti-Hallucination Measures
@@ -117,7 +117,7 @@ Index does NOT contain:
 - The actual memory content
 
 ### 2. Verification Tokens
-Each memory has a "verify" token - a unique phrase that only appears in the actual stored memory. If LLM's answer lacks this token, it didn't read the file.
+Each memory has a "verify" token - a unique phrase that only appears in the actual stored memory. If the answer lacks this token, the memory was probably not loaded. An answer built on the wrong memory still quotes a token, so check that the memory is about the thing asked.
 
 ### 3. Mandatory Tool Calls
 The retrieval protocol REQUIRES a Read tool call. An answer without a preceding Read is flagged as potentially hallucinated.

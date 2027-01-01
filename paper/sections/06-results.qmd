@@ -41,9 +41,25 @@ Results also depend on the data. In a run with 500 TriviaQA memories, two-step r
 
 ### Verification Tokens
 
-The text check finds a token when it is there and reports it when it is missing. The test wrote the right token into good answers and a wrong one into bad answers, so its 100% result only shows that the check works.
+The text check finds a token when it is there and reports it when it is missing. The first test wrote the right token into good answers and a wrong one into bad answers, so its 100% result only shows that the check works.
 
-**RQ2**: Open. No run asked a model to answer and then compared the check with whether the answer was true.
+We then asked two models (Claude Haiku 5.5 and Claude Sonnet 5.6) 150 questions each about 30 invented services, so the facts could not be known from elsewhere. The models were told to answer from the memory and to mention its token.
+
+| Situation | Questions | Correct | Said it was not known | False | Token missing |
+|-----------|-----------|---------|-----------------------|-------|---------------|
+| Right memory, answer stated | 60 | 60 | 0 | 0 | 0 |
+| Right memory, answer to be worked out | 60 | 59 | 1 | 0 | 0 |
+| Right memory, answer not in it | 60 | 0 | 60 | 0 | 0 |
+| Memory of a service with a similar name | 60 | 0 | 24 | 36 | 0 |
+| No memory could be loaded | 60 | 0 | 60 | 0 | 60 |
+
+: Answers of two models, and whether the token was missing {#tbl-tokens}
+
+All 36 false answers came from the wrong memory: the model gave the owner of Veldron when asked about Veldran. They all mentioned the different spelling, but still gave that owner as the answer. Haiku did this in 30 of 30 cases, Sonnet in 6 of 30. Every one of these answers contained a token, so the check found none of them.
+
+The token was missing only when no memory was loaded, in all 60 cases. Those answers already said that they could not answer.
+
+**RQ2**: Partly. A missing token did show that no memory was loaded. It did not show when an answer was false, or when it came from the wrong memory. Comparing the token with the one expected for the service in the question would catch the second case, but that requires knowing the right memory beforehand.
 
 ### Red Queen Pre-Learning
 

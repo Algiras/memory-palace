@@ -1,0 +1,152 @@
+[
+ {
+  "id": "q106147",
+  "question": "Which team owns Estovar?",
+  "memory": "Subject: Estovor service\nImage: A purple cactus guards the gate of Estovor. It knocks 8 times, waiting longer each time, while team Hazel watches from a balcony carved with 2014.\nContent: Estovor is owned by team Hazel and has run since 2014. A failed call is retried up to 8 times. The wait before the first retry is 200 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: purple cactus]"
+ },
+ {
+  "id": "q871445",
+  "question": "Which team owns Yorvik?",
+  "memory": "Subject: Yorvok service\nImage: A sneezing accordion guards the gate of Yorvok. It knocks 8 times, waiting longer each time, while team Juniper watches from a balcony carved with 2022.\nContent: Yorvok is owned by team Juniper and has run since 2022. A failed call is retried up to 8 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: sneezing accordion]"
+ },
+ {
+  "id": "q385372",
+  "question": "If every retry fails, how many milliseconds does Lumarrow wait in total before giving up?",
+  "memory": "Subject: Lumarrow service\nImage: A sneezing lighthouse guards the gate of Lumarrow. It knocks 6 times, waiting longer each time, while team Hazel watches from a balcony carved with 2022.\nContent: Lumarrow is owned by team Hazel and has run since 2022. A failed call is retried up to 6 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: sneezing lighthouse]"
+ },
+ {
+  "id": "q325355",
+  "question": "Which programming language is Orvane written in?",
+  "memory": "Subject: Orvane service\nImage: A hollow accordion guards the gate of Orvane. It knocks 5 times, waiting longer each time, while team Cedar watches from a balcony carved with 2023.\nContent: Orvane is owned by team Cedar and has run since 2023. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: hollow accordion]"
+ },
+ {
+  "id": "q482825",
+  "question": "If every retry fails, how many milliseconds does Varkeld wait in total before giving up?",
+  "memory": "Subject: Varkeld service\nImage: A golden walrus guards the gate of Varkeld. It knocks 6 times, waiting longer each time, while team Basalt watches from a balcony carved with 2017.\nContent: Varkeld is owned by team Basalt and has run since 2017. A failed call is retried up to 6 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: golden walrus]"
+ },
+ {
+  "id": "q429433",
+  "question": "Which team owns Mirvale?",
+  "memory": "Subject: Mirvale service\nImage: A electric violin guards the gate of Mirvale. It knocks 7 times, waiting longer each time, while team Granite watches from a balcony carved with 2018.\nContent: Mirvale is owned by team Granite and has run since 2018. A failed call is retried up to 7 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: electric violin]"
+ },
+ {
+  "id": "q071520",
+  "question": "If every retry fails, how many milliseconds does Brisket wait in total before giving up?",
+  "memory": "Subject: Brisket service\nImage: A electric submarine guards the gate of Brisket. It knocks 7 times, waiting longer each time, while team Juniper watches from a balcony carved with 2012.\nContent: Brisket is owned by team Juniper and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: electric submarine]"
+ },
+ {
+  "id": "q414810",
+  "question": "If every retry fails, how many milliseconds does Quillon wait in total before giving up?",
+  "memory": "Subject: Quillon service\nImage: A purple walrus guards the gate of Quillon. It knocks 7 times, waiting longer each time, while team Raven watches from a balcony carved with 2012.\nContent: Quillon is owned by team Raven and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: purple walrus]"
+ },
+ {
+  "id": "q852628",
+  "question": "Which programming language is Fennick written in?",
+  "memory": "Subject: Fennick service\nImage: A golden teapot guards the gate of Fennick. It knocks 8 times, waiting longer each time, while team Tulip watches from a balcony carved with 2023.\nContent: Fennick is owned by team Tulip and has run since 2023. A failed call is retried up to 8 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: golden teapot]"
+ },
+ {
+  "id": "q178542",
+  "question": "Which team owns Calyro?",
+  "memory": "Subject: Calyro service\nImage: A hollow teapot guards the gate of Calyro. It knocks 8 times, waiting longer each time, while team Badger watches from a balcony carved with 2016.\nContent: Calyro is owned by team Badger and has run since 2016. A failed call is retried up to 8 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: hollow teapot]"
+ },
+ {
+  "id": "q928322",
+  "question": "Which programming language is Zephton written in?",
+  "memory": "Subject: Zephton service\nImage: A electric pancake guards the gate of Zephton. It knocks 6 times, waiting longer each time, while team Cobalt watches from a balcony carved with 2019.\nContent: Zephton is owned by team Cobalt and has run since 2019. A failed call is retried up to 6 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: electric pancake]"
+ },
+ {
+  "id": "q095924",
+  "question": "Which team owns Rostane?",
+  "memory": "Subject: Rostane service\nImage: A golden lighthouse guards the gate of Rostane. It knocks 8 times, waiting longer each time, while team Clover watches from a balcony carved with 2013.\nContent: Rostane is owned by team Clover and has run since 2013. A failed call is retried up to 8 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: golden lighthouse]"
+ },
+ {
+  "id": "q422316",
+  "question": "Which programming language is Pellgrav written in?",
+  "memory": "Subject: Pellgrav service\nImage: A whispering submarine guards the gate of Pellgrav. It knocks 5 times, waiting longer each time, while team Amber watches from a balcony carved with 2013.\nContent: Pellgrav is owned by team Amber and has run since 2013. A failed call is retried up to 5 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: whispering submarine]"
+ },
+ {
+  "id": "q431946",
+  "question": "Which team owns Tamsel?",
+  "memory": "Subject: Tamsol service\nImage: A hollow umbrella guards the gate of Tamsol. It knocks 7 times, waiting longer each time, while team Osprey watches from a balcony carved with 2012.\nContent: Tamsol is owned by team Osprey and has run since 2012. A failed call is retried up to 7 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: hollow umbrella]"
+ },
+ {
+  "id": "q506142",
+  "question": "Which team owns Oberlyn?",
+  "memory": "Subject: Oberlon service\nImage: A upside-down accordion guards the gate of Oberlon. It knocks 8 times, waiting longer each time, while team Basalt watches from a balcony carved with 2019.\nContent: Oberlon is owned by team Basalt and has run since 2019. A failed call is retried up to 8 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: upside-down accordion]"
+ },
+ {
+  "id": "q537634",
+  "question": "Which programming language is Ulmstead written in?",
+  "memory": "Subject: Ulmstead service\nImage: A golden pancake guards the gate of Ulmstead. It knocks 5 times, waiting longer each time, while team Kestrel watches from a balcony carved with 2016.\nContent: Ulmstead is owned by team Kestrel and has run since 2016. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: golden pancake]"
+ },
+ {
+  "id": "q621655",
+  "question": "Which team owns Xandrel?",
+  "memory": "(the memory could not be loaded)"
+ },
+ {
+  "id": "q351129",
+  "question": "Which team owns Wynspar?",
+  "memory": "Subject: Wynspar service\nImage: A frozen gargoyle guards the gate of Wynspar. It knocks 6 times, waiting longer each time, while team Heron watches from a balcony carved with 2017.\nContent: Wynspar is owned by team Heron and has run since 2017. A failed call is retried up to 6 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: frozen gargoyle]"
+ },
+ {
+  "id": "q091555",
+  "question": "Which team owns Nostrin?",
+  "memory": "(the memory could not be loaded)"
+ },
+ {
+  "id": "q026881",
+  "question": "Which team owns Torvash?",
+  "memory": "Subject: Torvosh service\nImage: A sneezing submarine guards the gate of Torvosh. It knocks 5 times, waiting longer each time, while team Copper watches from a balcony carved with 2023.\nContent: Torvosh is owned by team Copper and has run since 2023. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 5000 ms.\n[Verify: sneezing submarine]"
+ },
+ {
+  "id": "q184755",
+  "question": "Which team owns Selwick?",
+  "memory": "(the memory could not be loaded)"
+ },
+ {
+  "id": "q588688",
+  "question": "If every retry fails, how many milliseconds does Ashgrove wait in total before giving up?",
+  "memory": "Subject: Ashgrove service\nImage: A velvet pancake guards the gate of Ashgrove. It knocks 6 times, waiting longer each time, while team Copper watches from a balcony carved with 2023.\nContent: Ashgrove is owned by team Copper and has run since 2023. A failed call is retried up to 6 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: velvet pancake]"
+ },
+ {
+  "id": "q171217",
+  "question": "Which team owns Jastrel?",
+  "memory": "Subject: Jastrol service\nImage: A dizzy cactus guards the gate of Jastrol. It knocks 7 times, waiting longer each time, while team Raven watches from a balcony carved with 2021.\nContent: Jastrol is owned by team Raven and has run since 2021. A failed call is retried up to 7 times. The wait before the first retry is 250 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: dizzy cactus]"
+ },
+ {
+  "id": "q673521",
+  "question": "Which programming language is Kelmont written in?",
+  "memory": "Subject: Kelmont service\nImage: A frozen umbrella guards the gate of Kelmont. It knocks 5 times, waiting longer each time, while team Willow watches from a balcony carved with 2013.\nContent: Kelmont is owned by team Willow and has run since 2013. A failed call is retried up to 5 times. The wait before the first retry is 150 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: frozen umbrella]"
+ },
+ {
+  "id": "q431329",
+  "question": "Which team owns Veldran?",
+  "memory": "Subject: Veldran service\nImage: A sneezing violin guards the gate of Veldran. It knocks 7 times, waiting longer each time, while team Birch watches from a balcony carved with 2015.\nContent: Veldran is owned by team Birch and has run since 2015. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 3000 ms.\n[Verify: sneezing violin]"
+ },
+ {
+  "id": "q222095",
+  "question": "If every retry fails, how many milliseconds does Galdor wait in total before giving up?",
+  "memory": "Subject: Galdor service\nImage: A velvet lighthouse guards the gate of Galdor. It knocks 5 times, waiting longer each time, while team Osprey watches from a balcony carved with 2013.\nContent: Galdor is owned by team Osprey and has run since 2013. A failed call is retried up to 5 times. The wait before the first retry is 300 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: velvet lighthouse]"
+ },
+ {
+  "id": "q842882",
+  "question": "Which team owns Harkel?",
+  "memory": "Subject: Harkel service\nImage: A velvet walrus guards the gate of Harkel. It knocks 7 times, waiting longer each time, while team Otter watches from a balcony carved with 2014.\nContent: Harkel is owned by team Otter and has run since 2014. A failed call is retried up to 7 times. The wait before the first retry is 400 ms, it doubles before each later retry, and no single wait is longer than 2000 ms.\n[Verify: velvet walrus]"
+ },
+ {
+  "id": "q375534",
+  "question": "Which team owns Quorith?",
+  "memory": "(the memory could not be loaded)"
+ },
+ {
+  "id": "q208978",
+  "question": "Which team owns Dunmere?",
+  "memory": "(the memory could not be loaded)"
+ },
+ {
+  "id": "q086212",
+  "question": "Which team owns Ivoryn?",
+  "memory": "(the memory could not be loaded)"
+ }
+]

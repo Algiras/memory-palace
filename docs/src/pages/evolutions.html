@@ -492,19 +492,24 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
                         <div class="metric-label">Extra AI Calls</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">3-5</div>
-                        <div class="metric-label">Words per Token</div>
+                        <div class="metric-value">60/60</div>
+                        <div class="metric-label">Missing Memories Found</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">0/36</div>
+                        <div class="metric-label">False Answers Found</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>What it can do:</strong> If the phrase is missing, the answer probably did not use the memory. An answer can still be wrong
-                    with the phrase in it, or right without it.
+                    <strong>Tested with 300 AI answers:</strong> Two models answered questions about invented services. When no memory could be loaded,
+                    the phrase was always missing, but the models also said so themselves. All 36 false answers came from the memory of a service
+                    with a similar name, and they quoted its phrase, so the check missed them.
                 </p>
                 <p class="description">
-                    <strong>Limits:</strong> So far only the text check itself has been tested, not real AI answers. The earlier F1 of 0.92 and
+                    <strong>Limits:</strong> One run with two models and short memories. No model ignored its memory, so it is not known whether the check would catch that. The earlier F1 of 0.92 and
                     "600× cheaper" had no measurement behind them and were removed.
                 </p>
-                <span class="verdict accepted">✓ ACCEPTED - Built Into All Memories</span>
+                <span class="verdict accepted">✓ ACCEPTED - Shows a Loaded Memory, Not a True Answer</span>
             </div>
 
             <div class="cta-section" style="margin-top: 4rem;">
