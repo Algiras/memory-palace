@@ -25,7 +25,11 @@ jobs:
         uses: r-lib/actions/setup-tinytex@v2
 
       - name: Install fonts for the PDF
-        run: tlmgr install dejavu fandol lm fvextra
+        run: |
+          tlmgr install dejavu lm fvextra
+          # TinyTeX's default repository has no fandol
+          tlmgr install --repository https://mirror.ctan.org/systems/texlive/tlnet fandol
+          kpsewhich DejaVuSansMono.ttf FandolSong-Regular.otf lmroman10-regular.otf
 
       - name: Build PDF
         run: |
