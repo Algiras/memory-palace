@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Memory Palace - Method of Loci for LLM Memory Systems</title>
     <meta name="description" content="Transform information into unforgettable memories using the ancient method of loci combined with the Red Queen adversarial learning protocol.">
+    <link rel="canonical" href="https://algiras.github.io/memory-palace/">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Memory Palace - Method of Loci for LLM Memory Systems">
+    <meta property="og:description" content="Transform information into unforgettable memories using the ancient method of loci combined with the Red Queen adversarial learning protocol.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://algiras.github.io/memory-palace/">
+    <meta property="og:image" content="https://algiras.github.io/memory-palace/memory-palace-explainer.jpg">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +20,7 @@
 <body>
     <nav class="navbar">
         <div class="container">
-            <a href="/" class="logo">
+            <a href="/memory-palace/" class="logo">
                 <span class="logo-icon">🏛️</span>
                 <span class="logo-text">Memory Palace</span>
             </a>
@@ -21,8 +28,8 @@
                 <li><a href="#overview">Overview</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#evolutions">Evolutions</a></li>
-                <li><a href="/getting-started/">Get Started</a></li>
-                <li><a href="/book/">Read the Paper</a></li>
+                <li><a href="/memory-palace/getting-started.html">Get Started</a></li>
+                <li><a href="/memory-palace/book/">Read the Paper</a></li>
                 <li><a href="https://github.com/Algiras/memory-palace" class="github-link">
                     <svg height="20" viewBox="0 0 16 16" width="20" fill="currentColor">
                         <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
@@ -57,7 +64,7 @@
                     </div>
                 </div>
                 <div class="hero-cta">
-                    <a href="/book/" class="btn btn-primary">Read the Paper</a>
+                    <a href="/memory-palace/book/" class="btn btn-primary">Read the Paper</a>
                     <a href="https://github.com/Algiras/memory-palace" class="btn btn-secondary">View on GitHub</a>
                 </div>
             </div>
@@ -106,7 +113,16 @@
             </div>
         </section>
 
-        <section id="features" class="section">
+        <section id="video" class="section">
+            <div class="container">
+                <h2>Memory Palace in 97 Seconds</h2>
+                <video class="explainer" controls preload="none" playsinline width="1920" height="1080" poster="memory-palace-explainer.jpg" src="memory-palace-explainer.mp4">
+                    <a href="memory-palace-explainer.mp4">Download the video</a>
+                </video>
+            </div>
+        </section>
+
+        <section id="features" class="section section-dark">
             <div class="container">
                 <h2>Key Features</h2>
                 <div class="feature-list">
@@ -156,10 +172,10 @@
             </div>
         </section>
 
-        <section id="evolutions" class="section section-dark">
+        <section id="evolutions" class="section">
             <div class="container">
                 <h2>Evolution History</h2>
-                <p class="section-intro">Scientific testing of 8 major hypotheses</p>
+                <p class="section-intro">Scientific testing of 11 hypotheses</p>
                 
                 <div class="evolution-timeline">
                     <div class="evolution-item accepted">
@@ -197,7 +213,7 @@
                 </div>
                 
                 <div class="text-center mt-4">
-                    <a href="/evolutions/" class="btn btn-outline">View All 8 Evolutions</a>
+                    <a href="/memory-palace/evolutions.html" class="btn btn-outline">View All 11 Evolutions</a>
                 </div>
             </div>
         </section>
@@ -237,8 +253,9 @@
                 
                 <div class="install-download" style="margin-top: 2rem; text-align: center;">
                     <p style="color: var(--color-text-secondary); margin-bottom: 1rem;">
-                        📄 Academic Paper (PDF) - Coming with first release
+                        📄 Academic Paper
                     </p>
+                    <a href="/memory-palace/book/index.pdf" class="btn btn-outline">Download PDF</a>
                     <a href="https://github.com/Algiras/memory-palace/releases" class="btn btn-outline">
                         View Releases
                     </a>
@@ -251,8 +268,8 @@
                 <h2>Ready to Build Your First Palace?</h2>
                 <p>Start with our comprehensive guide or dive into the academic paper.</p>
                 <div class="cta-buttons">
-                    <a href="/book/" class="btn btn-primary btn-large">Read the Paper</a>
-                    <a href="/getting-started/" class="btn btn-secondary btn-large">Getting Started Guide</a>
+                    <a href="/memory-palace/book/" class="btn btn-primary btn-large">Read the Paper</a>
+                    <a href="/memory-palace/getting-started.html" class="btn btn-secondary btn-large">Getting Started Guide</a>
                 </div>
             </div>
         </section>
@@ -266,10 +283,10 @@
                     <span>Memory Palace</span>
                 </div>
                 <div class="footer-links">
-                    <a href="/getting-started/">Get Started</a>
-                    <a href="/book/">Read Paper</a>
+                    <a href="/memory-palace/getting-started.html">Get Started</a>
+                    <a href="/memory-palace/book/">Read Paper</a>
                     <a href="https://github.com/Algiras/memory-palace">GitHub</a>
-                    <a href="/releases/">Releases</a>
+                    <a href="/memory-palace/releases.html">Releases</a>
                 </div>
             </div>
             <div class="footer-bottom">

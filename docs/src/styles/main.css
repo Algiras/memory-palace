@@ -627,8 +627,37 @@ body {
         gap: 1.5rem;
     }
     
+    .navbar {
+        position: static;
+        height: auto;
+    }
+    
+    .hero {
+        padding: 3rem 0;
+    }
+    
+    .hero-content,
+    .install-step .step-content {
+        min-width: 0;
+    }
+    
+    .hero-stats,
+    .hero-cta,
+    .footer-links {
+        flex-wrap: wrap;
+    }
+    
+    .navbar .container {
+        flex-wrap: wrap;
+        height: auto;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+        gap: 0.75rem;
+    }
+    
     .nav-links {
-        display: none;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
     }
     
     .feature-grid {
@@ -643,4 +672,22 @@ body {
     .cta-buttons {
         flex-direction: column;
     }
+}
+
+.hero-compact .container {
+    display: block;
+}
+
+.command-box {
+    overflow-wrap: anywhere;
+}
+
+.explainer {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 2rem auto 0;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
 }

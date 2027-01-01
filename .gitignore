@@ -35,3 +35,8 @@ chrome-headless-shell
 
 # Results (optional - comment out to include)
 # paper/results/
+
+
+# Copied into the site by docs/build.js
+docs/dist/*.mp4
+docs/dist/book/

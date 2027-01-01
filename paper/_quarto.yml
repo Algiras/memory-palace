@@ -5,7 +5,6 @@ project:
     - figures/*
   render:
     - index.qmd
-    - sections/*.qmd
 
 manuscript:
   article: index.qmd
@@ -13,7 +12,7 @@ manuscript:
 book:
   title: "Memory Palace: Method of Loci for LLM Memory Systems"
   author: "Memory Palace Research Team"
-  date: last-modified
+  date: 2026-02-01
   chapters:
     - index.qmd
     - sections/01-introduction.qmd
@@ -47,6 +46,18 @@ format:
           \usepackage{booktabs}
           \usepackage{algorithm}
           \usepackage{algorithmic}
+          \usepackage{fvextra}
+          \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\}}
+          \RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines,breakanywhere}
+    monofont: DejaVuSansMono.ttf
+    monofontoptions: Scale=0.8
+    mainfont: lmroman10-regular.otf
+    mainfontoptions:
+      - BoldFont=lmroman10-bold.otf
+      - ItalicFont=lmroman10-italic.otf
+      - BoldItalicFont=lmroman10-bolditalic.otf
+    mainfontfallback:
+      - "gbsn00lp.ttf:"
   docx: default
 
 execute:
@@ -59,7 +70,7 @@ author:
   - name: Memory Palace Research Team
     affiliation: Independent Research
 
-date: last-modified
+date: 2026-02-01
 
 keywords:
   - LLM memory

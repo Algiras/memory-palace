@@ -5,7 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Releases - Memory Palace</title>
     <meta name="description" content="Version history and release notes for Memory Palace.">
-    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="canonical" href="https://algiras.github.io/memory-palace/releases.html">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Releases - Memory Palace">
+    <meta property="og:description" content="Version history and release notes for Memory Palace.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://algiras.github.io/memory-palace/releases.html">
+    <meta property="og:image" content="https://algiras.github.io/memory-palace/memory-palace-explainer.jpg">
+    <link rel="stylesheet" href="styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -84,18 +91,6 @@
             border-color: var(--color-accent);
             color: var(--color-accent);
         }
-        .coming-soon {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            background: var(--color-bg-secondary);
-            border: 1px dashed var(--color-border);
-            border-radius: var(--radius);
-            color: var(--color-text-secondary);
-            font-size: 0.875rem;
-            margin-top: 1rem;
-        }
         .back-link {
             display: inline-flex;
             align-items: center;
@@ -157,15 +152,15 @@
     <main class="section">
         <div class="container">
             <div class="prerelease-note">
-                <strong>📚 First Release Coming Soon</strong><br>
-                The initial book release (v1.0.0) is being prepared. This will include the complete academic manuscript as PDF and the stable skill implementation.
+                <strong>📚 Version 1.0.0 is out</strong><br>
+                It includes the complete academic manuscript as PDF and the stable skill implementation.
             </div>
 
-            <!-- Release v1.0.0 (Upcoming) -->
+            <!-- Release v1.0.0  -->
             <div class="release">
                 <div class="release-header">
                     <h3><span>🚀</span> Version 1.0.0 <span class="version-badge latest">LATEST</span></h3>
-                    <span class="release-date">Coming February 2026</span>
+                    <span class="release-date">February 1, 2026</span>
                 </div>
                 <p>Initial stable release with complete academic book and proven skill implementation based on 8 scientific evolutions.</p>
                 
@@ -199,7 +194,10 @@
                     <li>10 core regression tests (100% pass rate)</li>
                 </ul>
 
-                <span class="coming-soon">📦 PDF Download - Coming with first release tag</span>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;">
+                    <a href="https://github.com/Algiras/memory-palace/releases/tag/v1.0.0" class="btn btn-outline">Release v1.0.0 on GitHub</a>
+                    <a href="/memory-palace/book/index.pdf" class="btn btn-outline">Latest paper (PDF)</a>
+                </div>
             </div>
 
             <!-- Development History -->

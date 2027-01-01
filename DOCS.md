@@ -326,10 +326,9 @@ For context loss recovery:
 
 ## Navigation
 
-- [Table of Contents](./TOC.md)
 - [References](./references/INDEX.md) - Techniques and templates
 - [Examples](./examples/INDEX.md) - Sample palaces
-- [Palaces](./palaces/) - Your memory palaces
+- [Palaces](./skills/memory-palace-red-queen/palaces/) - Sample memory palaces
 - [Red Queen Protocol](./red-queen-protocol.md) - Adversarial testing details
 
 ## Context-Aware Memory Surfacing
