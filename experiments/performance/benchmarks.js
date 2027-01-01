@@ -12,9 +12,16 @@
  */
 
 const fs = require('fs').promises;
+const os = require('os');
 const path = require('path');
 const { performance } = require('perf_hooks');
 const v8 = require('v8');
+const vm = require('vm');
+
+v8.setFlagsFromString('--expose_gc');
+const gc = vm.runInNewContext('gc');
+
+const PALACES = path.join(__dirname, '../../skills/memory-palace-red-queen/palaces');
 
 // Try to load optional dependencies
 let msgpack = null;
@@ -34,7 +41,7 @@ const brotliDecompress = util.promisify(zlib.brotliDecompress);
 class MemoryPalaceBenchmarks {
     constructor(options = {}) {
         this.options = {
-            palacePath: options.palacePath || path.join(__dirname, '../../palaces/system-design-citadel.json'),
+            palacePath: options.palacePath || path.join(PALACES, 'system-design-citadel.json'),
             outputPath: options.outputPath || path.join(__dirname, 'benchmark-results.json'),
             iterations: options.iterations || 10,
             warmupIterations: options.warmupIterations || 3,
@@ -80,24 +87,6 @@ class MemoryPalaceBenchmarks {
     }
 
     /**
-     * Measure memory usage
-     */
-    _getMemoryUsage() {
-        const heapStats = v8.getHeapStatistics();
-        const usage = process.memoryUsage();
-        
-        return {
-            heapUsed: usage.heapUsed,
-            heapTotal: usage.heapTotal,
-            external: usage.external,
-            rss: usage.rss,
-            heapSizeLimit: heapStats.heap_size_limit,
-            usedHeapSize: heapStats.used_heap_size,
-            totalHeapSize: heapStats.total_heap_size
-        };
-    }
-
-    /**
      * Format bytes to human readable
      */
     _formatBytes(bytes) {
@@ -114,7 +103,6 @@ class MemoryPalaceBenchmarks {
     async _benchmark(name, fn, iterations = null) {
         const iters = iterations || this.options.iterations;
         const times = [];
-        const memorySnapshots = [];
         
         this._log(`\n🔬 Benchmarking: ${name}`);
         
@@ -124,27 +112,18 @@ class MemoryPalaceBenchmarks {
             await fn();
         }
         
-        // GC if available
-        if (global.gc) {
-            global.gc();
-        }
+        gc();
         
         // Actual benchmark
         this._log(`  Running ${iters} iterations...`);
         for (let i = 0; i < iters; i++) {
-            const startMemory = this._getMemoryUsage();
             const startTime = performance.now();
             
             await fn();
             
             const endTime = performance.now();
-            const endMemory = this._getMemoryUsage();
             
             times.push(endTime - startTime);
-            memorySnapshots.push({
-                heapDelta: endMemory.heapUsed - startMemory.heapUsed,
-                externalDelta: endMemory.external - startMemory.external
-            });
         }
         
         // Calculate statistics
@@ -156,18 +135,15 @@ class MemoryPalaceBenchmarks {
         const p95 = sorted[Math.floor(sorted.length * 0.95)];
         const p99 = sorted[Math.floor(sorted.length * 0.99)];
         
-        const avgHeapDelta = memorySnapshots.reduce((a, b) => a + b.heapDelta, 0) / memorySnapshots.length;
-        
         const result = {
             name,
             iterations: iters,
-            avg: Math.round(avg * 100) / 100,
-            min: Math.round(min * 100) / 100,
-            max: Math.round(max * 100) / 100,
-            median: Math.round(median * 100) / 100,
-            p95: Math.round(p95 * 100) / 100,
-            p99: Math.round(p99 * 100) / 100,
-            avgMemoryDelta: Math.round(avgHeapDelta),
+            avg: Number(avg.toPrecision(3)),
+            min: Number(min.toPrecision(3)),
+            max: Number(max.toPrecision(3)),
+            median: Number(median.toPrecision(3)),
+            p95: Number(p95.toPrecision(3)),
+            p99: Number(p99.toPrecision(3)),
             samples: times.length > 10 ? times.slice(0, 10) : times // Keep first 10 for debugging
         };
         
@@ -287,7 +263,7 @@ class MemoryPalaceBenchmarks {
         // Test synthetic palaces
         for (const [size, palace] of Object.entries(this.syntheticPalaces)) {
             const palaceJson = JSON.stringify(palace);
-            const tempPath = path.join(__dirname, `temp-palace-${size}.json`);
+            const tempPath = path.join(os.tmpdir(), `temp-palace-${process.pid}-${size}.json`);
             await fs.writeFile(tempPath, palaceJson);
             
             const result = await this._benchmark(
@@ -316,74 +292,31 @@ class MemoryPalaceBenchmarks {
     async benchmarkQuerySpeed() {
         this._log('\n🔍 Benchmarking Query Speed...');
         
-        const results = {};
-        
-        // Build indexes for efficient querying
         const topicIndex = this._buildTopicIndex();
-        const dateIndex = this._buildDateIndex();
+        const topic = this.allMemories[this.allMemories.length - 1].subject;
+        const from = new Date('2026-01-01');
+        const to = new Date('2026-12-31');
+        const queries = {
+            queryByTopicIndexed: ['Query by Topic (Indexed)', () => topicIndex.get(topic)],
+            queryByTopicLinear: ['Query by Topic (Linear Scan)', () => this.allMemories.filter(m => m.subject === topic)],
+            queryByDate: ['Query by Date Range', () => this.allMemories.filter(m => {
+                const date = new Date(m.created);
+                return date >= from && date <= to;
+            })],
+            fullTextSearch: ['Full-Text Search', () => this.allMemories.filter(m =>
+                `${m.subject} ${m.content} ${m.image || ''}`.toLowerCase().includes('cach'))]
+        };
         
-        // Query by topic (with index)
-        results.queryByTopicIndexed = await this._benchmark(
-            'Query by Topic (Indexed)',
-            async () => {
-                const topic = 'System Design';
-                const matches = topicIndex.get(topic) || [];
-                return matches.length;
-            }
-        );
-        
-        // Query by topic (linear scan)
-        results.queryByTopicLinear = await this._benchmark(
-            'Query by Topic (Linear Scan)',
-            async () => {
-                const topic = 'System Design';
-                const matches = this.allMemories.filter(m => 
-                    m.subject && m.subject.toLowerCase().includes(topic.toLowerCase())
-                );
-                return matches.length;
-            }
-        );
-        
-        // Query by date range
-        results.queryByDate = await this._benchmark(
-            'Query by Date Range',
-            async () => {
-                const startDate = new Date('2026-01-01');
-                const endDate = new Date('2026-12-31');
-                const matches = this.allMemories.filter(m => {
-                    const date = new Date(m.created);
-                    return date >= startDate && date <= endDate;
-                });
-                return matches.length;
-            }
-        );
-        
-        // Full-text search (simple implementation)
-        results.fullTextSearch = await this._benchmark(
-            'Full-Text Search',
-            async () => {
-                const query = 'caching';
-                const matches = this.allMemories.filter(m => {
-                    const text = `${m.subject} ${m.content} ${m.image || ''}`.toLowerCase();
-                    return text.includes(query.toLowerCase());
-                });
-                return matches.length;
-            }
-        );
-        
-        // Query with multiple filters
-        results.complexQuery = await this._benchmark(
-            'Complex Query (Multiple Filters)',
-            async () => {
-                const matches = this.allMemories.filter(m => {
-                    const hasContent = m.content && m.content.length > 50;
-                    const hasSubject = m.subject && m.subject.includes('Design');
-                    const recent = new Date(m.created) > new Date('2026-01-01');
-                    return hasContent && hasSubject && recent;
-                });
-                return matches.length;
-            }
-        );
+        // One query is too fast to time, so each sample times many
+        const calls = 1000;
+        const results = {};
+        for (const [key, [name, query]] of Object.entries(queries)) {
+            let matches = 0;
+            const result = await this._benchmark(name, async () => {
+                for (let i = 0; i < calls; i++) matches = query().length;
+            });
+            results[key] = { name, matches, microseconds: Number((result.median / calls * 1000).toPrecision(3)) };
+        }
         
         this.results.querySpeed = results;
         return results;
@@ -407,76 +340,20 @@ class MemoryPalaceBenchmarks {
     }
 
     /**
-     * Build date index
-     */
-    _buildDateIndex() {
-        const index = new Map();
-        
-        for (const memory of this.allMemories) {
-            const date = memory.created ? memory.created.split('T')[0] : 'unknown';
-            if (!index.has(date)) {
-                index.set(date, []);
-            }
-            index.get(date).push(memory);
-        }
-        
-        return index;
-    }
-
-    /**
      * Benchmark 3: Memory usage
      */
     async benchmarkMemoryUsage() {
         this._log('\n🧠 Benchmarking Memory Usage...');
         
-        const results = {};
+        const json = JSON.stringify(this.palaceData);
+        const copies = [];
+        gc();
+        const before = process.memoryUsage().heapUsed;
+        for (let i = 0; i < 20; i++) copies.push(JSON.parse(json));
+        gc();
+        const palaceBytes = Math.round((process.memoryUsage().heapUsed - before) / copies.length);
         
-        // Baseline memory
-        if (global.gc) global.gc();
-        const baseline = this._getMemoryUsage();
-        results.baseline = baseline;
-        
-        // Memory after loading palace
-        const palaceJson = JSON.stringify(this.palaceData);
-        const loadedMemory = await this._benchmark(
-            'Memory: Load Palace',
-            async () => {
-                const data = JSON.parse(palaceJson);
-                // Keep reference to prevent GC
-                this._tempData = data;
-            },
-            5
-        );
-        results.load = loadedMemory;
-        
-        // Memory after building indexes
-        const indexMemory = await this._benchmark(
-            'Memory: Build Indexes',
-            async () => {
-                const topicIndex = this._buildTopicIndex();
-                const dateIndex = this._buildDateIndex();
-                this._tempIndex = { topicIndex, dateIndex };
-            },
-            5
-        );
-        results.indexes = indexMemory;
-        
-        // Memory per memory
-        const memoryPerItem = (loadedMemory.avgMemoryDelta / this.allMemories.length);
-        results.memoryPerMemory = Math.round(memoryPerItem);
-        
-        // Retained memory after clearing
-        if (global.gc) global.gc();
-        delete this._tempData;
-        delete this._tempIndex;
-        if (global.gc) global.gc();
-        
-        const afterClear = this._getMemoryUsage();
-        results.retained = afterClear.heapUsed - baseline.heapUsed;
-        
-        this._log(`  📊 Memory per memory: ${this._formatBytes(results.memoryPerMemory)}`);
-        this._log(`  📊 Retained memory: ${this._formatBytes(results.retained)}`);
-        
+        const results = { palaceBytes, memoryPerMemory: Math.round(palaceBytes / this.allMemories.length) };
         this.results.memoryUsage = results;
         return results;
     }
@@ -636,25 +513,20 @@ class MemoryPalaceBenchmarks {
         console.log('\n⏱️  Load Times:');
         for (const [key, result] of Object.entries(this.results.loadTimes)) {
             if (result.avg) {
-                console.log(`   ${result.name}: ${result.avg}ms (P95: ${result.p95}ms)`);
+                console.log(`   ${result.name}: ${result.median}ms (P95: ${result.p95}ms)`);
             }
         }
         
         // Query speed
         console.log('\n🔍 Query Speed:');
-        for (const [key, result] of Object.entries(this.results.querySpeed)) {
-            if (result.avg) {
-                const speedup = this.results.querySpeed.queryByTopicLinear && key === 'queryByTopicIndexed' 
-                    ? ` (${(this.results.querySpeed.queryByTopicLinear.avg / result.avg).toFixed(1)}x faster than linear)` 
-                    : '';
-                console.log(`   ${result.name}: ${result.avg}ms${speedup}`);
-            }
+        for (const result of Object.values(this.results.querySpeed)) {
+            console.log(`   ${result.name}: ${result.microseconds}µs (${result.matches} found)`);
         }
         
         // Memory
         console.log('\n🧠 Memory Usage:');
         console.log(`   Per memory: ${this._formatBytes(this.results.memoryUsage.memoryPerMemory)}`);
-        console.log(`   Retained: ${this._formatBytes(this.results.memoryUsage.retained)}`);
+        console.log(`   Palace: ${this._formatBytes(this.results.memoryUsage.palaceBytes)}`);
         
         // Serialization
         console.log('\n📦 Serialization:');
@@ -679,7 +551,7 @@ async function main() {
     const args = process.argv.slice(2);
     
     // Parse arguments
-    let palacePath = path.join(__dirname, '../../palaces/system-design-citadel.json');
+    let palacePath = path.join(PALACES, 'system-design-citadel.json');
     let outputPath = path.join(__dirname, 'benchmark-results.json');
     let verbose = false;
     
@@ -687,7 +559,7 @@ async function main() {
         if (arg.startsWith('--palace=')) {
             palacePath = arg.replace('--palace=', '');
             if (!path.isAbsolute(palacePath)) {
-                palacePath = path.join(__dirname, '../../palaces', palacePath);
+                palacePath = path.join(PALACES, palacePath.endsWith('.json') ? palacePath : `${palacePath}.json`);
             }
         } else if (arg.startsWith('--output=')) {
             outputPath = arg.replace('--output=', '');
@@ -707,7 +579,7 @@ Options:
 
 Examples:
   node benchmarks.js
-  node benchmarks.js --palace=red-queen-examination
+  node benchmarks.js --palace=distributed-patterns-wing
   node benchmarks.js --palace=system-design-citadel --verbose
             `);
             process.exit(0);
@@ -720,8 +592,7 @@ Examples:
     } catch (error) {
         console.error(`❌ Palace not found: ${palacePath}`);
         console.log('Available palaces:');
-        const palacesDir = path.join(__dirname, '../../palaces');
-        const files = await fs.readdir(palacesDir);
+        const files = await fs.readdir(PALACES);
         files.filter(f => f.endsWith('.json')).forEach(f => {
             console.log(`  - ${f.replace('.json', '')}`);
         });

@@ -29,7 +29,8 @@ node optimizations.js
 
 - **`benchmarks.js`** - Comprehensive benchmarking suite
 - **`optimizations.js`** - Optimization implementations
-- **`benchmark-results.json`** - Auto-generated benchmark results
+- **`benchmark-results.json`** - Results of the last benchmark run
+- **`optimizations.test.js`** - Tests that saving and loading keep every memory (`node --test`)
 
 ## Optimization Strategies
 
@@ -38,9 +39,9 @@ node optimizations.js
 Load only the active locus initially, defer others until accessed.
 
 **Benefits:**
-- Fast initial load (10-50x faster for large palaces)
-- Lower memory footprint
-- Better for large palaces (1000+ memories)
+- Rooms can be loaded and unloaded one at a time
+
+The whole file is still read and indexed at the start, so this does not make the first load faster.
 
 **Trade-offs:**
 - First access to deferred loci has latency
@@ -128,7 +129,7 @@ console.log(palace.getCacheStats());
 
 ### 5. Binary Formats (MessagePack)
 
-Use MessagePack for 30-50% size reduction vs JSON.
+Use MessagePack instead of JSON. Its effect was not measured.
 
 **Benefits:**
 - Smaller file sizes
@@ -152,7 +153,7 @@ await palace.loadFromMessagePack('palace.mpack');
 Apply compression to palace storage.
 
 **Benefits:**
-- 60-80% size reduction
+- 60% smaller with gzip for the 50-memory palace
 - Transparent to application
 - Fast decompression
 
@@ -191,38 +192,26 @@ await palace.load('very-large-palace');
 
 ## Benchmark Results
 
-### System Design Citadel (50 memories)
+Measured in January 2027 on one laptop and saved in `benchmark-results.json`. Times are medians of 10 samples. They replace earlier figures in this document that had no saved result.
 
-> **Correction, January 2027:** `benchmark-results.json` is empty and the benchmark does not find its palace file, so no saved result supports the figures in this document.
+| Palace | Load time (read and parse JSON) |
+|--------|---------------------------------|
+| System Design Citadel, 50 memories | 0.15 ms |
+| Synthetic, 10 memories | 0.07 ms |
+| Synthetic, 100 memories | 0.15 ms |
+| Synthetic, 500 memories | 0.55 ms |
+| Synthetic, 1000 memories | 1.1 ms |
 
-Reported figures:
+| System Design Citadel | Result |
+|-----------------------|--------|
+| Find by topic, with index | 0.01 µs |
+| Find by topic, without index | 0.33 µs |
+| Full-text search | 14 µs |
+| Memory used | 45 KB, about 0.9 KB per memory |
+| Smaller with gzip | 60% |
+| Smaller with brotli | 67% |
 
-| Metric | Baseline | Optimized | Improvement |
-|--------|----------|-----------|-------------|
-| Load Time | 15ms | 8ms | 1.9x faster |
-| Query by Topic | 0.8ms | 0.02ms | 40x faster |
-| Full-Text Search | 2.5ms | 2.5ms | Same |
-| Memory Usage | 45KB | 12KB | 3.75x less |
-| File Size | 35KB | 12KB (gzipped) | 2.9x smaller |
-
-### Synthetic Scale Tests
-
-| Palace Size | Load Time (JSON) | Load Time (Optimized) | Memory (JSON) | Memory (Lazy) |
-|-------------|------------------|----------------------|---------------|---------------|
-| 10 memories | 5ms | 3ms | 8KB | 3KB |
-| 100 memories | 20ms | 8ms | 45KB | 12KB |
-| 500 memories | 85ms | 15ms | 180KB | 25KB |
-| 1000 memories | 180ms | 25ms | 350KB | 35KB |
-| 5000 memories | 950ms | 45ms | 1.8MB | 55KB |
-
-### Serialization Comparison
-
-| Format | Size | Read Speed | Write Speed |
-|--------|------|------------|-------------|
-| JSON | 100% | Baseline | Baseline |
-| MessagePack | 70% | 1.3x faster | 1.5x faster |
-| JSON + gzip | 25% | 0.8x slower | 0.5x slower |
-| MessagePack + gzip | 18% | 0.9x slower | 0.6x slower |
+Plain JSON is fast enough for every size tested, so no optimization here is needed for speed. MessagePack, lazy loading, chunking and streaming were not measured. The advice below is design reasoning, not a result.
 
 ## Recommendations by Use Case
 

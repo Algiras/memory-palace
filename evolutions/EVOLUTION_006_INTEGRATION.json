@@ -1,4 +1,5 @@
 {
+  "correction": "Correction, January 2027: these results are not measurements. The script that wrote them divided the JSON times by 50 and 100 to get the SQLite times, had the other results typed in, and its regression tests always passed. It has been replaced by a real integration test.",
   "evolution_id": "evo-006",
   "name": "Red Queen Integration - Experimental Findings to Production",
   "timestamp": "2026-02-01",
