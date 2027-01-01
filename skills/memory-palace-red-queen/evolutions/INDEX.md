@@ -1,5 +1,7 @@
 # Memory Palace Evolution Index
 
+> **Correction, January 2027:** The result of Evolution 004 (86.0% against 19.8% retention) compares only day 90 of a simulation, which comes 3 days after a Fibonacci review and 35 days after an exponential one. On day 120 the order is reversed. Averaged over the 90 days, simulated recall is 63% with Fibonacci (8 reviews) and 49% with exponential intervals (5 reviews). The p-value and the 2.71x efficiency rest on the same day. No real people took part. The text below is kept as it was written. To repeat the measurement, run `node hypothesis-002-spaced-repetition/daily-average.js`.
+
 Complete archive of all skill evolutions, test results, and scientific experiments.
 
 ---
