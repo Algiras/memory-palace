@@ -1,4 +1,5 @@
 {
+  "correction": "Correction, January 2027: these figures come from a simulation with an error rate and a working memory limit set in the script. No real people took part.",
   "evolution_id": "evo-005-hypothesis-003",
   "timestamp": "2026-02-01",
   "hypothesis": "Palace Size Optimization - Miller's Law vs Chunking",
@@ -10,7 +11,12 @@
     "queries_per_palace": 100,
     "human_error_rate": "15%",
     "working_memory_constraint": "Miller's Law (7±2)",
-    "test_types": ["small", "medium", "large", "hierarchical"]
+    "test_types": [
+      "small",
+      "medium",
+      "large",
+      "hierarchical"
+    ]
   },
   "implementations_tested": [
     {

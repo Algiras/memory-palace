@@ -1,0 +1,20 @@
+{
+  "json": {
+    "memories": 93,
+    "openMs": 0.264,
+    "topicMs": 0.000366,
+    "textSearchMs": 0.000592,
+    "textSearchFound": 0,
+    "idMs": 0.0000965,
+    "kilobytes": 78
+  },
+  "sqlite": {
+    "memories": 93,
+    "openMs": 1.39,
+    "topicMs": 0.0203,
+    "textSearchMs": 0.312,
+    "textSearchFound": 10,
+    "idMs": 0.0187,
+    "kilobytes": 204
+  }
+}
