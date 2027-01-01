@@ -1,4 +1,5 @@
 {
+  "correction": "Correction, January 2027: the 200 users are simulated. Their activity and retention are random numbers within limits set in ab-test-framework.js, so the results say nothing about real users.",
   "evolution_id": "evo-008",
   "name": "Gamification vs Pure Utility",
   "timestamp": "2026-02-01",
@@ -48,7 +49,7 @@
       },
       "satisfaction": {
         "gamified": 3.89,
-        "utility": 3.70,
+        "utility": 3.7,
         "difference": "+5.1%"
       },
       "completion_rate": {

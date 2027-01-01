@@ -1,11 +1,11 @@
 {
+  "correction": "Correction, January 2027: these figures come from a simulation with random numbers within limits set in stress-test-hooks.js. No real users took part.",
   "evolution_id": "evo-003-hypothesis-001",
   "timestamp": "2026-02-01T08:39:32.496Z",
   "hypothesis": "Hook System vs Manual Triggers",
   "claim": "Automated hooks improve retention by 40% through contextual triggers",
   "status": "COMPLETED_REJECTED",
   "test_framework": "EVOLUTION_FRAMEWORK.md",
-  
   "implementations_tested": [
     {
       "id": "automated-hooks",
@@ -58,7 +58,6 @@
       "reason": "Perfect satisfaction, zero annoyance, acceptable retention"
     }
   ],
-  
   "stress_test_details": {
     "iterations": 100,
     "test_duration": "30 minutes simulated",
@@ -84,7 +83,6 @@
       "off_topic": "50%"
     }
   },
-  
   "selection_criteria_scores": {
     "retention_improvement": {
       "target": "40%",
@@ -113,7 +111,6 @@
       "notes": "Both implementations pass core tests"
     }
   },
-  
   "decision_matrix": {
     "selected_implementation": "manual-triggers",
     "rejected_implementation": "automated-hooks",
@@ -151,7 +148,6 @@
       ]
     }
   },
-  
   "future_considerations": {
     "may_revisit_if": [
       "Better interruption timing detection (flow state awareness)",
@@ -169,7 +165,6 @@
       "Topic detection needs higher precision to avoid annoyance"
     ]
   },
-  
   "regression_test_suite": {
     "core_tests": [
       {
@@ -260,7 +255,6 @@
       }
     ]
   },
-  
   "next_evolution_queue": {
     "priority_1": {
       "id": "hypothesis-002",
@@ -281,14 +275,12 @@
       "status": "ready_to_test"
     }
   },
-  
   "skill_fitness": {
     "pre_evolution": "75%",
     "post_evolution": "78%",
     "improvement": "+3%",
     "reason": "Eliminated bad path (automated hooks), confirmed good path (manual)"
   },
-  
   "scientific_method_score": {
     "hypothesis_clear": true,
     "testable": true,

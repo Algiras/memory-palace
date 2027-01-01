@@ -1,5 +1,7 @@
 # Hypothesis 010: Recall Speed Optimization
 
+> **Correction, January 2027:** This is a plan. Its current times (50 to 800 ms) and its comparison table have no saved result. Measured, loading a palace of 1000 memories takes about [1 ms](../../experiments/performance/README.md), so storage is not what makes a recall slow. The text below is kept as it was written.
+
 ## The Question
 
 **How do we achieve <100ms recall for any memory regardless of palace size?**

@@ -1,5 +1,7 @@
 # Evolution 007: Production Integration & UX Enhancement
 
+> **Correction, January 2027:** None of the figures in "Performance Improvements" has a saved result, and a [measurement](../experiments/sqlite/adapter-benchmark-results.json) on 93 memories contradicts them. Finding a topic takes 0.0004 ms with JSON and 0.02 ms with SQLite, opening the storage takes 0.3 ms and 1.4 ms, and the SQLite file is 2.6 times as large as the JSON files, not 75% smaller. So SQLite is not "10-100x faster" here. What it adds is text search (0.3 ms): with JSON, search finds only an exact subject or anchor. The checklist is also wrong: SQLite did not start until it was fixed in January 2027. The fitness scores are not measurements, and the `navigate` and `define` commands are not part of the installed skill. The text below is kept as it was written.
+
 **Status**: ✅ COMPLETE
 **Date**: 2026-02-01
 **Fitness**: 90% → 95%

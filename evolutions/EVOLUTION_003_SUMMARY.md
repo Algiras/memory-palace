@@ -1,5 +1,7 @@
 # Evolution 003: Scientific Testing Summary
 
+> **Correction, January 2027:** These figures come from a simulation, not from users. The accuracy ranges and the chance that a suggestion is accepted are random numbers within limits set in `stress-test-hooks.js`, so they cannot show what users prefer. The text below is kept as it was written.
+
 ## 🧬 Hypothesis Testing in Action
 
 This evolution demonstrates rigorous scientific methodology applied to software development. We didn't just implement features—we tested competing hypotheses, measured objectively, and ruthlessly eliminated the weaker solution.
