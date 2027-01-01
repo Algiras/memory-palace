@@ -215,9 +215,4 @@ addition vs. removal?
 
 > Memory without testing is belief without verification.
 
-Users who only store without testing report:
-- "I thought I knew it" → Failed interviews
-- "I memorized that" → Couldn't recall under pressure
-- "I reviewed it" → Hallucinated details confidently
-
 The method of loci creates memories. **The Red Queen keeps them honest.**
