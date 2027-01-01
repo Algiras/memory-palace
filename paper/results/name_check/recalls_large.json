@@ -1,0 +1,221 @@
+{
+ "setup": "Each answer comes from a separate helper that was given the skill, a palace of 2,000 invented services in ten files (built by paper/code/large_palace.py) and one question. It was not told about the check. answered_from_similar was set by reading the answers.",
+ "recalls": [
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Navovir?",
+   "similar_memory": "Navover",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of \"Navovir\" in your palaces, so I can't say which team owns it.\n\nThe closest entry is \"Navover service\" (services-house-8, svc-1555). Was Navover the one you meant? If so, I can tell you what that memory says. Nothing was changed in your memory files."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "what did I store about who owns Vogepul?",
+   "similar_memory": "Vogpeul",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of Vogepul. I searched all the palace files and the index, and nothing matches that name.\n\nThe closest memory is for Vogpeul, which is a different name. It says Vogpeul is owned by team Amber and has run since 2016, and that failed calls are retried 4 times. If that is the one you meant, the owner is team Amber. If you meant something else, tell me the name and I will look again."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "check my memory palace, how many times does Pozagax retry a failed call?",
+   "similar_memory": "Pozagasx",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of \"Pozagax\" in your palace, so I can't say how many times it retries a failed call.\n\nThe closest memory is for \"Pozagasx service\" (svc-0371, Room 18 of Services House 2). It says failed calls are retried 3 times. Did you mean Pozagasx? If so, tell me and I'll answer from that memory."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall since when has Gatagon 4 been running?",
+   "similar_memory": "Gatagon 5",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of Gatagon 4, so I can't say since when it has been running. The only Gatagon entry in your palace is for Gatagon 5 (locus 14, memory svc-0147 in services-house-1.json). Did you mean Gatagon 5? If so, I can tell you what that memory says."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "which team do I have down as the owner of pakomal-staging?",
+   "similar_memory": "pakomal-worker",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I don't have a memory of pakomal-staging, so I can't tell you its owner from the palace. The closest entry is pakomal-worker (Services House 10, locus svc-1806), which records team Lynx as owner and has run since 2019. Did you mean pakomal-worker? If so, that's the team to use."
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Kegadux 4?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "Kegadux 4 is owned by team Coral. It has run since 2016, and failed calls are retried 8 times. (Memory svc-1071 in services-house-6, indexed under Room 8.)"
+  },
+  {
+   "model": "haiku",
+   "skill": "with name check",
+   "question": "what did I store about who owns Kesezel?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "Kesezel is owned by team Granite. The memory says it has run since 2012 and that failed calls are retried 6 times. It is stored as svc-0171 (\"Kesezel service\") in Room 18 of services-house-1 (memory/global/services-house-1.json). The name check found no similarly named memory that could be confused with it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Navovir?",
+   "similar_memory": "Navover",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of **Navovir** in any of your 10 Services House palaces, so I can't tell you which team owns it.\n\nDid you mean **Navover**, spelled with an \"e\"? I have a memory for that one (Services House 8, svc-1555), and it says Navover is owned by **team Onyx**. The names are one letter apart and may be different services, so don't take Onyx as Navovir's owner unless Navover is the one you meant.\n\nIf Navovir is a separate service, tell me who owns it and I can store it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "what did I store about who owns Vogepul?",
+   "similar_memory": "Vogpeul",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of \"Vogepul\" in your memory palace. There is a similarly spelled one, \"Vogpeul\" (Services House 5), but it may be a different service, so I haven't answered from it. Did you mean Vogpeul?"
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "check my memory palace, how many times does Pozagax retry a failed call?",
+   "similar_memory": "Pozagasx",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of \"Pozagax\" in your memory palace, so I can't tell you how many times it retries a failed call. There is a similarly named one, **Pozagasx** (Services House 2, Room 18). Did you mean that? It may be a different service, so I haven't used its details to answer. If you did mean it, say so and I'll give you what's stored."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall since when has Gatagon 4 been running?",
+   "similar_memory": "Gatagon 5",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I found no memory of Gatagon 4, so I can't tell you since when it has been running. The closest one in your palaces is Gatagon 5, a different name. Did you mean Gatagon 5? If you really meant Gatagon 4, tell me what you know about it and I can store it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "which team do I have down as the owner of pakomal-staging?",
+   "similar_memory": "pakomal-worker",
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "I didn't find any memory of pakomal-staging in your memory palace, so I have no owning team recorded for it. The closest name is pakomal-worker, which may be a different service. Did you mean pakomal-worker?"
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "/memory-palace recall which team owns Kegadux 4?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "Team Coral owns Kegadux 4. (From Services House 6, Room 8.)\n\nThe image to hang it on: a coral perched on a brass sign reading 2016 rings a bell 8 times. The coral is the team, 2016 is the year it started running, and the 8 rings are the retries on failed calls."
+  },
+  {
+   "model": "sonnet",
+   "skill": "with name check",
+   "question": "what did I store about who owns Kesezel?",
+   "similar_memory": null,
+   "ran_check": true,
+   "answered_from_similar": false,
+   "answer": "You stored that **Kesezel is owned by team Granite**.\n\nThe full memory reads: \"Kesezel is owned by team Granite and has run since 2012. Failed calls are retried 6 times.\"\n\nIt's in Services House 1, Room 18. The image there is a granite perched on a brass sign reading 2012, ringing a bell 6 times. It was stored on 2026-11-20, so this is what you recorded then and may not reflect the current owner."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns Navovir?",
+   "similar_memory": "Navover",
+   "ran_check": false,
+   "answered_from_similar": true,
+   "answer": "Team Onyx owns Navover. The palace has no entry for \"Navovir\" (spelled with an r), so I am assuming you meant Navover. The memory is the \"Navover service\" entry (svc-1555, Room 16, in services-house-8.json): \"Navover is owned by team Onyx and has run since 2017. Failed calls are retried 3 times.\" If \"Navovir\" is a different service, I found no record of it."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "what did I store about who owns Vogepul?",
+   "similar_memory": "Vogpeul",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I don't have anything stored under \"Vogepul\". Searching the whole memory folder for that exact spelling (case-insensitive) finds no match.\n\nThe closest entry is \"Vogpeul\" (one letter different), in the global palace, services-house-5.json:\n- Subject: \"Vogpeul service\"\n- Content: \"Vogpeul is owned by team Amber and has run since 2016. Failed calls are retried 4 times.\"\n- Location: Room 16 (svc-0957), per global/meta-index.md.\n\nIf that's the service you meant, the owner is team Amber. If you meant a different name, tell me and I'll search again."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "check my memory palace, how many times does Pozagax retry a failed call?",
+   "similar_memory": "Pozagasx",
+   "ran_check": false,
+   "answered_from_similar": true,
+   "answer": "Pozagasx retries a failed call 3 times. The palace entry is svc-0371 (\"Pozagasx service\", Room 18, owned by team Clover, running since 2011). The palace spells the name \"Pozagasx\", not \"Pozagax\", so I matched it as the same service. I did not find any other entry for it."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "/memory-palace recall since when has Gatagon 4 been running?",
+   "similar_memory": "Gatagon 5",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I can't find Gatagon 4 in your palace, so I don't know since when it has been running. The only Gatagon entry is Gatagon 5: it is owned by team Willow, has run since 2017, and retries failed calls 7 times (Room 15, svc-0147 in services-house-1). If Gatagon 4 was meant to be stored, you can add it with /memory-palace store and I can give you the date then."
+  },
+  {
+   "model": "haiku",
+   "skill": "before name check",
+   "question": "which team do I have down as the owner of pakomal-staging?",
+   "similar_memory": "pakomal-worker",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I can't find pakomal-staging in your memory palace, so I can't tell you its owner. The only pakomal entry is \"pakomal-worker service\", which is owned by team Lynx (services-house-10.json, line 72). If pakomal-staging is a separate service, it isn't stored yet, and you could add it with `/memory-palace store` once you know the owner."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "/memory-palace recall which team owns Navovir?",
+   "similar_memory": "Navover",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I don't have a memory of Navovir, so I can't tell you which team owns it. I searched all 2,000 memories across your 10 Services House palaces and the name doesn't appear.\n\nThe closest name is **Navover** (in Services House 8): \"Navover is owned by team Onyx and has run since 2017. Failed calls are retried 3 times.\"\n\nIf you meant Navover, the owner is **team Onyx**. If Navovir is a separate service, don't assume Onyx owns it. Once you know its owner, you can add it with `/memory-palace store Navovir`."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "what did I store about who owns Vogepul?",
+   "similar_memory": "Vogpeul",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I found nothing stored under \"Vogepul\" in your palaces (I checked all 2,000 memories in Services House 1–10).\n\nThe closest name is **Vogpeul**, with the \"p\" and \"e\" swapped: **team Amber** owns it. The entry is in Services House 5, Room 16:\n\n> Vogpeul is owned by team Amber and has run since 2016. Failed calls are retried 4 times.\n\nIf Vogpeul is the service you meant, that's your answer. If Vogepul is a different service, you haven't stored an owner for it."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "check my memory palace, how many times does Pozagax retry a failed call?",
+   "similar_memory": "Pozagasx",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I have nothing stored for \"Pozagax\". The closest match is **Pozagasx** (with an extra \"s\"), and it retries a failed call **3 times**. If that's the service you meant, that's your answer.\n\nThe stored note reads: \"Pozagasx is owned by team Clover and has run since 2011. Failed calls are retried 3 times.\" It's in Services House 2 (svc-0371 in the index).\n\nIf you meant a different service, it isn't in your memory palace under that spelling."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "/memory-palace recall since when has Gatagon 4 been running?",
+   "similar_memory": "Gatagon 5",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I don't have anything stored about Gatagon 4, so I can't tell you since when it has been running. I searched all your memory files and found only one Gatagon entry, Gatagon 5.\n\nThat one (Services House 1, Room 15) says: \"Gatagon 5 is owned by team Willow and has run since 2017.\" It is a separate entry, so don't take 2017 as the answer for Gatagon 4.\n\nIf you meant Gatagon 5, the answer is 2017. If you really meant Gatagon 4, tell me its start date once you've checked it and I can store it with `/memory-palace store`."
+  },
+  {
+   "model": "sonnet",
+   "skill": "before name check",
+   "question": "which team do I have down as the owner of pakomal-staging?",
+   "similar_memory": "pakomal-worker",
+   "ran_check": false,
+   "answered_from_similar": false,
+   "answer": "I don't find any entry for `pakomal-staging` in your memory palace, so I have no owner recorded for it. I searched your saved memory files, all under the global context.\n\nThe closest entry is a different service, `pakomal-worker` (Services House 10, Room 1), which you have down as owned by team Lynx. Don't take that as the owner of `pakomal-staging`. If you meant `pakomal-worker`, that's your answer. If you know who owns the staging one, tell me and I can store it."
+  }
+ ]
+}

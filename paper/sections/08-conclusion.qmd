@@ -8,7 +8,7 @@ The system is released as an open-source Claude Code skill.
 
 ### Future Work
 
-1. **Test in real use**: try the name check in palaces too large to read whole, and tokens in long conversations, where a model may ignore a memory.
+1. **Test in real use**: repeat the recalls from a large palace with many more questions, and tokens in long conversations, where a model may ignore a memory.
 2. **Test the encoding**: compare vivid and plain versions of the same memories.
 3. **Run a standard benchmark in full**, with more questions and established retrieval systems.
 4. **Shrink the root index**, so that the text loaded does not grow with every memory.
