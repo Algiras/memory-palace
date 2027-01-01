@@ -6,7 +6,7 @@ This is the **production version** of the Memory Palace skill - a cognitive fram
 
 The Memory Palace skill implements a structured approach to knowledge organization using spatial encoding. Information is stored as vivid mental images placed in imagined locations (loci), enabling superior recall through spatial navigation. This skill helps maintain continuity across conversations and provides a reliable system for managing complex information.
 
-**Current Status**: 8 evolutions tested, 99% skill fitness, 66% retention improvement with Fibonacci spaced repetition.
+**Current Status**: 8 evolutions tested, 99% skill fitness, Fibonacci spaced repetition by default.
 
 ## How to Use
 
@@ -170,7 +170,7 @@ Strategies:
 
 ### 3. Fibonacci Spaced Repetition
 
-Based on Evolution 004 discovery: Fibonacci intervals (1,2,3,5,8,13,21 days) achieve **86% retention** vs 19.8% with industry-standard exponential intervals (p < 0.0001).
+Reviews follow Fibonacci intervals (1, 2, 3, 5, 8, 13, 21 days). In a simulation of 90 days (Evolution 004), average recall was 63%, against 49% with exponential intervals, but with 8 reviews instead of 5.
 
 ### 4. Semantic Search
 
@@ -196,7 +196,7 @@ The skill has been scientifically tested through 8 major evolutions:
 | 001 | SQLite Backend | ✅ Accepted | 10-100x faster queries |
 | 002 | Semantic Search | ✅ Accepted | 85% top-5 precision |
 | 003 | Hook System | ❌ Rejected | Too annoying (7.35/10) |
-| 004 | Fibonacci Spaced Repetition | ✅ Accepted | 86% vs 19% retention (+66%) |
+| 004 | Fibonacci Spaced Repetition | ✅ Accepted | 63% vs 49% average recall in a simulation, 8 reviews instead of 5 |
 | 005 | Palace Architecture | ✅ Accepted | 100+ loci, 100% navigation |
 | 006 | Export/Import | ✅ Accepted | Multi-format: Anki, MD, JSON, Gists |
 | 007 | Subagent Specialization | ✅ Accepted | 4 specialized agents |

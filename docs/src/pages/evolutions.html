@@ -230,42 +230,48 @@
                 <span class="verdict rejected">✗ REJECTED</span>
             </div>
 
-            <!-- Evolution 004: Spaced Repetition (BIG WIN) -->
+            <!-- Evolution 004: Spaced Repetition -->
             <div class="evolution-detail">
-                <h3><span>📈</span> Evolution 004: Spaced Repetition Discovery</h3>
+                <h3><span>📈</span> Evolution 004: Spaced Repetition</h3>
                 <p class="subtitle">Exponential intervals → Fibonacci intervals</p>
                 <p class="description">
-                    <strong>The Discovery:</strong> Industry-standard exponential intervals (1,3,7,14,30 days) catastrophically fail 
-                    for technical knowledge, dropping to 19.8% retention at 90 days. Fibonacci intervals (1,2,3,5,8,13,21) 
-                    achieve 86.0% retention - a 66.2% improvement!
+                    <strong>Question:</strong> Do Fibonacci review intervals (1, 2, 3, 5, 8, 13, 21 days) keep more in memory
+                    than the usual exponential ones (1, 3, 7, 14, 30 days)?
+                    Compared in a simulation of a forgetting curve. No real people took part.
                 </p>
-                <pre>Exponential (Industry Standard):
-Day 30:  ████████████████████░░░░░ 69.6%
-Day 60:  █████████████████████░░░░ 71.4%
-Day 90:  ███░░░░░░░░░░░░░░░░░░░░░░ 19.8% ✗ COLLAPSE
+                <pre>Exponential, 5 reviews in 90 days:
+Day 30:  █████████████████░░░░░░░░ 69%
+Day 60:  ██████████████████░░░░░░░ 72%
+Day 90:  █████░░░░░░░░░░░░░░░░░░░░ 20%
+Day 120: ██████████████████░░░░░░░ 74%
 
-Fibonacci (Our Discovery):
-Day 30:  ███████████░░░░░░░░░░░░░░ 50.5%
-Day 60:  ███████████████░░░░░░░░░░ 69.7%
-Day 90:  ████████████████████░░░░░ 86.0% ✓ STRONG</pre>
+Fibonacci, 8 reviews in 90 days:
+Day 30:  ████████████░░░░░░░░░░░░░ 50%
+Day 60:  █████████████████░░░░░░░░ 69%
+Day 90:  ██████████████████████░░░ 86%
+Day 120: ██████░░░░░░░░░░░░░░░░░░░ 26%</pre>
                 <p class="description">
-                    The 30-day gap in exponential intervals creates a "retention cliff" for technical knowledge. 
-                    Fibonacci's early frequency (days 1,2,3,5) creates compound strength that makes memories rock-solid by day 30.
+                    Recall is high just after a review and then falls, so a single day says little. Day 90 comes 3 days after a
+                    Fibonacci review and 35 days after an exponential one. An earlier version of this page compared only that day.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">+66.2%</div>
-                        <div class="metric-label">Retention Improvement</div>
+                        <div class="metric-value">63%</div>
+                        <div class="metric-label">Fibonacci, Average Recall Over 90 Days (Simulated)</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">p &lt; 0.0001</div>
-                        <div class="metric-label">Statistical Significance</div>
+                        <div class="metric-value">49%</div>
+                        <div class="metric-label">Exponential, Average Recall Over 90 Days (Simulated)</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">2.71x</div>
-                        <div class="metric-label">Review Efficiency</div>
+                        <div class="metric-value">8 vs 5</div>
+                        <div class="metric-label">Reviews Needed</div>
                     </div>
                 </div>
+                <p class="description">
+                    <strong>Limits:</strong> Fibonacci also reviews more often, so this does not show that its spacing is better.
+                    <strong>Design choice:</strong> Fibonacci stays the default for people who accept more reviews for higher average recall.
+                </p>
                 <span class="verdict accepted">✓ ACCEPTED - Default Algorithm</span>
             </div>
 

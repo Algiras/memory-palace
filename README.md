@@ -390,7 +390,7 @@ Scientific testing of 11 hypotheses using the Red Queen adversarial protocol:
 | 001: SQLite Backend | ✅ Accepted | 10-100x speedup, ACID transactions |
 | 002: Semantic Search | ✅ Accepted | 85% top-5 precision with 1536d embeddings |
 | 003: Hook System | ❌ Rejected | 8% gain not worth 7.35/10 annoyance |
-| 004: Spaced Repetition | ✅ Accepted | Fibonacci intervals: 86% vs 19% retention (+66%) |
+| 004: Spaced Repetition | ✅ Accepted | Fibonacci intervals: 63% vs 49% average recall in a simulation, with 8 reviews instead of 5 |
 | 005: Palace Architecture | ✅ Accepted | Hierarchical chunking: 100+ loci, 100% navigation |
 | 006: Export/Import | ✅ Accepted | Multi-format: Anki, Markdown, JSON, Gists |
 | 007: Subagents | ✅ Accepted | 4 specialized agents, +25% code clarity |
