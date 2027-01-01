@@ -13,12 +13,12 @@ metadata:
 
 The ancient **method of loci** creates vivid, unforgettable memories. The **Red Queen Protocol** ensures they stay accurate through continuous adversarial testing. Without testing, memories decay. Without vivid encoding, testing fails. This skill combines both.
 
-**Key Results:** -37% retrievals needed, +23% retention for weak memories, F1=0.92 hallucination detection
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
 
 ## Why Red Queen Matters
 
-Memory without testing is dangerous. Studies show:
-- Untested memories decay 40% within 24 hours
+Memory without testing is dangerous:
+- Memories fade quickly without review
 - Hallucinations creep in when you can't verify accuracy
 - Spaced repetition alone misses conceptual gaps
 

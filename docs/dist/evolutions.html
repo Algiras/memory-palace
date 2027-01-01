@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Evolution History - Memory Palace</title>
-    <meta name="description" content="Scientific evolution of the Memory Palace skill through 11 hypothesis tests using the Red Queen protocol.">
+    <meta name="description" content="11 ideas behind the Memory Palace skill, and what testing them showed.">
     <link rel="canonical" href="https://algiras.github.io/memory-palace/evolutions.html">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <meta property="og:title" content="Evolution History - Memory Palace">
-    <meta property="og:description" content="Scientific evolution of the Memory Palace skill through 11 hypothesis tests using the Red Queen protocol.">
+    <meta property="og:description" content="11 ideas behind the Memory Palace skill, and what testing them showed.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://algiras.github.io/memory-palace/evolutions.html">
     <meta property="og:image" content="https://algiras.github.io/memory-palace/memory-palace-explainer.jpg">
@@ -137,37 +137,40 @@
         <div class="container">
             <a href="/memory-palace/" class="back-link">← Back to Home</a>
             <h1>Evolution History</h1>
-            <p>11 hypotheses tested using scientific A/B testing and the Red Queen adversarial protocol</p>
+            <p>11 ideas, and what testing them showed</p>
         </div>
     </header>
 
     <main class="section">
         <div class="container">
-            <h2>Scientific Method in Action</h2>
-            <p class="section-intro">Each evolution follows rigorous scientific testing: build competing implementations, A/B test with statistical validation, and ruthlessly eliminate the weaker solution.</p>
+            <h2>What Was Tested</h2>
+            <p class="section-intro">Most of these tests are simulations or small benchmarks, and none involved real users. In January 2027 every figure here was checked against the code and the saved results. Figures without a source were removed.</p>
 
             <!-- Evolution 001: SQLite Backend -->
             <div class="evolution-detail">
                 <h3><span>🏗️</span> Evolution 001: SQLite Backend Migration</h3>
                 <p class="subtitle">JSON file storage → SQLite database</p>
                 <p class="description">
-                    Migrated from file-based storage to SQLite with vector embeddings support. 
-                    This foundational change enabled semantic search, faster queries, and ACID transactions.
+                    An optional SQLite storage for palaces that outgrow JSON files. Measured with 1,000 memories in the main table only,
+                    over three runs. Writing was 3 to 6 times slower and the file was larger.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">10-100x</div>
-                        <div class="metric-label">Query Speedup</div>
+                        <div class="metric-value">4-5x</div>
+                        <div class="metric-label">Faster Reads</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">1536d</div>
-                        <div class="metric-label">Vector Embeddings</div>
+                        <div class="metric-value">4-5x</div>
+                        <div class="metric-label">Faster Searches</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">100%</div>
-                        <div class="metric-label">ACID Compliant</div>
+                        <div class="metric-value">3-6x</div>
+                        <div class="metric-label">Slower Writes</div>
                     </div>
                 </div>
+                <p class="description">
+                    <strong>Limits:</strong> The full database schema does not load yet, so this stays an experiment. JSON files remain the storage in use.
+                </p>
                 <span class="verdict accepted">✓ ACCEPTED</span>
             </div>
 
@@ -176,21 +179,21 @@
                 <h3><span>🔍</span> Evolution 002: Semantic Search</h3>
                 <p class="subtitle">Keyword matching → Vector similarity search</p>
                 <p class="description">
-                    Replaced exact keyword matching with semantic vector search using 1536-dimensional embeddings. 
-                    Users can now find memories by meaning, not just exact words.
+                    Finds memories by meaning instead of exact words, with a small language model that runs on your computer.
+                    <strong>Limits:</strong> Its precision has not been measured on Memory Palace data.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">85%</div>
-                        <div class="metric-label">Top-5 Precision</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">1536d</div>
+                        <div class="metric-value">384</div>
                         <div class="metric-label">Embedding Dimensions</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">Cosine</div>
                         <div class="metric-label">Similarity Metric</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">Local</div>
+                        <div class="metric-label">Runs On Your Computer</div>
                     </div>
                 </div>
                 <span class="verdict accepted">✓ ACCEPTED</span>
@@ -278,26 +281,29 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
             <!-- Evolution 005: Palace Architecture -->
             <div class="evolution-detail">
                 <h3><span>🏛️</span> Evolution 005: Palace Architecture</h3>
-                <p class="subtitle">Miller's Law limits → Hierarchical chunking</p>
+                <p class="subtitle">One long list → Groups of loci</p>
                 <p class="description">
-                    Tested whether 7±2 loci (Miller's Law) is optimal vs larger hierarchical structures. 
-                    Discovered that hierarchical chunking (4 groups of 3-4 loci) overcomes Miller's limits, 
-                    enabling 100+ loci with 100% navigation success.
+                    Tested in a simulation whether a large palace is easier to navigate when its loci are grouped.
+                    The simulated visitor makes mistakes and can hold only a few things in mind.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">100+</div>
-                        <div class="metric-label">Loci Per Palace</div>
+                        <div class="metric-value">100%</div>
+                        <div class="metric-label">Found, 15 Loci in Groups (Simulated)</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">83%</div>
+                        <div class="metric-label">Found, 15 Loci in One List (Simulated)</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">100%</div>
-                        <div class="metric-label">Navigation Success</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">4×4</div>
-                        <div class="metric-label">Optimal Chunking</div>
+                        <div class="metric-label">Found, 5 Loci (Simulated)</div>
                     </div>
                 </div>
+                <p class="description">
+                    <strong>Limits:</strong> The largest palace tested had 15 loci. The simulation assumes that groups are easier to remember,
+                    and no real people took part.
+                </p>
                 <span class="verdict accepted">✓ ACCEPTED</span>
             </div>
 
@@ -331,18 +337,13 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
                 <h3><span>🤖</span> Evolution 007: Subagent Specialization</h3>
                 <p class="subtitle">Monolithic agent → Specialized subagents</p>
                 <p class="description">
-                    Refactored from a single monolithic agent to 4 specialized subagents: 
-                    LociManager, RedQueen, PalaceArchitect, and MemoryMason. Each handles a specific domain 
-                    with focused expertise, improving code organization and maintainability.
+                    Split one agent into 4 specialized ones: LociManager, RedQueen, PalaceArchitect and MemoryMason.
+                    Each handles one area. This is a design choice and its effect has not been measured.
                 </p>
                 <div class="metrics">
                     <div class="metric">
                         <div class="metric-value">4</div>
                         <div class="metric-label">Specialized Agents</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">+25%</div>
-                        <div class="metric-label">Code Clarity</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">Modular</div>
@@ -422,22 +423,25 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">-37%</div>
-                        <div class="metric-label">Retrievals Needed</div>
+                        <div class="metric-value">-35%</div>
+                        <div class="metric-label">Reviews per Weak Memory (Simulated)</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">+23%</div>
-                        <div class="metric-label">Retention Improvement</div>
+                        <div class="metric-value">57% → 67%</div>
+                        <div class="metric-label">Still Remembered on Day 30 (Simulated)</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">5</div>
-                        <div class="metric-label">Optimal RQ Rounds</div>
+                        <div class="metric-label">Rounds Tested</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Key Finding:</strong> Weak encodings (SMASHIN=0) benefit most from pre-learning,
-                    reducing retrievals by 37% (9.1→5.7) while improving retention from 52%→75%.
-                    Strong encodings (SMASHIN=12) are already resilient with marginal benefit.
+                    <strong>Key Finding:</strong> With 5 rounds, weak memories needed 5.7 reviews instead of 8.8, averaged over 100 runs.
+                    With 3 rounds they needed 6.7. Strong memories did not change.
+                </p>
+                <p class="description">
+                    <strong>Limits:</strong> The simulation assumes that each failed test makes a memory stronger, so it shows what would follow
+                    if that were true. It has not been tested with real memories or real AI answers.
                 </p>
                 <span class="verdict accepted">✓ ACCEPTED - Default for Study Mode</span>
             </div>
@@ -447,31 +451,31 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
                 <h3><span>📊</span> Evolution 010: Hierarchical LLM Retrieval</h3>
                 <p class="subtitle">Flat RAG → 2-hop hierarchical routing</p>
                 <p class="description">
-                    <strong>Hypothesis:</strong> Hierarchical 2-hop retrieval (root → domain → memory) will reduce
-                    context window usage while improving retrieval accuracy compared to flat vector search.
-                </p>
-                <p class="description">
-                    Benchmarked against BEIR datasets (Natural Questions, HotpotQA, MS MARCO) and SOTA systems
-                    (ColBERT, Contriever, GraphRAG). Memory Palace uses zero trainable parameters.
+                    <strong>Hypothesis:</strong> Searching in two steps (root → domain → memory) loads less text than a flat search
+                    and finds memories just as well.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">97%</div>
-                        <div class="metric-label">Context Reduction</div>
+                        <div class="metric-value">64%</div>
+                        <div class="metric-label">Less Text Than Loading All 1,000 Generated Memories</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">89%</div>
-                        <div class="metric-label">Recall@1</div>
+                        <div class="metric-value">16%</div>
+                        <div class="metric-label">Less Text Than a Top-Results Search (RAGBench)</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">58.2%</div>
-                        <div class="metric-label">NDCG@10 (BEIR)</div>
+                        <div class="metric-value">50% vs 57%</div>
+                        <div class="metric-label">Right Passage in the Top 3, Against Flat Search (SQuAD)</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Key Finding:</strong> Hierarchical retrieval maintains near-constant context size (1.2-2.5KB)
-                    regardless of corpus size, while flat RAG scales linearly (50-500KB).
-                    This enables scaling to large knowledge bases without exhausting LLM context windows.
+                    <strong>Key Finding:</strong> Two steps load much less text than putting every memory in the prompt. Against a search that
+                    already picks the best matches, the saving is small, and the right passage was found slightly less often.
+                </p>
+                <p class="description">
+                    <strong>Limits:</strong> SQuAD used 30 questions and RAGBench 100. The index itself grows with the palace.
+                    The earlier figures of 97%, 89% and 58.2% had no saved result behind them and were removed.
+                    <a href="/memory-palace/book/">The paper</a> lists every run.
                 </p>
                 <span class="verdict accepted">✓ ACCEPTED - Core Architecture</span>
             </div>
@@ -481,30 +485,25 @@ Day 120: ██████░░░░░░░░░░░░░░░░░�
                 <h3><span>✅</span> Evolution 011: Verification Token System</h3>
                 <p class="subtitle">No hallucination detection → Embedded verification tokens</p>
                 <p class="description">
-                    <strong>Hypothesis:</strong> Embedding unique verification tokens in memories enables deterministic
-                    hallucination detection without additional LLM inference.
-                </p>
-                <p class="description">
-                    Compared against SelfCheckGPT (multi-generation consistency), RefChecker (NLI-based),
-                    and FActScore (atomic fact decomposition). Verification tokens require only string matching.
+                    <strong>Hypothesis:</strong> A unique phrase in each memory can show, with a plain text check, whether an answer used that memory.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">92%</div>
-                        <div class="metric-label">F1 Score</div>
+                        <div class="metric-value">0</div>
+                        <div class="metric-label">Extra AI Calls</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">600×</div>
-                        <div class="metric-label">Cheaper Than FActScore</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">0.01×</div>
-                        <div class="metric-label">Compute Cost</div>
+                        <div class="metric-value">3-5</div>
+                        <div class="metric-label">Words per Token</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Key Finding:</strong> Verification tokens achieve F1=0.92 (11% higher than FActScore at 0.83)
-                    while being 600× cheaper computationally. Token format: 3-5 words semantically unrelated to concept.
+                    <strong>What it can do:</strong> If the phrase is missing, the answer probably did not use the memory. An answer can still be wrong
+                    with the phrase in it, or right without it.
+                </p>
+                <p class="description">
+                    <strong>Limits:</strong> So far only the text check itself has been tested, not real AI answers. The earlier F1 of 0.92 and
+                    "600× cheaper" had no measurement behind them and were removed.
                 </p>
                 <span class="verdict accepted">✓ ACCEPTED - Built Into All Memories</span>
             </div>

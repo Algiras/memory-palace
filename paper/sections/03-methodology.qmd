@@ -23,7 +23,7 @@ We developed a systematic framework for creating memorable mental images. SMASHI
 
 ### Multi-Channel Redundancy
 
-Each memory is encoded through multiple channels, providing resilience to partial information loss:
+Each memory is encoded through multiple channels, so that losing one still leaves others:
 
 ```
 Concept: 2PC
@@ -53,15 +53,15 @@ anchor → file:line → verify_token
 
 **Level 2 (Memory)**: Full SMASHIN SCOPE image (~500 chars)
 
-Total navigational overhead: **2.5KB** vs 46.5KB for flat structure (94.6% reduction).
+These sizes are design targets. Both index levels grow with the number of memories, and the Results section gives the measured sizes.
 
 ### Verification Token System
 
-To prevent LLM hallucination, each memory includes a unique verification token—a phrase that:
+To show whether an answer used a memory, each memory includes a unique verification token—a phrase that:
 
 1. Only exists in the actual stored memory
 2. Appears unrelated to the concept (hard to guess)
-3. Must be present in any valid response
+3. Is asked for in the answer
 
 | Concept | Verify Token | Rationale |
 |---------|--------------|-----------|
@@ -71,6 +71,8 @@ To prevent LLM hallucination, each memory includes a unique verification token�
 | Consistent Hashing | gnomes on clock | Unique visual |
 
 : Example Verification Tokens {#tbl-verify-tokens}
+
+A missing token suggests that the answer did not use the memory. It does not show that the answer is false, and an answer that contains the token can still be wrong.
 
 ### Retrieval Confidence Scoring
 
@@ -84,14 +86,14 @@ where:
 - $\text{verify}(m)$ is 1 if verification token is present, 0 otherwise
 - $\text{smashin}(m)$ is the normalized SMASHIN SCOPE factor count (0-1)
 
-The weights $\alpha=0.5$, $\beta=0.3$, $\gamma=0.2$ are tuned on a held-out validation set.
+The weights $\alpha=0.5$, $\beta=0.3$, $\gamma=0.2$ are chosen by hand and have not been tuned.
 
 ### Red Queen Protocol
 
 > "It takes all the running you can do, to keep in the same place."
 > — The Red Queen, *Through the Looking-Glass* [@carroll1871looking]
 
-Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the insight that constant adversarial testing is required just to maintain knowledge quality—without it, memories decay and hallucinations creep in.
+Named after Lewis Carroll's famous quote, the Red Queen Protocol stands for the idea that knowledge needs constant testing just to stay accurate.
 
 **Two-Phase Architecture:**
 
@@ -107,6 +109,4 @@ Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the 
 
 **Pre-Learning Mechanism:**
 
-During pre-learning, memories are tested against harder thresholds (base probability 0.5 vs 0.7 for normal retrieval). Weak memories that fail are immediately boosted by the Evolver agent before deployment, reducing downstream retrieval failures.
-
-The protocol ensures memories remain robust and verification tokens effective throughout the system lifecycle.
+During pre-learning, memories are tested against harder thresholds (base probability 0.5 vs 0.7 for normal retrieval). Weak memories that fail are immediately boosted by the Evolver agent before deployment.

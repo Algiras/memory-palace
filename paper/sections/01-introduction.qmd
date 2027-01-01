@@ -12,26 +12,32 @@ Retrieval-Augmented Generation (RAG) addresses some of these issues by grounding
 - **No verification** - no mechanism to detect when the LLM fabricates information
 - **Context bloat** - retrieving top-k chunks floods the context window
 
-We propose **Memory Palace**, a hierarchical memory system for LLMs inspired by the ancient *method of loci* [@yates1966art]. Rather than flat vector search, Memory Palace organizes knowledge into domain-specific indices with multi-hop retrieval—routing queries through hierarchical structure to minimize context while maximizing precision.
+We propose **Memory Palace**, a hierarchical memory system for LLMs inspired by the ancient *method of loci* [@yates1966art]. Rather than flat vector search, Memory Palace organizes knowledge into domain-specific indices with multi-hop retrieval—routing queries through hierarchical structure to load less context.
 
 ### Contributions
 
-We present a novel LLM memory architecture with four key innovations:
+We describe a memory design with four parts:
 
-1. **Hierarchical Domain Index**: A three-level index structure that reduces retrieval context by **97%** compared to flat RAG, enabling efficient scaling to large knowledge bases.
+1. **Hierarchical Domain Index**: A three-level index that leads a query to one memory in two steps, without loading the others.
 
-2. **Verification Tokens**: Embedded tokens in memories that allow deterministic detection of LLM hallucination with **F1=0.92**—without requiring additional model inference.
+2. **Verification Tokens**: A unique phrase in each memory. A text check shows whether an answer contains it, without another model call.
 
-3. **SMASHIN SCOPE Encoding**: A systematic method for encoding knowledge into structured, retrievable memories with multi-channel redundancy for robust retrieval.
+3. **SMASHIN SCOPE Encoding**: Twelve factors for turning an abstract idea into a vivid image.
 
-4. **Red Queen Protocol**: Named after Lewis Carroll's *Through the Looking-Glass* ("It takes all the running you can do, to keep in the same place"), an adversarial pre-learning framework with configurable rounds that proactively strengthens weak memories, reducing retrieval requirements by up to 37%.
+4. **Red Queen Protocol**: Named after Lewis Carroll's *Through the Looking-Glass* ("It takes all the running you can do, to keep in the same place"), rounds of adversarial testing that find and strengthen weak memories.
+
+We also report what has been measured so far, including where the design does no better than plain search.
+
+### Correction, January 2027
+
+The first version of this paper (February 2026) reported figures that have no saved result behind them: 97% less context, 89% Recall@1, a hallucination F1 of 0.92, scores on BEIR, MTEB and C-MTEB, and comparisons with ColBERT, Contriever, RAPTOR, GraphRAG, HyDE, FActScore, RefChecker and SelfCheckGPT. These comparisons were not run. The figures and their charts have been removed. Every number below comes from a file in the repository.
 
 ### Research Questions
 
 We address the following questions for LLM memory systems:
 
-- **RQ1**: Does hierarchical retrieval improve accuracy compared to flat RAG?
-- **RQ2**: Can verification tokens effectively detect LLM hallucination?
-- **RQ3**: What context reduction is achievable while maintaining retrieval quality?
-- **RQ4**: How does Memory Palace scale with corpus size compared to standard approaches?
-- **RQ5**: How does adversarial pre-learning (Red Queen) affect retrieval efficiency?
+- **RQ1**: Does hierarchical retrieval find the right memory more often compared to flat RAG?
+- **RQ2**: Can verification tokens show when an answer did not use the memory?
+- **RQ3**: How much less context does it load?
+- **RQ4**: How does this change with the number of memories?
+- **RQ5**: How does adversarial pre-learning (Red Queen) affect the number of reviews needed?

@@ -1,22 +1,16 @@
 import { AbsoluteFill, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
 import { COLORS, FONTS } from "../config";
 
-const BENCHMARKS = [
-  { name: "Google Gecko", score: 66.3, params: "1.2B", color: "#4285f4" },
-  { name: "OpenAI 3-large", score: 64.6, params: "?", color: "#10a37f" },
-  { name: "BGE-M3 (BAAI)", score: 63.5, params: "570M", color: "#ff6b35" },
-  { name: "GTE-Qwen2", score: 62.8, params: "1.5B", color: "#ff4081" },
-  { name: "Memory Palace", score: 56.0, params: "0", color: COLORS.primary },
+const RESULTS = [
+  { name: "Flat search", score: 57, color: COLORS.secondary },
+  { name: "Memory Palace", score: 50, color: COLORS.primary },
 ];
 
-export const BenchmarksScene: React.FC = () => {
+export const ResultsScene: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
   const titleOpacity = interpolate(frame, [0, 20], [0, 1], { extrapolateRight: "clamp" });
-
-  // Find max for scaling
-  const maxScore = Math.max(...BENCHMARKS.map((b) => b.score));
 
   return (
     <AbsoluteFill
@@ -38,17 +32,17 @@ export const BenchmarksScene: React.FC = () => {
           marginBottom: 10,
         }}
       >
-        MTEB Benchmark Results
+        Measured So Far
       </h2>
       <p
         style={{
-          fontSize: 20,
+          fontSize: 28,
           color: COLORS.textMuted,
           opacity: titleOpacity,
           marginBottom: 50,
         }}
       >
-        Competitive performance with zero trainable parameters
+        Right passage in the top 3, SQuAD, 30 questions
       </p>
 
       {/* Bar chart */}
@@ -58,10 +52,11 @@ export const BenchmarksScene: React.FC = () => {
           maxWidth: 1200,
           display: "flex",
           flexDirection: "column",
-          gap: 20,
+          gap: 40,
+          marginTop: 80,
         }}
       >
-        {BENCHMARKS.map((benchmark, i) => {
+        {RESULTS.map((benchmark, i) => {
           const delay = 40 + i * 20;
           const barWidth = spring({
             frame: frame - delay,
@@ -70,7 +65,7 @@ export const BenchmarksScene: React.FC = () => {
           });
 
           const isMemoryPalace = benchmark.name === "Memory Palace";
-          const width = (benchmark.score / maxScore) * 100 * barWidth;
+          const width = benchmark.score * barWidth;
 
           return (
             <div
@@ -84,8 +79,8 @@ export const BenchmarksScene: React.FC = () => {
               {/* Label */}
               <div
                 style={{
-                  width: 180,
-                  fontSize: 18,
+                  width: 220,
+                  fontSize: 24,
                   fontWeight: isMemoryPalace ? 700 : 500,
                   color: isMemoryPalace ? COLORS.primary : COLORS.text,
                   textAlign: "right",
@@ -98,7 +93,7 @@ export const BenchmarksScene: React.FC = () => {
               <div
                 style={{
                   flex: 1,
-                  height: 50,
+                  height: 90,
                   backgroundColor: COLORS.card,
                   borderRadius: 8,
                   overflow: "hidden",
@@ -120,7 +115,7 @@ export const BenchmarksScene: React.FC = () => {
                   {width > 20 && (
                     <span
                       style={{
-                        fontSize: 20,
+                        fontSize: 32,
                         fontWeight: 700,
                         color: "#fff",
                         textShadow: "0 1px 2px rgba(0,0,0,0.3)",
@@ -130,23 +125,6 @@ export const BenchmarksScene: React.FC = () => {
                     </span>
                   )}
                 </div>
-              </div>
-
-              {/* Params badge */}
-              <div
-                style={{
-                  width: 80,
-                  padding: "6px 12px",
-                  backgroundColor: isMemoryPalace ? `${COLORS.primary}30` : COLORS.card,
-                  border: `1px solid ${isMemoryPalace ? COLORS.primary : COLORS.cardBorder}`,
-                  borderRadius: 20,
-                  fontSize: 14,
-                  fontWeight: 600,
-                  color: isMemoryPalace ? COLORS.primary : COLORS.textMuted,
-                  textAlign: "center",
-                }}
-              >
-                {benchmark.params}
               </div>
             </div>
           );
@@ -166,9 +144,7 @@ export const BenchmarksScene: React.FC = () => {
         }}
       >
         <span style={{ fontSize: 24, color: COLORS.text }}>
-          <span style={{ fontWeight: 700, color: COLORS.primary }}>56% MTEB</span> with{" "}
-          <span style={{ fontWeight: 700, color: COLORS.success }}>zero parameters</span> — only
-          10% behind billion-parameter models
+          Less to read than loading everything, but plain search still finds slightly more
         </span>
       </div>
     </AbsoluteFill>

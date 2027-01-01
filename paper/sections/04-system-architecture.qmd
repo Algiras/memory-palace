@@ -29,9 +29,7 @@ Memories are stored in JSON format with the following schema:
 
 ### Index Structure
 
-The hierarchical index minimizes context while maximizing retrieval precision:
-
-![Context Size Comparison: Flat vs Hierarchical](figures/context_reduction.png){#fig-index-comparison width=75%}
+The index has two levels above the memories: a root index that maps keywords to domains, and one index per domain that maps topics to locations and verification tokens.
 
 ### Retrieval Protocol
 
@@ -66,7 +64,7 @@ def retrieve_memory(query: str) -> dict:
 
 def generate_response(query: str, memory: dict) -> str:
     """
-    Generate response with hallucination check.
+    Generate response and check that it used the memory.
     """
     response = llm.generate(
         prompt=f"Answer based on this memory: {memory['image']}\n\nQuery: {query}"
@@ -76,7 +74,7 @@ def generate_response(query: str, memory: dict) -> str:
     if memory["verify_token"] not in response:
         raise HallucinationError(
             f"Response lacks verify token '{memory['verify_token']}'. "
-            "LLM may have hallucinated."
+            "The answer may not be based on this memory."
         )
 
     return response
@@ -114,15 +112,15 @@ def red_queen_prelearn(memories: List[Memory], rounds: int = 3) -> List[Memory]:
 
 The protocol runs configurable rounds before learning begins, identifying and strengthening weak memories proactively rather than reactively during retrieval failures.
 
-### Trade-off Profiles
+### Retrieval Profiles
 
-The system supports multiple retrieval profiles optimizing for different goals:
+The design has profiles for different uses. They are settings, and their speed and accuracy have not been measured.
 
-| Profile      | Speed  | Accuracy | Corpus | Image Size | RQ Rounds | Use Case       |
-|--------------|--------|----------|--------|------------|-----------|----------------|
-| Interview    | <1s    | 70%      | 200    | Minimal    | 0         | Rapid-fire Q&A |
-| Study        | 10-30s | 95%      | 50     | Full       | 5         | Deep learning  |
-| Reference    | 2-5s   | 80%      | 500    | Medium     | 3         | Quick lookup   |
-| Teaching     | 30s+   | 98%      | 30     | Full+      | 5         | Explaining     |
+| Profile   | Corpus | Image Size | RQ Rounds | Use Case       |
+|-----------|--------|------------|-----------|----------------|
+| Interview | 200    | Minimal    | 0         | Rapid-fire Q&A |
+| Study     | 50     | Full       | 5         | Deep learning  |
+| Reference | 500    | Medium     | 3         | Quick lookup   |
+| Teaching  | 30     | Full+      | 5         | Explaining     |
 
 : Retrieval Profile Configurations {#tbl-profiles}

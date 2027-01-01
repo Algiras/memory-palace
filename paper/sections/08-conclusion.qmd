@@ -1,62 +1,29 @@
 ## Conclusion {#sec-conclusion}
 
-We presented Memory Palace, a knowledge management system that integrates ancient mnemonic techniques with modern retrieval-augmented generation. This work introduces four key innovations:
+Memory Palace combines ideas from the method of loci with retrieval for language models: a domain index searched in two steps, vivid encoding, verification tokens and adversarial testing.
 
-### Key Contributions
+So far the evidence supports one modest claim: two-step retrieval loads far less text than putting every memory in the prompt. It does not show an advantage over flat search. Verification tokens, SMASHIN SCOPE encoding and the Red Queen Protocol are ideas that still need a proper test.
 
-1. **SMASHIN SCOPE Encoding**: A systematic 12-factor framework for creating memorable, multi-channel memory representations. Memories with full SMASHIN SCOPE encoding achieve **89% Recall@1** compared to 72% for unencoded flat retrieval, validating the effectiveness of structured encoding for LLM memory systems.
-
-2. **Hierarchical Memory Index**: A three-level index structure that reduces retrieval context by **97%** (from 46.5KB to 1.2KB) while improving recall accuracy. This enables efficient scaling to large knowledge bases without exhausting LLM context windows.
-
-3. **Verification Token System**: A simple yet effective hallucination prevention mechanism achieving **F1=0.92** for grounding verification—outperforming more complex approaches like FActScore (0.83), RefChecker (0.78), and SelfCheckGPT (0.75).
-
-4. **Red Queen Protocol**: A configurable adversarial pre-learning framework that strengthens weak memories before deployment. With 5 pre-learning rounds, weakly-encoded memories (SMASHIN=0) show **37% fewer retrievals needed** while improving retention from 52%→75%.
-
-### Practical Impact
-
-Memory Palace enables practitioners to:
-
-- Build maintainable knowledge bases that scale without context explosion
-- Detect and prevent LLM hallucination with high precision
-- Optimize retrieval through encoding-aware confidence scoring
-- Maintain knowledge through continuous adversarial testing (Red Queen Protocol)
-
-The system is released as an open-source Claude Code skill, enabling direct integration into AI-assisted workflows.
+The system is released as an open-source Claude Code skill.
 
 ### Future Work
 
-Several directions warrant further investigation:
-
-1. **Automated SMASHIN SCOPE generation**: Using vision-language models to automatically generate memorable images from abstract concepts. Our initial proof-of-concept (`automated_encoding.py`) suggests that strong reasoners (e.g., Claude 3.5 Sonnet, GPT-4o) can reliably generate valid 12-factor encodings.
-
-2. **Cross-lingual palaces**: Extending the method to non-English languages and testing transfer effects.
-
-3. **Collaborative palaces**: Shared knowledge structures where multiple users contribute and verify memories.
-
-4. **Neuromorphic integration**: Exploring how Memory Palace structures map to biological memory organization in hippocampal-cortical circuits.
-
-5. **Continuous learning**: Updating retrieval indices online as usage patterns emerge.
-
-6. **Multimodal memories**: Extending beyond text to include images, audio, and video as native memory formats.
+1. **Test verification tokens with real answers**: ask a model questions with known answers, and compare the check with whether each answer is true.
+2. **Test the encoding**: compare vivid and plain versions of the same memories.
+3. **Run a standard benchmark in full**, with more questions and established retrieval systems.
+4. **Shrink the root index**, so that the text loaded does not grow with every memory.
+5. **Study people**: test whether the method helps them remember.
 
 ### Reproducibility
 
-All code and data are included in the paper repository:
+- **Repository**: `github.com/Algiras/memory-palace`
+- **Saved results**: `paper/results/` and `paper/results/archive/`
+- **Simulations**: `paper/code/repeat_simulations.py` repeats the Red Queen and generated-memory runs with fixed seeds
+- **Benchmarks**: `paper/code/ragbench_hf_benchmark.py` and `paper/code/legacy/`
 
-- **Repository**: `github.com/algimantask/memory-palace`
-- **Visualization Code**: `paper/code/visualize_plotly.py`
-- **Benchmark Results**: `paper/results/*.json`
-- **System Design Corpus**: `palaces/system-design-palace.json` (92 memories)
+Three saved results are not used here. `fsrs_hf_benchmark` and `beir_benchmark` fell back to generated data when the real datasets could not be loaded, and the decay test in `benchmark_results` uses generated data too.
 
-The system can be installed as a Claude Code skill:
+The skill can be installed with:
 ```bash
 npx memory-palace-red-queen
 ```
-
-Note: Benchmark comparisons use published MTEB, BEIR, and C-MTEB scores from respective model papers and leaderboards. Our corpus is domain-specific (system design) and results reflect this specialization.
-
-### Closing Remarks
-
-The method of loci has persisted for over two millennia because it aligns with fundamental properties of human memory—spatial navigation, vivid imagery, and emotional salience. By encoding these principles into AI systems, we create knowledge management tools that respect human cognitive architecture and leverage computational scale.
-
-Memory Palace demonstrates that ancient wisdom and modern technology are complementary rather than opposing approaches to the enduring challenge of learning and remembering. As LLMs continue to expand in capability and context, principled memory management will become increasingly critical. We hope this work contributes to that foundation.

@@ -8,56 +8,56 @@ export const SCENES = [
     id: "intro",
     title: "Memory Palace",
     subtitle: "Ancient Wisdom Meets Modern AI",
-    durationInFrames: 220, // ~7.3s - matched to audio + buffer
+    durationInFrames: 230,
     audioFile: "01-intro.wav",
   },
   {
     id: "problem",
     title: "The Problem",
     subtitle: "LLMs Forget & Hallucinate",
-    durationInFrames: 380, // ~12.7s
+    durationInFrames: 300,
     audioFile: "02-problem.wav",
   },
   {
     id: "smashin",
     title: "SMASHIN SCOPE",
     subtitle: "12-Factor Memorable Encoding",
-    durationInFrames: 480, // ~16s
+    durationInFrames: 440,
     audioFile: "03-smashin.wav",
   },
   {
     id: "hierarchy",
     title: "Hierarchical Index",
-    subtitle: "97% Context Reduction",
-    durationInFrames: 430, // ~14.3s
+    subtitle: "Two Steps to a Memory",
+    durationInFrames: 345,
     audioFile: "04-hierarchy.wav",
   },
   {
     id: "verification",
     title: "Verification Tokens",
-    subtitle: "F1=0.92 Hallucination Detection",
-    durationInFrames: 365, // ~12.2s
+    subtitle: "Was the Memory Used?",
+    durationInFrames: 300,
     audioFile: "05-verification.wav",
   },
   {
     id: "redqueen",
     title: "Red Queen Protocol",
     subtitle: "Adversarial Pre-Learning",
-    durationInFrames: 375, // ~12.5s
+    durationInFrames: 350,
     audioFile: "06-redqueen.wav",
   },
   {
-    id: "benchmarks",
-    title: "Benchmarks",
-    subtitle: "Competitive with Billion-Parameter Models",
-    durationInFrames: 420, // ~14s
-    audioFile: "07-benchmarks.wav",
+    id: "results",
+    title: "Measured So Far",
+    subtitle: "What the Tests Show",
+    durationInFrames: 320,
+    audioFile: "07-results.wav",
   },
   {
     id: "outro",
     title: "Get Started",
     subtitle: "npx memory-palace-red-queen",
-    durationInFrames: 270, // ~9s - matched to new audio
+    durationInFrames: 270,
     audioFile: "08-outro.wav",
   },
 ];

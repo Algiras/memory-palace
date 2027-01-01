@@ -6,7 +6,7 @@ This is the **production version** of the Memory Palace skill - a cognitive fram
 
 The Memory Palace skill implements a structured approach to knowledge organization using spatial encoding. Information is stored as vivid mental images placed in imagined locations (loci), enabling superior recall through spatial navigation. This skill helps maintain continuity across conversations and provides a reliable system for managing complex information.
 
-**Current Status**: 8 evolutions tested, 99% skill fitness, Fibonacci spaced repetition by default.
+**Current Status**: 8 evolutions tested, Fibonacci spaced repetition by default.
 
 ## How to Use
 
@@ -175,29 +175,25 @@ Reviews follow Fibonacci intervals (1, 2, 3, 5, 8, 13, 21 days). In a simulation
 ### 4. Semantic Search
 
 Vector embeddings enable meaning-based discovery:
-- 1536-dimensional embeddings
+- 384-dimensional embeddings
 - Cosine similarity search
 - Cross-palace linking
-- 85% top-5 precision
 
 ### 5. Hierarchical Architecture
 
-Hierarchical chunking overcomes Miller's Law (7±2 limit):
-- 4 groups of 3-4 loci = 100+ loci per palace
-- 100% navigation success
-- Context-efficient retrieval
+Loci are grouped, a few in each group. In a simulation, 15 grouped loci were all found, against 83% in one list. Larger palaces have not been tested.
 
 ## Evolution History
 
-The skill has been scientifically tested through 8 major evolutions:
+8 ideas, tested mostly in simulations:
 
 | ID | Hypothesis | Status | Result |
 |----|-----------|--------|--------|
-| 001 | SQLite Backend | ✅ Accepted | 10-100x faster queries |
-| 002 | Semantic Search | ✅ Accepted | 85% top-5 precision |
-| 003 | Hook System | ❌ Rejected | Too annoying (7.35/10) |
+| 001 | SQLite Backend | ✅ Accepted | Experimental: faster reads and searches, slower writes |
+| 002 | Semantic Search | ✅ Accepted | Local embeddings, precision not measured |
+| 003 | Hook System | ❌ Rejected | Too little gain in a simulation |
 | 004 | Fibonacci Spaced Repetition | ✅ Accepted | 63% vs 49% average recall in a simulation, 8 reviews instead of 5 |
-| 005 | Palace Architecture | ✅ Accepted | 100+ loci, 100% navigation |
+| 005 | Palace Architecture | ✅ Accepted | 15 grouped loci: 100% found (simulated) |
 | 006 | Export/Import | ✅ Accepted | Multi-format: Anki, MD, JSON, Gists |
 | 007 | Subagent Specialization | ✅ Accepted | 4 specialized agents |
 | 008 | Gamification | ◐ Hybrid | Adaptive by user type |
@@ -221,7 +217,7 @@ See [evolutions/](../../evolutions/) for full test results.
 
 ## Version
 
-Production v1.0 - 8 evolutions, 99% fitness
+Production v1.0 - 8 evolutions
 
 ## License
 

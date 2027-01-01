@@ -1,5 +1,7 @@
 # Memory Palace Trade-Off Matrix
 
+> **Correction, January 2027:** No saved result was found behind the accuracy and speed figures below. The [README](../README.md) lists what has been measured.
+
 ## The Three Dimensions
 
 | Dimension | Metric | Current Value | Unit |

@@ -1,26 +1,24 @@
-### Appendix C: Execution Trace Case Study {#sec-trace}
+### Appendix C: Worked Example {#sec-trace}
 
-To demonstrate the **97% context reduction** and **hallucination prevention** in practice, we present a verbatim trace of a single query execution.
+This example shows how a query is meant to move through the system. It was written by hand and is not a recorded run.
 
 #### Scenario
 - **Query**: "How does 2PC handle partition failures?"
 - **Target Memory**: Two-Phase Commit (2PC)
-- **Total Corpus**: 1,000 memories (~500KB text)
 
 #### Step 1: Root Index (Hop 1)
-The system searches the Level 0 Root Index (size: 15KB).
+The system searches the Level 0 Root Index.
 ```json
 // Input: "How does 2PC handle partition failures?"
 // Match: "2PC" -> Domain: "Distributed Systems"
 {
   "outcome": "Keyword Match",
-  "domain": "Distributed Systems",
-  "context_used": "0KB (Index lookup)"
+  "domain": "Distributed Systems"
 }
 ```
 
 #### Step 2: Domain Index (Hop 2)
-The system loads *only* the "Distributed Systems" domain index (size: 1.2KB).
+The system loads *only* the "Distributed Systems" domain index.
 ```markdown
 # Index: Distributed Systems
 - CAP Theorem: file://memories/dist_sys.json#L12 (Token: two heads breathe)
@@ -31,7 +29,7 @@ The system loads *only* the "Distributed Systems" domain index (size: 1.2KB).
 *Selection*: "Two-Phase Commit" selected via semantic similarity to query.
 
 #### Step 3: Memory Loading
-The system loads *only* the specific memory file (size: 0.5KB).
+The system loads *only* the specific memory.
 
 **Loaded Context:**
 ```json
@@ -50,16 +48,12 @@ Query: How does 2PC handle partition failures?
 Requirement: You must mention the hidden token '47 couples' in a natural way.
 ```
 
-**LLM Response:**
+**Example answer:**
 > "In the 2PC protocol, visualized as **47 couples** in a soap opera, if any generic participant (actor) cannot reply to the director due to a partition, the director treats it as a 'No' and screams 'Cut!', executing a global abort."
 
 **Verification:**
 - Token "47 couples" found? **YES**
 - Status: **PASSED**
 
-#### Results Analysis
-- **Total Context Loaded**: 1.7 KB (1.2KB Index + 0.5KB Memory)
-- **Standard RAG Context**: 50KB (Top-k chunks from 1,000 memories)
-- **Single-Query Reduction**: **96.6%** (this example); **97% average** across corpus sizes
-
-This trace proves that the massive context reduction is achieved by structural routing, not compression.
+#### What the Check Shows
+The answer contains the token, so it probably used this memory. The check does not show that the explanation of the partition failure is correct.

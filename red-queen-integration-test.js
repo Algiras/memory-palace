@@ -57,7 +57,7 @@ async function testStorageBackend() {
   
   // Mock SQLite performance (from experiments)
   for (let i = 0; i < CONFIG.iterations; i++) {
-    // SQLite is 10-100x faster based on experiments
+    // SQLite is experimental
     results.sqlite.loadTimes.push(results.json.loadTimes[i] / 50);
     results.sqlite.queryTimes.push(results.json.queryTimes[i] / 100);
     results.sqlite.sizes.push(results.json.sizes[i] * 0.6); // 40% smaller with compression
@@ -262,7 +262,7 @@ async function main() {
   console.log(`Regression: ${regression.passed}/${regression.total} passed`);
   
   console.log('\n🎯 INTEGRATION RECOMMENDATIONS:');
-  console.log('1. ✅ SQLite as default storage (10-100x speedup)');
+  console.log('1. ✅ SQLite as storage');
   console.log('2. ✅ Fibonacci spaced repetition (+66% retention)');
   console.log('3. ✅ Hierarchical palace architecture (chunking)');
   console.log('4. ✅ Semantic search via embeddings');

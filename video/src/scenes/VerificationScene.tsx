@@ -133,7 +133,7 @@ export const VerificationScene: React.FC = () => {
               <span style={{ color: "#000", fontSize: 20 }}>✓</span>
             </div>
             <span style={{ color: COLORS.success, fontWeight: 600 }}>
-              Token verified - Response grounded
+              Token found: the memory was used
             </span>
           </div>
         </div>
@@ -150,12 +150,12 @@ export const VerificationScene: React.FC = () => {
         }}
       >
         <div style={{ textAlign: "center" }}>
-          <div style={{ fontSize: 48, fontWeight: 700, color: COLORS.primary }}>F1 = 0.92</div>
-          <div style={{ fontSize: 18, color: COLORS.textMuted }}>Detection Accuracy</div>
+          <div style={{ fontSize: 48, fontWeight: 700, color: COLORS.primary }}>1 phrase</div>
+          <div style={{ fontSize: 18, color: COLORS.textMuted }}>Hidden in each memory</div>
         </div>
         <div style={{ textAlign: "center" }}>
-          <div style={{ fontSize: 48, fontWeight: 700, color: COLORS.success }}>600×</div>
-          <div style={{ fontSize: 18, color: COLORS.textMuted }}>Cheaper than FActScore</div>
+          <div style={{ fontSize: 48, fontWeight: 700, color: COLORS.success }}>0</div>
+          <div style={{ fontSize: 18, color: COLORS.textMuted }}>Extra AI calls to check it</div>
         </div>
       </div>
     </AbsoluteFill>

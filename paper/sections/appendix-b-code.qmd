@@ -1,6 +1,6 @@
 ### Appendix B: Implementation Details {#sec-appendix-code}
 
-This appendix provides key implementation details for reproducing the Memory Palace system.
+This appendix shows the main parts of the design in simplified code.
 
 #### Confidence Scoring Implementation
 
@@ -147,7 +147,7 @@ class VerificationChecker:
         if token_lower in response_lower:
             return True, f"Verification token '{expected_token}' found"
 
-        return False, f"HALLUCINATION SUSPECTED: Token '{expected_token}' not found"
+        return False, f"Token '{expected_token}' not found: the answer may not use the memory"
 ```
 
 #### Red Queen Protocol
@@ -205,24 +205,16 @@ async def run_red_queen(
 #### Running Benchmarks
 
 ```bash
-# Setup environment
 cd paper/code
-python -m venv .venv
+
+# Simulations, standard library only
+python3 repeat_simulations.py
+
+# RAGBench
+python3 -m venv .venv
 source .venv/bin/activate
-pip install numpy pandas matplotlib requests
-
-# Run local Ollama benchmark
-python ollama_benchmark.py
-
-# Run cloud Gemini benchmark
-export GEMINI_API_KEY=your_key_here
-python gemini_benchmark.py
-
-# Generate visualizations
-python visualize_results.py
-
-# Run SOTA comparison
-python sota_comparison.py
+pip install numpy datasets
+python ragbench_hf_benchmark.py
 ```
 
-All benchmark code and results are available in the `paper/code/` and `paper/results/` directories.
+Older benchmarks are in `paper/code/legacy/`.

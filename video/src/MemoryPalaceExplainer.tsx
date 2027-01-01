@@ -15,7 +15,7 @@ import { SmashinScene } from "./scenes/SmashinScene";
 import { HierarchyScene } from "./scenes/HierarchyScene";
 import { VerificationScene } from "./scenes/VerificationScene";
 import { RedQueenScene } from "./scenes/RedQueenScene";
-import { BenchmarksScene } from "./scenes/BenchmarksScene";
+import { ResultsScene } from "./scenes/ResultsScene";
 import { OutroScene } from "./scenes/OutroScene";
 import { SlideTransition, ScaleTransition, FadeTransition, BlurTransition } from "./components/Transition";
 
@@ -81,10 +81,10 @@ export const MemoryPalaceExplainer: React.FC = () => {
         <Audio src={staticFile(`audio/${SCENES[5].audioFile}`)} volume={0.9} />
       </Sequence>
 
-      {/* Scene 7: Benchmarks - Slide up for data */}
+      {/* Scene 7: Results - Slide up for data */}
       <Sequence from={getSceneStart(6)} durationInFrames={SCENES[6].durationInFrames}>
         <SlideTransition durationInFrames={SCENES[6].durationInFrames} direction="up" fadeInFrames={25} fadeOutFrames={20}>
-          <BenchmarksScene />
+          <ResultsScene />
         </SlideTransition>
         <Audio src={staticFile(`audio/${SCENES[6].audioFile}`)} volume={0.9} />
       </Sequence>

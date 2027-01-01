@@ -1,20 +1,18 @@
 ---
 title: "Memory Palace: Hierarchical Retrieval for LLM Memory Systems"
-subtitle: "Context-Efficient RAG with Verification Tokens for Hallucination Prevention"
+subtitle: "A Design with Verification Tokens, and What Has Been Measured So Far"
 abstract: |
-  Large Language Models suffer from context window limitations and hallucination when
-  retrieving from large knowledge bases. Standard RAG architectures use flat vector
-  search, loading excessive context that increases latency and cost while providing
-  no verification of factual grounding. We present Memory Palace, a hierarchical
-  retrieval system that organizes knowledge into domain-indexed tiers with multi-hop
-  retrieval. Our approach introduces: (1) hierarchical domain routing that reduces
-  context by 97% compared to flat RAG, (2) embedded verification tokens enabling
-  hallucination detection with F1=0.92 at near-zero compute cost, and (3) SMASHIN
-  SCOPE encoding for structured, retrievable memories. We evaluate against BEIR
-  benchmarks (Natural Questions, HotpotQA, MS MARCO) and compare with ColBERT,
-  Contriever, and GraphRAG. Results show Memory Palace achieves 56% average NDCG@10
-  while using 97% less context, with built-in hallucination prevention that
-  outperforms SelfCheckGPT and FActScore.
+  Large Language Models have limited context windows and can state false information with
+  confidence. We describe Memory Palace, a design that files knowledge by domain, finds it in
+  two steps, encodes it as vivid images (SMASHIN SCOPE) and adds a unique phrase to each memory,
+  so that a plain text check can show whether an answer used it. We report small benchmarks and
+  simulations. Two-step retrieval loads 54-78% less text than putting every memory in the prompt.
+  Against flat search that already returns only the best matches, the saving was 16% on 100
+  RAGBench questions and close to zero on 30 SQuAD questions, and flat search found the right
+  passage slightly more often (57% against 50%). In a simulation, adversarial pre-learning cut the
+  reviews weak memories need by 35%. Verification tokens have not yet been tested with real model
+  answers, and no user study has been done. This version replaces one from February 2026 that
+  contained figures without evidence.
 ---
 
 {{< include sections/01-introduction.qmd >}}

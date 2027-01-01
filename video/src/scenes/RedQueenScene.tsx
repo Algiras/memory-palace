@@ -505,8 +505,7 @@ export const RedQueenScene: React.FC = () => {
         }}
       >
         {[
-          { value: "+23%", label: "Retention Boost", sublabel: "weak → strong memories", color: COLORS.success },
-          { value: "-37%", label: "Fewer Retrievals", sublabel: "more efficient recall", color: COLORS.primary },
+          { value: "-35%", label: "Fewer Reviews", sublabel: "weak memories, in a simulation", color: COLORS.primary },
         ].map((stat, i) => (
           <div
             key={stat.label}

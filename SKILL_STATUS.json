@@ -26,18 +26,18 @@
   "key_discoveries": [
     {
       "id": 1,
-      "discovery": "Spaced Repetition: Fibonacci intervals outperform exponential by 66%",
-      "impact": "Replaced default algorithm, massive retention improvement"
+      "discovery": "Spaced Repetition: Fibonacci intervals averaged 63% recall against 49% in a simulation, with more reviews",
+      "impact": "Default algorithm"
     },
     {
       "id": 2,
       "discovery": "Palace Architecture: Chunking overcomes Miller's Law limits",
-      "impact": "Hierarchical structures enable 15+ loci with 100% success"
+      "impact": "15 grouped loci all found in a simulation"
     },
     {
       "id": 3,
-      "discovery": "Storage: SQLite 10-100x faster than JSON for queries",
-      "impact": "Production-ready backend option"
+      "discovery": "Storage: SQLite reads and searches 4-5x faster than JSON, writes slower",
+      "impact": "Experimental backend option"
     },
     {
       "id": 4,

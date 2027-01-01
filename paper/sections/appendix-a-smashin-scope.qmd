@@ -30,12 +30,14 @@ Each factor is scored 0 or 1 based on presence:
 
 **Total SMASHIN SCOPE Score**: Sum of all factors (0-12)
 
-| Score Range | Quality Level | Expected Recall@1 |
-|-------------|---------------|-------------------|
-| 0-3 | Poor | 65-72% |
-| 4-6 | Moderate | 75-82% |
-| 7-9 | Good | 83-88% |
-| 10-12 | Excellent | 89-96% |
+| Score Range | Level |
+|-------------|-------|
+| 0-3 | Poor |
+| 4-6 | Moderate |
+| 7-9 | Good |
+| 10-12 | Excellent |
+
+The levels describe the encoding. Whether a higher score improves recall has not been measured.
 
 #### Example Encodings by Score
 
@@ -51,13 +53,9 @@ Present: Substitute (couples = nodes), Movement (frozen), Numbers (47), Position
 Missing: Sensory, Humor, Color
 
 ##### High Score (12): Two-Phase Commit
-> "You're the wedding officiant at the strangest ceremony ever. 47 couples stand before you, all FROZEN IN GRANITE—cold stone statues that you can hear creaking in the wind. Each couple wears matching neon pink and electric blue outfits (commit/abort colors). You must say 'PREPARE!' and hear 47 synchronized 'I PREPARE' echoes bounce off the cathedral walls. Only when ALL 47 confirm can you shout 'COMMIT!' and watch them transform into living, dancing, laughing couples. But if even ONE stays silent? You whisper 'ABORT' and they crumble to dust, leaving you sweeping 47 piles of regret. [Verify: two heads breathe]"
+> "You're the wedding officiant at the strangest ceremony ever. 47 couples stand before you, all FROZEN IN GRANITE—cold stone statues that you can hear creaking in the wind. Each couple wears matching neon pink and electric blue outfits (commit/abort colors). You must say 'PREPARE!' and hear 47 synchronized 'I PREPARE' echoes bounce off the cathedral walls. Only when ALL 47 confirm can you shout 'COMMIT!' and watch them transform into living, dancing, laughing couples. But if even ONE stays silent? You whisper 'ABORT' and they crumble to dust, leaving you sweeping 47 piles of regret. [Verify: 47 couples]"
 
 All 12 factors present with high intensity.
-
-#### Visualizing Memory Strength
-
-![SMASHIN SCOPE Memory Strength Factors](figures/smashin_scope_layers.png){#fig-smashin-layers width=80%}
 
 #### Memory Template
 
