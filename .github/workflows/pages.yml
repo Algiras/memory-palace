@@ -3,6 +3,7 @@ name: Deploy Documentation Site
 on:
   push:
     branches: [main, master]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -11,7 +12,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'live' }}
   cancel-in-progress: false
 
 jobs:
@@ -24,7 +25,13 @@ jobs:
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          version: 1.4.549
+          version: 1.8.26
+
+      - name: Install TinyTeX
+        uses: r-lib/actions/setup-tinytex@v2
+
+      - name: Install fonts for the PDF
+        run: tlmgr install dejavu fandol lm fvextra
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -37,14 +44,14 @@ jobs:
           npm install
           npm run build
 
-      - name: Build Book HTML for Site
+      - name: Build Book (HTML, PDF and Word)
         run: |
           cd paper
-          quarto render index.qmd --to html
+          quarto render index.qmd
           cp -r _output/* ../docs/dist/book/
 
-      - name: Add llms.txt
-        run: cp docs/public/llms.txt docs/dist/llms.txt
+      - name: Check links
+        run: node docs/check-links.js
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
@@ -55,6 +62,7 @@ jobs:
           path: docs/dist
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

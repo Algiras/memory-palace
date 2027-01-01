@@ -48,6 +48,13 @@ function copyStyles() {
   });
 }
 
+// Copy the video, icon and llms.txt
+function copyPublic() {
+  fs.cpSync(path.join(srcDir, 'public'), distDir, { recursive: true });
+  fs.copyFileSync(path.join(__dirname, 'public', 'llms.txt'), path.join(distDir, 'llms.txt'));
+  console.log('✓ Copied public files');
+}
+
 // Create book directory placeholder
 function setupBookDir() {
   const bookDir = path.join(distDir, 'book');
@@ -75,6 +82,7 @@ function setupBookDir() {
 console.log('Building documentation site...\n');
 copyHTML();
 copyStyles();
+copyPublic();
 setupBookDir();
 
 console.log('\n✅ Build complete! Output in docs/dist/');

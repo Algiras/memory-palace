@@ -19,10 +19,13 @@ jobs:
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          version: 1.4.549
+          version: 1.8.26
 
       - name: Install TinyTeX
         uses: r-lib/actions/setup-tinytex@v2
+
+      - name: Install fonts for the PDF
+        run: tlmgr install dejavu fandol lm fvextra
 
       - name: Build PDF
         run: |

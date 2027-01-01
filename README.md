@@ -375,9 +375,9 @@ python legacy/run_benchmarks.py --red-queen-rounds 5
 
 - **Website**: https://algiras.github.io/memory-palace/ - Interactive documentation
 - **Paper**: https://algiras.github.io/memory-palace/book/ - Academic manuscript (8 chapters)
-- **Getting Started**: https://algiras.github.io/memory-palace/getting-started/ - Quick start guide
-- **Evolutions**: https://algiras.github.io/memory-palace/evolutions/ - Scientific testing history
-- [SKILL.md](SKILL.md) - Full skill reference
+- **Getting Started**: https://algiras.github.io/memory-palace/getting-started.html - Quick start guide
+- **Evolutions**: https://algiras.github.io/memory-palace/evolutions.html - Scientific testing history
+- [SKILL.md](skills/memory-palace-red-queen/SKILL.md) - Full skill reference
 - [evolutions/](evolutions/) - 11 tested hypotheses with results
 - [paper/](paper/) - Research paper source and benchmarks
 
@@ -401,7 +401,7 @@ Scientific testing of 11 hypotheses using the Red Queen adversarial protocol:
 
 **Skill Fitness**: 99% (11/11 evolutions tested, 10 core tests passing)
 
-See [evolutions/](evolutions/) or [online evolution history](https://algiras.github.io/memory-palace/evolutions/) for full details.
+See [evolutions/](evolutions/) or [online evolution history](https://algiras.github.io/memory-palace/evolutions.html) for full details.
 
 ## Research
 
