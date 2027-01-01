@@ -206,26 +206,26 @@
                 </p>
                 <p class="description">
                     Built 325-line automated system with topic detection, learning intent recognition, and interruption budgeting. 
-                    Stress tested with 100 iterations comparing automated vs manual triggers.
+                    Compared with manual triggers in 100 simulated runs. No real people took part.
                 </p>
                 <div class="metrics">
                     <div class="metric">
                         <div class="metric-value">+8.3%</div>
-                        <div class="metric-label">Retention Gain</div>
+                        <div class="metric-label">Retention Gain (Simulated)</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">2.55/5</div>
-                        <div class="metric-label">User Satisfaction</div>
+                        <div class="metric-label">Satisfaction (Simulated)</div>
                     </div>
                     <div class="metric">
                         <div class="metric-value">7.35/10</div>
-                        <div class="metric-label">Annoyance Score</div>
+                        <div class="metric-label">Annoyance Score (Simulated)</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Why it failed:</strong> The 8.3% retention improvement didn't justify the cognitive overhead. 
-                    Users strongly preferred control over automation (5.0/5 satisfaction for manual vs 2.55/5 for automated). 
-                    Only 37.5% of automated suggestions were accepted.
+                    <strong>Why it failed:</strong> The simulated 8.3% retention gain was far below the 40% we hoped for.
+                    <strong>Limits:</strong> The simulation assumed that unwanted prompts annoy people and that manual triggers never do,
+                    so its satisfaction scores (5.0/5 manual, 2.55/5 automated) do not show what real users prefer.
                 </p>
                 <span class="verdict rejected">✗ REJECTED</span>
             </div>
@@ -373,9 +373,10 @@ Day 90:  ████████████████████░░░�
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Key Insight:</strong> User type matters! Gamification wins for beginners and casual users (motivation).
-                    Utility wins for power users optimizing learning (efficiency).
-                    <strong>Solution:</strong> Adaptive system - gamification for first 30 days, auto-switch to utility mode.
+                    <strong>Limits:</strong> The simulation gave both groups the same activity pattern, so the 8.4% gap is chance, not an effect of gamification.
+                    Satisfaction followed point rules we chose.
+                    <strong>Design choice:</strong> Adaptive system - gamification for the first 30 days, then utility mode.
+                    It assumes that beginners need motivation and experts want efficiency, which has not been tested with real users.
                 </p>
                 <span class="verdict hybrid">◐ HYBRID - Adaptive Approach</span>
             </div>
