@@ -83,7 +83,7 @@ export const ProblemScene: React.FC = () => {
             <br />
             <br />
             <span style={{ color: COLORS.danger, fontWeight: 600 }}>
-              500KB+ per query at scale
+              Every extra page costs time and money
             </span>
           </p>
         </div>
@@ -128,7 +128,7 @@ export const ProblemScene: React.FC = () => {
             <br />
             <br />
             <span style={{ color: COLORS.accent, fontWeight: 600 }}>
-              40% undetected fabrications
+              Hard to spot when it sounds right
             </span>
           </p>
         </div>

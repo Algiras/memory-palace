@@ -193,7 +193,9 @@ await palace.load('very-large-palace');
 
 ### System Design Citadel (50 memories)
 
-Based on actual benchmarks from `system-design-citadel.json`:
+> **Correction, January 2027:** `benchmark-results.json` is empty and the benchmark does not find its palace file, so no saved result supports the figures in this document.
+
+Reported figures:
 
 | Metric | Baseline | Optimized | Improvement |
 |--------|----------|-----------|-------------|

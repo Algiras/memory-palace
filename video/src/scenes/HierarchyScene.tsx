@@ -73,10 +73,10 @@ export const HierarchyScene: React.FC = () => {
             ))}
           </div>
           <p style={{ fontSize: 24, color: COLORS.danger, marginTop: 20, fontWeight: 600 }}>
-            Flat RAG
+            Load everything
           </p>
           <p style={{ fontSize: 32, color: COLORS.danger, fontWeight: 700 }}>
-            500 KB
+            235 KB
           </p>
           <p style={{ fontSize: 16, color: COLORS.textMuted }}>per query</p>
         </div>
@@ -180,7 +180,7 @@ export const HierarchyScene: React.FC = () => {
             Memory Palace
           </p>
           <p style={{ fontSize: 32, color: COLORS.success, fontWeight: 700 }}>
-            2.5 KB
+            84 KB
           </p>
           <p style={{ fontSize: 16, color: COLORS.textMuted }}>per query</p>
         </div>
@@ -199,7 +199,7 @@ export const HierarchyScene: React.FC = () => {
         }}
       >
         <span style={{ fontSize: 32, fontWeight: 700, color: COLORS.primary }}>
-          97% Context Reduction
+          64% less text with 1,000 generated memories
         </span>
       </div>
     </AbsoluteFill>

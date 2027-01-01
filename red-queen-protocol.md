@@ -11,11 +11,12 @@ Applied to memory systems: **constant adversarial testing is required just to ma
 
 ## Key Results
 
-| Metric | Before RQ | After RQ (5 rounds) | Improvement |
-|--------|-----------|---------------------|-------------|
-| Weak Memory Retention | 52% | 75% | +23% |
-| Retrievals Needed | 9.1 | 5.7 | -37% |
-| Hallucination Detection | N/A | F1=0.92 | New |
+These come from a simulation (100 runs of 30 days) that assumes each failed test makes a memory stronger. They have not been tested with real memories.
+
+| Weak memories | Before | After 5 rounds |
+|--------|-----------|---------------------|
+| Reviews needed | 8.8 | 5.7 |
+| Still remembered on day 30 | 57% | 67% |
 
 ## Two-Phase Architecture
 
@@ -32,7 +33,7 @@ Run adversarial rounds *before* memories are needed. This proactively identifies
 
 **Why Pre-Learning Works:**
 - Tests memories against harder thresholds (base probability 0.5 vs 0.7)
-- Weak encodings (SMASHIN=0) benefit most: 37% fewer retrievals
+- Weak encodings (SMASHIN=0) benefit most: 35% fewer reviews in a simulation
 - Strong encodings (SMASHIN=12) are already resilient
 
 ### Phase 2: Runtime Testing (Continuous)

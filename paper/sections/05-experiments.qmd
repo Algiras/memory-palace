@@ -1,126 +1,41 @@
 ## Experiments {#sec-experiments}
 
-We evaluate the Memory Palace system across three dimensions: (1) retrieval accuracy compared to standard RAG systems, (2) hallucination prevention effectiveness, and (3) context efficiency at scale.
+We ran small benchmarks of retrieval and a simulation of adversarial pre-learning. None of them involved users, and none tested whether the answers of a model were true.
 
 ### Datasets
 
-#### BEIR Benchmark
+| Data | Used for | Size |
+|------|----------|------|
+| SQuAD v2 | Finding the right passage | 60 passages, 30 questions |
+| RAGBench, HotpotQA part [@friel2024ragbench] | Text loaded and word overlap | 100 questions |
+| System design memories | Text loaded | 93 memories, 93 questions |
+| Generated memories | Text loaded by size | 10 to 1,000 memories |
 
-For zero-shot retrieval evaluation, we use the BEIR benchmark [@thakur2021beir], which includes:
+: Data used {#tbl-data}
 
-- **Natural Questions**: Google search queries with Wikipedia answers
-- **HotpotQA**: Multi-hop reasoning questions requiring evidence from multiple documents
-- **MS MARCO**: Real Bing search queries with human-annotated passages
-- **PubMed (TREC-COVID)**: Biomedical literature retrieval with COVID-19 research queries
-
-**Dataset Statistics:**
-
-| Dataset | Queries | Corpus Size | Task Type |
-|---------|---------|-------------|-----------|
-| Natural Questions | 3,452 | 2.68M | QA |
-| HotpotQA | 7,405 | 5.23M | Multi-hop |
-| MS MARCO | 6,980 | 8.84M | Passage Ranking |
-| TREC-COVID (PubMed) | 50 | 171K | Bio-Medical |
-
-The PubMed/TREC-COVID dataset provides a challenging large-scale evaluation with scientific terminology and domain-specific retrieval requirements.
-
-#### RAGBench
-
-For retrieval evaluation, we use RAGBench [@friel2024ragbench], a comprehensive benchmark with 100,000 examples across five industry domains. RAGBench provides the TRACe evaluation framework measuring:
-
-- **Utilization**: How much of the retrieved context is used
-- **Relevance**: Whether retrieved documents match the query
-- **Adherence**: Whether the response stays faithful to context
-- **Completeness**: Whether all relevant information is included
-
-#### Custom System Design Corpus
-
-We constructed a domain-specific corpus of 93 memories covering system design concepts:
-
-| Domain | Memories | Avg SMASHIN Score | Percentage |
-|--------|----------|-------------------|------------|
-| Fundamentals | 8 | 9.2 | 8.6% |
-| Scalability | 10 | 8.7 | 10.8% |
-| Data Storage | 8 | 10.1 | 8.6% |
-| Distributed Systems | 12 | 9.5 | 12.9% |
-| Patterns | 6 | 8.3 | 6.5% |
-| Reliability | 13 | 9.8 | 14.0% |
-| Cloud | 19 | 8.9 | 20.4% |
-| Security | 17 | 9.1 | 18.3% |
-
-: Memory Palace Corpus Distribution {#tbl-corpus}
+The questions for the system design and generated memories are built from the names of the memories, so finding them is easy. Those runs say how much text is loaded, not how well search works.
 
 ### Baselines
 
-We compare against the following state-of-the-art retrieval systems:
+1. **Everything**: all memories are put in the prompt.
+2. **Flat search**: vector search over all passages that returns the three best. This is how RAG is normally used.
 
-#### Dense Retrieval Systems
+No other retrieval system was run.
 
-1. **Flat RAG**: Standard vector similarity search over embedded chunks using cosine similarity.
+### Measures
 
-2. **Contriever** [@izacard2022contriever]: Self-supervised dense retriever trained on unlabeled data with contrastive learning.
+- **Recall@3**: share of questions whose passage is among the first three
+- **Text loaded**: characters given to the model, including any index
+- **Relevance**: share of the question's words found in the retrieved text
+- **Groundedness**: share of the reference answer's words found in the retrieved text
 
-3. **ColBERT** [@khattab2020colbert]: Late interaction model computing fine-grained relevance between query and document tokens.
+Relevance and groundedness count matching words. They are rough stand-ins and do not use the RAGBench evaluation models.
 
-#### Hierarchical and Graph-Based RAG
+### Red Queen Simulation
 
-4. **RAPTOR** [@sarthi2024raptor]: Hierarchical RAG using recursive abstractive processing for tree-organized retrieval.
+1. Create 100 simulated memories with a SMASHIN score of 0 or 12
+2. Run 0, 3 or 5 adversarial rounds
+3. Simulate 30 days of reviews
+4. Count the reviews and the memories still predicted to be remembered
 
-5. **GraphRAG** [@edge2024graphrag]: Knowledge graph-augmented retrieval for multi-hop reasoning.
-
-6. **HyDE** [@gao2022hyde]: Hypothetical document embeddings for improved query-document matching.
-
-### Evaluation Metrics
-
-#### Retrieval Metrics
-
-- **Recall@k**: Proportion of queries where the correct memory appears in top-k results
-- **MRR**: Mean Reciprocal Rank of the first correct result
-- **Context Size**: Total characters loaded into LLM context
-- **Retrieval Latency**: Time from query to memory retrieval
-
-#### Hallucination Metrics
-
-- **Faithfulness**: Proportion of responses grounded in retrieved context
-- **Token Verification Rate**: Success rate of verification token checks
-- **False Positive Rate**: Rate of rejecting valid, grounded responses
-
-### Experimental Setup
-
-#### Hardware
-
-All experiments were conducted on:
-
-- Apple M2 Max with 32GB RAM (local inference)
-- Ollama with ministral-3:8b and nomic-embed-text
-- Google Gemini API (gemini-pro) for cloud comparison
-
-#### Retrieval Experiment Protocol
-
-For each query:
-
-1. Extract keywords and compute query embedding
-2. Retrieve top-k candidates using each method
-3. Generate response using retrieved context
-4. Verify response contains expected information and verification token
-5. Measure latency and context size
-
-#### Scaling Protocol
-
-We evaluate context efficiency across corpus sizes:
-
-1. Initialize memory corpus at sizes: 10, 50, 100, 200, 500, 1000 memories
-2. Execute 100 random queries per corpus size
-3. Measure context bytes loaded per query
-4. Compare flat retrieval vs hierarchical 2-hop retrieval
-
-#### Red Queen Pre-Learning Protocol
-
-We evaluate the impact of adversarial pre-learning rounds on retrieval performance:
-
-1. Initialize 100 memories with varying SMASHIN scores (0, 6, 12)
-2. Run 0, 3, or 5 Red Queen adversarial rounds before learning
-3. Simulate 30 days of retrieval with spaced intervals
-4. Measure: total retrievals needed, final retention, RQ boosts applied
-
-Each Red Queen round tests all memories against a harder threshold (base probability 0.5 vs 0.7 for normal retrieval), boosting weak memories that fail the adversarial test.
+Each round tests every memory against a harder threshold (base probability 0.5 instead of 0.7). A memory that fails gets a higher score, and the simulation assumes that a higher score makes recall more likely. We ran each setting 100 times with fixed seeds.

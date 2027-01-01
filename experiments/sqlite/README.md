@@ -2,20 +2,20 @@
 
 ## Overview
 
-This experiment demonstrates the performance and architectural benefits of migrating the memory-palace skill from JSON-based file storage to SQLite. SQLite provides ACID compliance, complex querying, and significantly better performance for large memory collections.
+This experiment demonstrates the performance and architectural benefits of migrating the memory-palace skill from JSON-based file storage to SQLite. SQLite provides ACID compliance, complex querying, and faster reads and searches.
 
 ## Why SQLite?
 
 ### 1. **Performance** 🚀
 
-SQLite outperforms JSON file storage in every metric:
+Measured in January 2027 with 1,000 memories, three runs. `schema.sql` does not load as it is (an index and the full-text table are invalid), so only the `memories` table and its indexes were used.
 
-| Operation | JSON (file) | SQLite | Speedup |
+| Operation | JSON (file) | SQLite | |
 |-----------|-------------|--------|---------|
-| Create 1000 memories | ~500ms | ~5ms | **100x** |
-| Read 100 memories | ~50ms | ~1ms | **50x** |
-| Search content | ~200ms | ~5ms | **40x** |
-| Storage (10K memories) | ~15MB | ~3MB | **80% smaller** |
+| Create 1,000 memories | 0.9-2.4 ms | 5.4-7.5 ms | 3-6x slower |
+| Read 100 memories | 0.5 ms | 0.1 ms | 4-5x faster |
+| Search content | 0.5-0.6 ms | 0.1-0.2 ms | 4-5x faster |
+| Size of 1,000 memories | 284 KB | 496 KB | 1.7x larger |
 
 ### 2. **ACID Compliance** 🛡️
 
@@ -184,34 +184,6 @@ cd /Users/algimantask/Personal/memory-palace/experiments/sqlite
 node storage.js --benchmark
 ```
 
-Expected output:
-```
-🏃 Running performance benchmarks...
-
-═══════════════════════════════════════════════════
-📊 SQLite vs JSON Performance Comparison
-═══════════════════════════════════════════════════
-
-SQLite Performance:
-  Create 1000 items: 4.52ms avg
-  Read 100 items:    0.83ms avg
-  Search 100 items:  4.21ms avg
-  Storage size:      312.50 KB
-
-JSON Performance:
-  Create 1000 items: 485.23ms avg
-  Read 100 items:    42.15ms avg
-  Search 100 items:  198.34ms avg
-  Storage size:      1523.00 KB
-
-🚀 Performance Improvements:
-  Create speedup:   107.35x
-  Read speedup:     50.78x
-  Search speedup:   47.11x
-  Storage savings:  79.5%
-
-═══════════════════════════════════════════════════
-```
 
 ### 2. Manual Testing
 
@@ -256,7 +228,7 @@ node test.js
 ## Expected Benefits
 
 ### Performance
-- **10-100x faster** queries (especially search)
+- **4-5x faster** reads and searches
 - **Instant lookups** via indexes (no full file scans)
 - **Sub-millisecond** read operations
 - **Bulk inserts** via transactions
@@ -332,7 +304,7 @@ The schema enables Write-Ahead Logging (WAL) for:
 **Decision**: Adopt SQLite as the primary storage backend for all memory-palace data.
 
 **Consequences**:
-- ✅ 10-100x performance improvement
+- 4-5x faster reads and searches, slower writes
 - ✅ ACID compliance
 - ✅ Full-text search capability
 - ✅ Smaller storage footprint

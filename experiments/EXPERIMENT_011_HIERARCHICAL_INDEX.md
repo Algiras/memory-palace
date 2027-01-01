@@ -1,5 +1,7 @@
 # Experiment 011: Hierarchical Index with Anti-Hallucination
 
+> **Correction, January 2027:** The figures 97% context reduction, 89% Recall@1, 58.2% NDCG@10, F1 of 0.92, "10-100x faster", "100+ loci" and the skill fitness scores have no saved result behind them. The [README](../README.md) lists what has been measured. The text below is kept as it was written.
+
 **Date**: 2026-02-01
 **Status**: ✅ VALIDATED
 **Type**: Retrieval Architecture

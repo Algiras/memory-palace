@@ -52,7 +52,7 @@ export const SmashinScene: React.FC = () => {
           marginBottom: 40,
         }}
       >
-        12 factors that make memories unforgettable
+        12 ways to make an idea vivid
       </p>
 
       {/* Factor grid */}
@@ -137,14 +137,14 @@ export const SmashinScene: React.FC = () => {
             fontFamily: FONTS.mono,
           }}
         >
-          12/12
+          12
         </div>
         <div style={{ textAlign: "left" }}>
           <div style={{ fontSize: 24, color: COLORS.text, fontWeight: 600 }}>
-            Maximum Score
+            Encoding Factors
           </div>
           <div style={{ fontSize: 18, color: COLORS.success }}>
-            → 89% Recall@1 (vs 72% baseline)
+            → one vivid image per idea
           </div>
         </div>
       </div>

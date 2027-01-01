@@ -41,11 +41,11 @@ Several benchmarks evaluate RAG and QA systems:
 
 ### Gap in Literature
 
-No existing LLM memory system combines:
+We know of no LLM memory system that combines:
 
-1. Mnemonic encoding principles with RAG retrieval
-2. Hierarchical indexing for context-efficient retrieval
-3. Embedded verification tokens for hallucination detection
-4. Multi-agent adversarial testing for quality assurance
+1. Mnemonic encoding with RAG retrieval
+2. Hierarchical indexing
+3. Verification phrases embedded in memories
+4. Multi-agent adversarial testing
 
-Our work addresses this gap.
+This work describes such a design and first tests of its parts.

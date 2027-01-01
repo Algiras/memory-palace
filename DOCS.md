@@ -18,14 +18,14 @@ This skill combines two powerful techniques:
 
 ## The Red Queen Effect
 
-Studies show untested memories decay 40% within 24 hours. The Red Queen Protocol solves this with four specialized agents that continuously challenge your knowledge:
+Memories fade quickly without review. The Red Queen Protocol solves this with four specialized agents that continuously challenge your knowledge:
 
 - **Examiner** — Generates hard questions targeting weak spots
 - **Learner** — Attempts blind recall, rates confidence  
 - **Evaluator** — Scores accuracy, identifies gaps
 - **Evolver** — Strengthens weak memories with better imagery
 
-**Result:** -37% retrievals needed, +23% retention for weak memories, F1=0.92 hallucination detection
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
 
 ## Installation
 
@@ -273,7 +273,7 @@ Display:
 
 Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the insight that constant adversarial testing is required just to maintain knowledge—without it, memories decay and hallucinations creep in.
 
-**Key Results:** -37% retrievals needed, +23% retention for weak memories, F1=0.92 hallucination detection
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
 
 Four specialized agents continuously challenge and strengthen memories:
 
@@ -376,8 +376,8 @@ To disable proactive surfacing, edit `~/memory/global/context-triggers.json`:
 The skill uses a unified storage adapter with multiple optimizations:
 
 ### Storage Backends
-- **SQLite** (default): 10-100x faster queries, FTS5 full-text search, ACID transactions
-- **JSON** (fallback): Portable, human-readable, automatic migration
+- **SQLite**: Experimental. Tried when `better-sqlite3` is installed, but its schema does not load yet
+- **JSON**: Used otherwise. Portable, human-readable, automatic migration
 
 ### Semantic Search
 - **Local embeddings**: Find memories by meaning, not just keywords

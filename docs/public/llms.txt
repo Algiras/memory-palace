@@ -6,7 +6,7 @@
 
 Memory Palace combines the ancient method of loci (vivid spatial memory encoding) with the Red Queen Protocol (continuous adversarial testing) to build AI knowledge that sticks and stays accurate. Four specialized agents — Examiner, Learner, Evaluator, Evolver — continuously challenge stored knowledge to catch hallucinations before they become failures.
 
-**Key results:** 97% context reduction | 92% hallucination detection F1 | +23% retention with Red Queen pre-learning
+**Tested so far:** mostly simulations and small benchmarks. Two-step retrieval loads 54-78% less text than loading every memory, but on SQuAD it found the right passage in the top 3 for 50% of questions, against 57% for flat search. Verification tokens have not been tested with real AI answers.
 
 ## Install
 

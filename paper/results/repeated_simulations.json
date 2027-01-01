@@ -1,0 +1,175 @@
+{
+  "red_queen_runs": 100,
+  "red_queen": [
+    {
+      "smashin_score": 0,
+      "rounds": 0,
+      "reviews_per_memory": {
+        "mean": 8.806,
+        "sd": 0.499
+      },
+      "recalled_day_30": {
+        "mean": 0.565,
+        "sd": 0.046
+      }
+    },
+    {
+      "smashin_score": 0,
+      "rounds": 3,
+      "reviews_per_memory": {
+        "mean": 6.737,
+        "sd": 0.313
+      },
+      "recalled_day_30": {
+        "mean": 0.741,
+        "sd": 0.044
+      }
+    },
+    {
+      "smashin_score": 0,
+      "rounds": 5,
+      "reviews_per_memory": {
+        "mean": 5.682,
+        "sd": 0.297
+      },
+      "recalled_day_30": {
+        "mean": 0.668,
+        "sd": 0.047
+      }
+    },
+    {
+      "smashin_score": 12,
+      "rounds": 0,
+      "reviews_per_memory": {
+        "mean": 3.749,
+        "sd": 0.159
+      },
+      "recalled_day_30": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "smashin_score": 12,
+      "rounds": 3,
+      "reviews_per_memory": {
+        "mean": 3.712,
+        "sd": 0.159
+      },
+      "recalled_day_30": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "smashin_score": 12,
+      "rounds": 5,
+      "reviews_per_memory": {
+        "mean": 3.754,
+        "sd": 0.156
+      },
+      "recalled_day_30": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    }
+  ],
+  "scale_runs": 5,
+  "scale": [
+    {
+      "memories": 10,
+      "flat_chars": {
+        "mean": 2339.8,
+        "sd": 29.278
+      },
+      "palace_chars": {
+        "mean": 1085.38,
+        "sd": 2.928
+      },
+      "flat_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "palace_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "memories": 50,
+      "flat_chars": {
+        "mean": 11692.8,
+        "sd": 49.57
+      },
+      "palace_chars": {
+        "mean": 4438.696,
+        "sd": 0.991
+      },
+      "flat_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "palace_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "memories": 100,
+      "flat_chars": {
+        "mean": 23448.8,
+        "sd": 59.386
+      },
+      "palace_chars": {
+        "mean": 8653.288,
+        "sd": 0.594
+      },
+      "flat_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "palace_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "memories": 500,
+      "flat_chars": {
+        "mean": 117570.2,
+        "sd": 228.093
+      },
+      "palace_chars": {
+        "mean": 42301.884,
+        "sd": 0.651
+      },
+      "flat_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "palace_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    {
+      "memories": 1000,
+      "flat_chars": {
+        "mean": 235153.4,
+        "sd": 260.88
+      },
+      "palace_chars": {
+        "mean": 84371.562,
+        "sd": 0.829
+      },
+      "flat_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "palace_found": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    }
+  ]
+}

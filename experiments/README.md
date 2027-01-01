@@ -8,9 +8,8 @@ Welcome to the experiments directory! This is where we test new optimizations, s
 
 ### 1. SQLite Storage Backend
 **Location**: `sqlite/`  
-**Status**: ✅ Production Ready  
-**Speedup**: 10-100x faster queries  
-**Size Reduction**: ~40% with compression
+**Status**: Experimental. `schema.sql` does not load yet  
+**Speed**: reads and searches 4-5x faster than JSON, writes 3-6x slower (1,000 memories, main table only)
 
 Replace JSON files with SQLite for ACID transactions, fast queries, and full-text search.
 
@@ -51,8 +50,7 @@ node search.js
 
 ### 3. Performance Optimizations
 **Location**: `performance/`  
-**Status**: ✅ Benchmarked  
-**Improvements**: 40x faster queries, 65% size reduction
+**Status**: Experimental. No saved benchmark result
 
 Benchmark suite and optimization implementations for speed and memory efficiency.
 
@@ -76,9 +74,9 @@ node benchmarks.js
 | Experiment | Speed | Size | Accuracy | Maturity |
 |-----------|-------|------|----------|----------|
 | **Baseline (JSON)** | 1x | 1x | 100% | Production |
-| **SQLite** | 10-100x | 0.6x | 100% | ✅ Ready |
-| **Embeddings** | 0.5x | 5x | Semantic | ✅ Ready |
-| **Performance** | 40x | 0.35x | 100% | ✅ Ready |
+| **SQLite** | 4-5x reads, slower writes | 1.7x | 100% | Experimental |
+| **Embeddings** | Not measured | Not measured | Semantic | ✅ Ready |
+| **Performance** | Not measured | Not measured | 100% | Experimental |
 
 ---
 

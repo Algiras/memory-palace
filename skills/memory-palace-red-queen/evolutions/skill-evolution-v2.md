@@ -1,5 +1,7 @@
 # Skill Evolution v2.0 - Narrative Edition
 
+> **Correction, January 2027:** The figures 97% context reduction, 89% Recall@1, 58.2% NDCG@10, F1 of 0.92, "10-100x faster", "100+ loci" and the skill fitness scores have no saved result behind them. The [README](../../../README.md) lists what has been measured. The text below is kept as it was written.
+
 ## The Transformation
 
 On this day, the Memory Palace skill underwent its most significant evolution yet. What began as a beautiful blueprint with shaky foundations has been fortified into a complete, battle-tested system.
