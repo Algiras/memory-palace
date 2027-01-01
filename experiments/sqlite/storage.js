@@ -1,7 +1,7 @@
 /**
  * Memory Palace SQLite Storage Module
  * 
- * Production-ready storage backend with:
+ * Experimental storage backend with:
  * - ACID transactions
  * - Full-text search via FTS5
  * - Performance benchmarks vs JSON
@@ -12,6 +12,11 @@ const Database = require('better-sqlite3');
 const fs = require('fs');
 const path = require('path');
 const { randomUUID } = require('crypto');
+
+// Quotes each word, so that punctuation is not read as search syntax
+function toMatch(text) {
+    return (text.match(/[\p{L}\p{N}]+/gu) || []).map(word => `"${word}"`).join(' ');
+}
 
 class MemoryPalaceStorage {
     constructor(dbPath = 'memory_palace.db', options = {}) {
@@ -42,19 +47,7 @@ class MemoryPalaceStorage {
             // Load and execute schema
             const schemaPath = path.join(__dirname, 'schema.sql');
             const schema = fs.readFileSync(schemaPath, 'utf8');
-            
-            // Split schema into individual statements and execute
-            const statements = schema.split(';').filter(s => s.trim());
-            for (const statement of statements) {
-                try {
-                    this.db.exec(statement + ';');
-                } catch (err) {
-                    // Ignore "already exists" errors
-                    if (!err.message.includes('already exists')) {
-                        throw err;
-                    }
-                }
-            }
+            this.db.exec(schema);
 
             console.log('✓ Database initialized successfully');
             return this;
@@ -251,6 +244,9 @@ class MemoryPalaceStorage {
     }
 
     searchMemories(searchTerm) {
+        const match = toMatch(searchTerm);
+        if (!match) return [];
+
         // FTS5 full-text search
         const stmt = this.db.prepare(`
             SELECT 
@@ -267,7 +263,7 @@ class MemoryPalaceStorage {
             LIMIT 50
         `);
         
-        return stmt.all(searchTerm);
+        return stmt.all(match);
     }
 
     updateMemory(id, updates) {
@@ -454,7 +450,11 @@ class MemoryPalaceStorage {
 
         // Setup test data
         const testData = this._generateTestData(1000);
-        const jsonPath = path.join(__dirname, 'benchmark_data.json');
+        const jsonPath = path.join(path.dirname(path.resolve(this.dbPath)), 'benchmark_data.json');
+        this.db.exec(`
+            INSERT OR IGNORE INTO palaces (id, name) VALUES ('bench-palace', 'Benchmark');
+            INSERT OR IGNORE INTO loci (id, palace_id, name) VALUES ('bench-locus', 'bench-palace', 'Benchmark');
+        `);
 
         // Benchmark: Create operations
         results.sqlite.create = await this._benchmarkSQLiteCreate(testData);
@@ -482,6 +482,7 @@ class MemoryPalaceStorage {
 
         // Cleanup
         fs.unlinkSync(jsonPath);
+        this.deletePalace('bench-palace');
 
         this._printBenchmarkResults(results);
         return results;
@@ -608,11 +609,7 @@ class MemoryPalaceStorage {
         for (let iter = 0; iter < iterations; iter++) {
             const start = performance.now();
             
-            const results = this.db.prepare(`
-                SELECT * FROM memories 
-                WHERE content LIKE ?
-                LIMIT ?
-            `).all('%word%', count);
+            const results = this.searchMemories('item 500');
             
             const end = performance.now();
             times.push(end - start);
@@ -633,7 +630,7 @@ class MemoryPalaceStorage {
             const start = performance.now();
             
             const content = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
-            const results = content.filter(item => item.content.includes('word'));
+            const results = content.filter(item => item.content.includes('item 500'));
             
             const end = performance.now();
             times.push(end - start);
@@ -651,6 +648,7 @@ class MemoryPalaceStorage {
     }
 
     _getDatabaseSize() {
+        this.db.pragma('wal_checkpoint(TRUNCATE)');
         const stats = fs.statSync(this.dbPath);
         return stats.size;
     }
@@ -705,6 +703,8 @@ class MemoryPalaceStorage {
 
     optimize() {
         this.db.exec('VACUUM');
+        // VACUUM can renumber rows, and the search index refers to them
+        this.db.exec("INSERT INTO memories_fts(memories_fts) VALUES('rebuild')");
         this.db.exec('ANALYZE');
         console.log('✓ Database optimized');
     }
@@ -725,17 +725,21 @@ class MigrationHelper {
             errors: []
         };
 
+        const palaceIds = new Map();
+        const locusIds = new Map();
+
         try {
             storage.transaction(() => {
                 // Migrate palaces
                 if (jsonData.palaces) {
                     for (const palace of jsonData.palaces) {
                         try {
-                            storage.createPalace({
+                            const created = storage.createPalace({
                                 name: palace.name,
                                 theme: palace.theme,
                                 metadata: palace.metadata || {}
                             });
+                            palaceIds.set(palace.id, created.id);
                             results.palaces++;
                         } catch (err) {
                             results.errors.push(`Palace "${palace.name}": ${err.message}`);
@@ -747,13 +751,15 @@ class MigrationHelper {
                 if (jsonData.loci) {
                     for (const locus of jsonData.loci) {
                         try {
-                            storage.createLocus({
-                                palaceId: locus.palaceId || locus.palace_id,
+                            const oldPalace = locus.palaceId || locus.palace_id;
+                            const created = storage.createLocus({
+                                palaceId: palaceIds.get(oldPalace) || oldPalace,
                                 name: locus.name,
                                 anchor: locus.anchor,
                                 position: locus.position || {},
                                 sequenceOrder: locus.sequenceOrder || locus.sequence_order || 0
                             });
+                            locusIds.set(locus.id, created.id);
                             results.loci++;
                         } catch (err) {
                             results.errors.push(`Locus "${locus.name}": ${err.message}`);
@@ -765,8 +771,9 @@ class MigrationHelper {
                 if (jsonData.memories) {
                     for (const memory of jsonData.memories) {
                         try {
+                            const oldLocus = memory.locusId || memory.locus_id;
                             storage.createMemory({
-                                locusId: memory.locusId || memory.locus_id,
+                                locusId: locusIds.get(oldLocus) || oldLocus,
                                 subject: memory.subject,
                                 content: memory.content,
                                 image: memory.image,
@@ -779,7 +786,7 @@ class MigrationHelper {
                         }
                     }
                 }
-            })();
+            });
 
             console.log(`✓ Migration complete: ${results.palaces} palaces, ${results.loci} loci, ${results.memories} memories`);
             if (results.errors.length > 0) {
@@ -799,19 +806,14 @@ module.exports = { MemoryPalaceStorage, MigrationHelper };
 
 // CLI usage
 if (require.main === module) {
-    const storage = new MemoryPalaceStorage('memory_palace.db', { verbose: console.log });
-    storage.initialize();
-    
-    // Run benchmarks if --benchmark flag is provided
     if (process.argv.includes('--benchmark')) {
-        storage.benchmark().then(() => {
+        const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'palace-bench-'));
+        const storage = new MemoryPalaceStorage(path.join(dir, 'palace.db')).initialize();
+        storage.benchmark().finally(() => {
             storage.close();
-            process.exit(0);
+            fs.rmSync(dir, { recursive: true });
         });
     } else {
-        console.log('\nUsage:');
-        console.log('  node storage.js --benchmark    Run performance benchmarks');
-        console.log('  node storage.js                Start interactive mode (not implemented)');
-        storage.close();
+        console.log('Usage: node storage.js --benchmark');
     }
 }

@@ -8,14 +8,16 @@ This experiment demonstrates the performance and architectural benefits of migra
 
 ### 1. **Performance** 🚀
 
-Measured in January 2027 with 1,000 memories, three runs. `schema.sql` does not load as it is (an index and the full-text table are invalid), so only the `memories` table and its indexes were used.
+Measured in January 2027 with 1,000 memories, three runs of `node storage.js --benchmark`:
 
 | Operation | JSON (file) | SQLite | |
 |-----------|-------------|--------|---------|
-| Create 1,000 memories | 0.9-2.4 ms | 5.4-7.5 ms | 3-6x slower |
-| Read 100 memories | 0.5 ms | 0.1 ms | 4-5x faster |
-| Search content | 0.5-0.6 ms | 0.1-0.2 ms | 4-5x faster |
-| Size of 1,000 memories | 284 KB | 496 KB | 1.7x larger |
+| Create 1,000 memories | 0.6-0.8 ms | 20-24 ms | about 30x slower |
+| Read 100 memories | 0.4 ms | 0.1 ms | about 4x faster |
+| Full-text search | 0.5 ms | 0.2 ms | 2-2.5x faster |
+| Size of 1,000 memories | 284 KB | 912 KB | 3.2x larger |
+
+Writes are slower and the file is larger because SQLite also keeps the search index and seven other indexes up to date.
 
 ### 2. **ACID Compliance** 🛡️
 
@@ -184,6 +186,13 @@ cd /Users/algimantask/Personal/memory-palace/experiments/sqlite
 node storage.js --benchmark
 ```
 
+Run the tests from the top folder of the repository:
+
+```bash
+npm install --no-save better-sqlite3
+node --test experiments/sqlite/sqlite.test.js
+```
+
 
 ### 2. Manual Testing
 
@@ -228,7 +237,7 @@ node test.js
 ## Expected Benefits
 
 ### Performance
-- **4-5x faster** reads and searches
+- **About 4x faster** reads, 2-2.5x faster searches
 - **Instant lookups** via indexes (no full file scans)
 - **Sub-millisecond** read operations
 - **Bulk inserts** via transactions
@@ -304,7 +313,7 @@ The schema enables Write-Ahead Logging (WAL) for:
 **Decision**: Adopt SQLite as the primary storage backend for all memory-palace data.
 
 **Consequences**:
-- 4-5x faster reads and searches, slower writes
+- About 4x faster reads, 2-2.5x faster searches, slower writes
 - ✅ ACID compliance
 - ✅ Full-text search capability
 - ✅ Smaller storage footprint

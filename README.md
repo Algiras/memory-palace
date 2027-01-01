@@ -312,7 +312,7 @@ python legacy/run_benchmarks.py --red-queen-rounds 5
 
 | Evolution | Status | Key Result |
 |-----------|--------|------------|
-| 001: SQLite Backend | ✅ Accepted | Experimental: 4-5x faster reads and searches, slower writes |
+| 001: SQLite Backend | ✅ Accepted | Experimental: 4x faster reads, 2-2.5x faster searches, slower writes |
 | 002: Semantic Search | ✅ Accepted | Local 384-dimensional embeddings, precision not measured |
 | 003: Hook System | ❌ Rejected | 8% gain in a simulation, against a goal of 40% |
 | 004: Spaced Repetition | ✅ Accepted | Fibonacci intervals: 63% vs 49% average recall in a simulation, with 8 reviews instead of 5 |

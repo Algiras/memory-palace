@@ -151,25 +151,24 @@
                 <h3><span>🏗️</span> Evolution 001: SQLite Backend Migration</h3>
                 <p class="subtitle">JSON file storage → SQLite database</p>
                 <p class="description">
-                    An optional SQLite storage for palaces that outgrow JSON files. Measured with 1,000 memories in the main table only,
-                    over three runs. Writing was 3 to 6 times slower and the file was larger.
+                    An optional SQLite storage for palaces that outgrow JSON files. Measured with 1,000 memories over three runs.
                 </p>
                 <div class="metrics">
                     <div class="metric">
-                        <div class="metric-value">4-5x</div>
+                        <div class="metric-value">4x</div>
                         <div class="metric-label">Faster Reads</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">4-5x</div>
+                        <div class="metric-value">2-2.5x</div>
                         <div class="metric-label">Faster Searches</div>
                     </div>
                     <div class="metric">
-                        <div class="metric-value">3-6x</div>
+                        <div class="metric-value">30x</div>
                         <div class="metric-label">Slower Writes</div>
                     </div>
                 </div>
                 <p class="description">
-                    <strong>Limits:</strong> The full database schema does not load yet, so this stays an experiment. JSON files remain the storage in use.
+                    <strong>Limits:</strong> Adding 1,000 memories still takes only about 20 milliseconds, but the file is three times larger than JSON. This stays an experiment: JSON files remain the original, and SQLite holds a copy for searching.
                 </p>
                 <span class="verdict accepted">✓ ACCEPTED</span>
             </div>

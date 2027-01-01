@@ -138,11 +138,6 @@ CREATE TABLE IF NOT EXISTS reviews (
 CREATE INDEX IF NOT EXISTS idx_reviews_next_date ON reviews(next_review_date, success);
 CREATE INDEX IF NOT EXISTS idx_reviews_memory ON reviews(memory_id, review_date);
 
--- Partial index for pending reviews
-CREATE INDEX IF NOT EXISTS idx_reviews_pending 
-    ON reviews(next_review_date) 
-    WHERE next_review_date <= CURRENT_TIMESTAMP;
-
 -- ============================================
 -- MEMORY PALACE MAP VIEW
 -- ============================================
@@ -196,14 +191,14 @@ JOIN loci l ON m.locus_id = l.id
 JOIN palaces p ON l.palace_id = p.id
 WHERE m.is_archived = 0
   AND m.confidence < 0.95  -- Only show if not fully memorized
-  AND COALESCE(
+  AND datetime(COALESCE(
         (SELECT next_review_date 
          FROM reviews 
          WHERE memory_id = m.id 
          ORDER BY review_date DESC 
          LIMIT 1),
         m.created_at
-    ) <= datetime('now', '+1 day')
+    )) <= datetime('now', '+1 day')
 ORDER BY 
     confidence ASC,  -- Least confident first
     recall_count ASC,  -- Then least reviewed
@@ -213,12 +208,10 @@ ORDER BY
 -- FTS5 VIRTUAL TABLE (Full-Text Search)
 -- ============================================
 CREATE VIRTUAL TABLE IF NOT EXISTS memories_fts USING fts5(
-    content = memories,  -- Content from memories table
-    content_rowid = rowid,  -- Map to memories rowid
-    subject,  -- Indexed columns
+    subject,
     content,
-    -- Tokenize with unicode support, stemming, and accent removal
-    tokenize = 'unicode61 remove_diacritics'
+    content = 'memories',
+    tokenize = 'unicode61 remove_diacritics 2'
 );
 
 -- Triggers to keep FTS index in sync
@@ -246,8 +239,17 @@ BEGIN
     WHERE id = (SELECT palace_id FROM loci WHERE id = OLD.locus_id);
 END;
 
+-- Deleting a locus removes its row before its memories, so the count is updated here
+CREATE TRIGGER IF NOT EXISTS tr_loci_delete_count
+    BEFORE DELETE ON loci
+BEGIN
+    UPDATE palaces
+    SET memory_count = memory_count - (SELECT COUNT(*) FROM memories WHERE locus_id = OLD.id)
+    WHERE id = OLD.palace_id;
+END;
+
 CREATE TRIGGER IF NOT EXISTS tr_memories_fts_update
-    AFTER UPDATE ON memories
+    AFTER UPDATE OF subject, content ON memories
 BEGIN
     INSERT INTO memories_fts(memories_fts, rowid, subject, content)
     VALUES ('delete', OLD.rowid, OLD.subject, OLD.content);
@@ -273,7 +275,7 @@ CREATE TABLE IF NOT EXISTS stats (
 CREATE INDEX IF NOT EXISTS idx_stats_date ON stats(date);
 CREATE INDEX IF NOT EXISTS idx_stats_palace ON stats(palace_id, date);
 
-UNIQUE INDEX IF NOT EXISTS idx_stats_daily ON stats(date, palace_id);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_stats_daily ON stats(date, palace_id);
 
 -- ============================================
 -- SCHEMA MIGRATION VERSION TRACKING

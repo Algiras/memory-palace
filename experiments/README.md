@@ -8,8 +8,8 @@ Welcome to the experiments directory! This is where we test new optimizations, s
 
 ### 1. SQLite Storage Backend
 **Location**: `sqlite/`  
-**Status**: Experimental. `schema.sql` does not load yet  
-**Speed**: reads and searches 4-5x faster than JSON, writes 3-6x slower (1,000 memories, main table only)
+**Status**: Experimental  
+**Speed**: reads about 4x and searches 2-2.5x faster than JSON, writes about 30x slower (1,000 memories)
 
 Replace JSON files with SQLite for ACID transactions, fast queries, and full-text search.
 
@@ -74,7 +74,7 @@ node benchmarks.js
 | Experiment | Speed | Size | Accuracy | Maturity |
 |-----------|-------|------|----------|----------|
 | **Baseline (JSON)** | 1x | 1x | 100% | Production |
-| **SQLite** | 4-5x reads, slower writes | 1.7x | 100% | Experimental |
+| **SQLite** | 4x reads, slower writes | 3.2x | 100% | Experimental |
 | **Embeddings** | Not measured | Not measured | Semantic | ✅ Ready |
 | **Performance** | Not measured | Not measured | 100% | Experimental |
 

@@ -376,7 +376,7 @@ To disable proactive surfacing, edit `~/memory/global/context-triggers.json`:
 The skill uses a unified storage adapter with multiple optimizations:
 
 ### Storage Backends
-- **SQLite**: Experimental. Tried when `better-sqlite3` is installed, but its schema does not load yet
+- **SQLite**: Experimental. Used when `better-sqlite3` is installed. The JSON files stay the original, and changes in them are copied at each start
 - **JSON**: Used otherwise. Portable, human-readable, automatic migration
 
 ### Semantic Search
