@@ -19,6 +19,11 @@
    - Use topic index in registry for fast lookup
    - If found: navigate to that locus
    - If not found: suggest similar topics or full tour
+   - Before answering from a memory, check that it is not about something with a similar name:
+     ```bash
+     node ~/.claude/skills/memory-palace-red-queen/scripts/check-name.js "<the user's question>" <palace file> <memory id>
+     ```
+     If it prints a warning, do what the warning says. If it prints `OK`, answer.
 
 4. **If No Topic - Present Options**
    

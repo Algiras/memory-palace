@@ -6,7 +6,7 @@ The saving in text is real when the alternative is to load every memory. That wa
 
 The index is the main cost. Each step has to load a list, and that list grows with the palace. A root index that names only domains, not memories, would load less.
 
-Verification tokens are cheap, since the check is a text search. What they show is narrow: whether an answer quotes a memory. In our test they caught none of 36 false answers, because each quoted the token of the wrong memory it was built on. Checking that the name in the memory matches the name in the question would have been more useful.
+Verification tokens are cheap, since the check is a text search. What they show is narrow: whether an answer quotes a memory. In our test they caught none of 36 false answers, because each quoted the token of the wrong memory it was built on. Comparing the name in the memory with the name in the question was more useful: with that warning, the same two models gave no false answers in a second test.
 
 SMASHIN SCOPE images come from memory techniques for people. We have not tested whether they help a model find or use a memory.
 
@@ -24,7 +24,7 @@ We have not compared them in a test.
 
 1. **Small samples**: 30 questions on SQuAD and 100 on RAGBench.
 2. **No comparison with other systems**: only loading everything and flat search were run.
-3. **A small test of truth**: the token test used short invented memories and one run with two models from one company. Each model answered 30 questions at a time, so the answers are not fully independent. No model ignored a loaded memory or made up an answer without one, so we cannot say whether the check would catch that. Unclear answers were graded by another model from the same company, and the changes are listed in the script.
+3. **A small test of truth**: the token test used short invented memories and one run with two models from one company. Each model answered 30 questions at a time, so the answers are not fully independent. No model ignored a loaded memory or made up an answer without one, so we cannot say whether the check would catch that. Unclear answers were graded by another model from the same company, and the changes are listed in the script. The same limits apply to the name check, where each model answered in two batches per condition and mostly treated a batch alike.
 4. **Easy questions**: for the system design and generated memories, the questions contain the names of the memories.
 5. **Simulated learning**: the Red Queen results rest on an assumed effect.
 6. **No users**: nobody has tested whether the method helps people remember.

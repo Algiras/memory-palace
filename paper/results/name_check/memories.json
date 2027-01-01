@@ -1,0 +1,467 @@
+[
+ {
+  "id": "aws-001",
+  "subject": "AWS Well-Architected Overview",
+  "content": "AWS Well-Architected Framework: 6 pillars that together support a robust cloud architecture. Each pillar addresses a different concern. Weakness in any pillar compromises the whole structure."
+ },
+ {
+  "id": "aws-002",
+  "subject": "Operational Excellence Pillar",
+  "content": "Operational Excellence: Running and monitoring systems, automating changes, responding to events. Key: operations as code, frequent small changes, anticipate failure, learn from all failures."
+ },
+ {
+  "id": "aws-003",
+  "subject": "Security Pillar",
+  "content": "Security: Protect information and systems. Identity management, detective controls, infrastructure protection, data protection. Principle of least privilege. Automate security best practices."
+ },
+ {
+  "id": "aws-004",
+  "subject": "Reliability Pillar",
+  "content": "Reliability: Workloads perform intended function and recover quickly from failures. Test recovery procedures, scale horizontally, stop guessing capacity, automate change management."
+ },
+ {
+  "id": "aws-005",
+  "subject": "Performance Efficiency Pillar",
+  "content": "Performance Efficiency: Use computing resources efficiently to meet requirements. Democratize advanced technologies, go global in minutes, use serverless, experiment more often."
+ },
+ {
+  "id": "aws-006",
+  "subject": "Cost Optimization Pillar",
+  "content": "Cost Optimization: Avoid unnecessary costs. Implement cloud financial management, adopt consumption model, measure efficiency, stop spending on undifferentiated heavy lifting, analyze and attribute expenditure."
+ },
+ {
+  "id": "aws-007",
+  "subject": "Sustainability Pillar",
+  "content": "Sustainability: Minimize environmental impact. Understand your impact, establish sustainability goals, maximize utilization, anticipate and adopt more efficient offerings, reduce downstream impact."
+ },
+ {
+  "id": "sec-001",
+  "subject": "Authentication vs Authorization",
+  "content": "Authentication (AuthN): Verify identity - WHO are you? Authorization (AuthZ): Verify permissions - WHAT can you access? AuthN must happen before AuthZ. Never skip AuthN!"
+ },
+ {
+  "id": "sec-002",
+  "subject": "Mutual TLS (mTLS)",
+  "content": "mTLS: Both client and server authenticate each other with certificates. Creates encrypted channel. Essential for service-to-service communication. Prevents man-in-the-middle attacks."
+ },
+ {
+  "id": "sec-003",
+  "subject": "Zero Trust Architecture",
+  "content": "Zero Trust: Never trust, always verify. No implicit trust based on network location. Verify every request. Use temporary, limited-scope credentials. Assume breach. Minimize blast radius."
+ },
+ {
+  "id": "sec-004",
+  "subject": "Service Mesh Security",
+  "content": "Service Mesh: Dedicated infrastructure layer for service-to-service communication. Handles mTLS, certificate rotation, encryption automatically. Services don't need security code. Examples: Istio, Linkerd."
+ },
+ {
+  "id": "bt-001",
+  "subject": "Netflix: Chaos Engineering",
+  "content": "Netflix Chaos Engineering: Deliberately inject failures in production to test resilience. Chaos Monkey kills random instances. Chaos Kong simulates region failures. Philosophy: If you're afraid to break it, you don't understand it well enough."
+ },
+ {
+  "id": "bt-002",
+  "subject": "Netflix: Database Per Service",
+  "content": "Database Per Service: Each microservice owns its data. No shared databases. Services communicate via APIs, not direct DB access. Enables independent evolution, optimized storage choices. Trade-off: data consistency complexity."
+ },
+ {
+  "id": "bt-003",
+  "subject": "Uber: Ringpop Consistent Hashing",
+  "content": "Ringpop: Uber's library implementing consistent hashing ring for distributed coordination. Nodes arranged in ring, requests routed by hash. Enables DISCO (dispatch optimization) to match riders with drivers across distributed servers."
+ },
+ {
+  "id": "bt-004",
+  "subject": "Uber: S2 Geometry for Location",
+  "content": "Google S2 Geometry: Hierarchical geographic indexing. Divides Earth into cells at multiple resolutions. Used by Uber for location queries (find nearby drivers). No edge cases at poles. Efficient spatial queries on massive scale."
+ },
+ {
+  "id": "bt-005",
+  "subject": "Google: Stateless Architecture",
+  "content": "Stateless Architecture: Services maintain no internal state between requests. All state externalized to databases/caches. Benefits: easy horizontal scaling, instant recovery, no sticky sessions. Trade-off: need external state management."
+ },
+ {
+  "id": "bt-006",
+  "subject": "Google: Non-Abstract Large System Design (NALSD)",
+  "content": "NALSD (Google SRE): Design systems with concrete numbers, not abstract boxes. Specify QPS, latency, storage, regions. Calculate resource requirements. Translate whiteboard to real infrastructure. Abstract designs fail when they meet reality."
+ },
+ {
+  "id": "dp-001",
+  "subject": "Write-Ahead Log (WAL)",
+  "content": "Write-Ahead Log: Before modifying data, write the change to a durable append-only log. If crash occurs, replay log to recover. Foundation of database durability. Used by: PostgreSQL, etcd, Kafka."
+ },
+ {
+  "id": "dp-002",
+  "subject": "Segmented Log",
+  "content": "Segmented Log: Split log into fixed-size segments. Benefits: easier archival, parallel processing, bounded file sizes. Old segments can be deleted or compacted. Index tracks which segment contains what."
+ },
+ {
+  "id": "dp-003",
+  "subject": "Low-Water Mark",
+  "content": "Low-Water Mark: Index indicating which log entries are safe to discard. All entries below this point are replicated to all nodes or processed. Enables log truncation without data loss. Moves forward as followers acknowledge."
+ },
+ {
+  "id": "dp-004",
+  "subject": "High-Water Mark",
+  "content": "High-Water Mark: Index indicating which log entries are safely committed (replicated to majority). Reads should only return data below this mark. Leader tracks as followers acknowledge. Ensures consistency."
+ },
+ {
+  "id": "dp-005",
+  "subject": "Leader and Followers",
+  "content": "Leader and Followers: Single node (leader) coordinates all writes, followers replicate. Simplifies consensus - only leader makes decisions. Leader failure triggers election. Used in: Raft, ZooKeeper, Kafka."
+ },
+ {
+  "id": "dp-006",
+  "subject": "Heartbeat",
+  "content": "Heartbeat: Periodic messages indicating liveness. Leader sends to followers (prevent election), followers send to leader (prevent timeout). Missing heartbeats trigger failure detection. Configurable intervals balance detection speed vs network load."
+ },
+ {
+  "id": "dp-007",
+  "subject": "Majority Quorum",
+  "content": "Majority Quorum: Operations require (n/2)+1 nodes to agree. Guarantees any two quorums overlap by at least one node, ensuring consistency. 3 nodes tolerates 1 failure, 5 tolerates 2. Foundation of distributed consensus."
+ },
+ {
+  "id": "dp-008",
+  "subject": "Generation Clock / Epoch",
+  "content": "Generation Clock: Monotonically increasing number identifying leader term/epoch. Older leaders' commands rejected based on stale generation. Prevents split-brain when old leader recovers. Each election increments the generation."
+ },
+ {
+  "id": "dp-009",
+  "subject": "Replicated Log",
+  "content": "Replicated Log: Maintain identical ordered log across nodes. State is derived from log replay. Leader appends, followers replicate. Ensures all nodes reach same state. Core of Raft/Paxos - consensus on log entries."
+ },
+ {
+  "id": "dp-010",
+  "subject": "Lease",
+  "content": "Lease: Time-bounded lock that auto-expires. Holder must renew before expiry or lose ownership. Prevents indefinite locks from failed clients. Used for: leader election (lease on leadership), distributed locks. Trade-off: clock synchronization matters."
+ },
+ {
+  "id": "dp-011",
+  "subject": "Fencing Token",
+  "content": "Fencing Token: Monotonically increasing token issued with each lock acquisition. Resources reject operations from lower tokens. Prevents zombie clients with expired leases from corrupting data. Essential companion to leases."
+ },
+ {
+  "id": "dp-012",
+  "subject": "State Watch",
+  "content": "State Watch: Register interest in specific keys/values, get notified on change. Eliminates polling overhead. Used by: ZooKeeper watches, etcd watches, Kubernetes watch API. Enables reactive architectures."
+ },
+ {
+  "id": "dp-013",
+  "subject": "Consistent Core",
+  "content": "Consistent Core: Small cluster (3-5 nodes) runs consensus for metadata/coordination. Larger cluster uses cheaper replication for data. Metadata operations go to core; data operations don't need full consensus. Pattern: etcd for Kubernetes coordination."
+ },
+ {
+  "id": "dp-014",
+  "subject": "Idempotent Receiver",
+  "content": "Idempotent Receiver: Track processed request IDs to detect and ignore duplicates. Enables safe retries. Client includes unique ID, server stores seen IDs. Makes at-least-once delivery behave like exactly-once. Storage cost for ID tracking."
+ },
+ {
+  "id": "dp-015",
+  "subject": "Fixed Partitions",
+  "content": "Fixed Partitions: Pre-define partition count (e.g., 100), assign to nodes. Adding/removing nodes reassigns partitions, not data. Simpler than dynamic partitioning. Trade-off: choose partition count wisely - too few = hotspots, too many = overhead."
+ },
+ {
+  "id": "dp-016",
+  "subject": "Key-Range Partitions",
+  "content": "Key-Range Partitions: Divide key space into contiguous ranges. Enables efficient range queries. Risk: uneven distribution causes hotspots. Solutions: dynamic range splitting, adding random prefix to hot keys. Used by: HBase, BigTable."
+ },
+ {
+  "id": "dp-017",
+  "subject": "Gossip Dissemination",
+  "content": "Gossip Protocol: Each node periodically shares state with random peers. Information spreads exponentially. Tolerates failures - no single point of failure. Eventual consistency. Used by: Cassandra membership, SWIM failure detection. Trade-off: convergence time."
+ },
+ {
+  "id": "dp-018",
+  "subject": "Emergent Leader",
+  "content": "Emergent Leader: Select leader based on deterministic criteria (oldest, lowest ID). No explicit election needed. Leader emerges from sorting nodes. Simple but less flexible than election-based approaches. Used when leader role is lightweight."
+ },
+ {
+  "id": "fm-001",
+  "subject": "Cascade Failure",
+  "content": "Cascade Failure: One service failure causes dependent services to fail, causing their dependents to fail. Prevention: circuit breakers, bulkheads, timeouts, retries with backoff, graceful degradation."
+ },
+ {
+  "id": "fm-002",
+  "subject": "Thundering Herd",
+  "content": "Thundering Herd: Many clients simultaneously request same resource (often after cache expiry). Overwhelms backend. Solutions: jitter/randomize TTLs, cache warming before expiry, request coalescing (one fetches, others wait)."
+ },
+ {
+  "id": "fm-003",
+  "subject": "Retry Storm",
+  "content": "Retry Storm: Failed requests trigger retries, increasing load on already-struggling service. Solutions: exponential backoff, jitter (random delay), circuit breakers, rate limiting retries, dead letter queues."
+ },
+ {
+  "id": "fm-004",
+  "subject": "Split-Brain Scenario",
+  "content": "Split-Brain: Network partition causes multiple nodes to believe they are leader. Both accept writes, causing data divergence. Prevention: quorum (majority required), fencing tokens, lease expiry. Detection: heartbeat monitoring."
+ },
+ {
+  "id": "fm-005",
+  "subject": "Zombie Leader",
+  "content": "Zombie Leader: Old leader (paused by GC, network) doesn't know it's been replaced, continues issuing commands. Prevention: fencing tokens (monotonic IDs), lease expiry, generation numbers. Resources reject stale tokens."
+ },
+ {
+  "id": "fm-006",
+  "subject": "Data Loss from Async Replication",
+  "content": "Async Replication Data Loss: Leader accepts write, fails before followers replicate. Write is lost. Trade-off: sync replication (wait for followers) = durable but slow. Semi-sync (wait for 1) = balanced. Async = fast but can lose data."
+ },
+ {
+  "id": "fm-007",
+  "subject": "Write-Behind Cache Crash",
+  "content": "Write-Behind Crash: Cache fails before async database writes complete. Cached changes lost. Mitigation: persistent queue for pending writes, replication of cache layer, shorter flush intervals. Accept this risk only for non-critical data."
+ },
+ {
+  "id": "fm-008",
+  "subject": "Hot Spot / Uneven Distribution",
+  "content": "Hot Spot: One shard/partition receives disproportionate traffic due to key distribution. Solutions: hash-based sharding, salting/prefixing hot keys, splitting hot partitions, caching hot data. Monitor for uneven load."
+ },
+ {
+  "id": "sd-001",
+  "subject": "What is System Design",
+  "content": "System Design is the process of defining the architecture, components, and interfaces for a system that satisfies specific requirements. It bridges requirements to implementation."
+ },
+ {
+  "id": "sd-002",
+  "subject": "Performance vs Scalability",
+  "content": "Performance: how fast for one user. Scalability: maintaining performance as load increases. A system can be fast but not scalable, or scalable but slow per-request."
+ },
+ {
+  "id": "sd-003",
+  "subject": "Latency vs Throughput",
+  "content": "Latency: time for single request (ms). Throughput: requests handled per unit time (req/sec). Optimizing both simultaneously is challenging - batching improves throughput but adds latency."
+ },
+ {
+  "id": "sd-004",
+  "subject": "CAP Theorem",
+  "content": "CAP Theorem: Distributed systems can only guarantee 2 of 3: Consistency (all nodes see same data), Availability (every request gets response), Partition Tolerance (works despite network failures). In practice, P is mandatory, so choose CP or AP."
+ },
+ {
+  "id": "sd-005",
+  "subject": "CP Systems (Consistency + Partition Tolerance)",
+  "content": "CP systems: Prioritize consistency over availability. During partitions, may refuse requests to ensure data accuracy. Examples: MongoDB (in certain configs), HBase, traditional banks. Use when data correctness is critical."
+ },
+ {
+  "id": "sd-006",
+  "subject": "AP Systems (Availability + Partition Tolerance)",
+  "content": "AP systems: Prioritize availability over consistency. Always respond, even with potentially stale data. Resolve conflicts later. Examples: Cassandra, DynamoDB, DNS. Use when uptime matters more than immediate accuracy."
+ },
+ {
+  "id": "sd-007",
+  "subject": "Strong Consistency",
+  "content": "Strong Consistency: After a write, all subsequent reads return that value. All clients see identical data after any operation. Requires coordination (locking/consensus). High latency but guaranteed correctness."
+ },
+ {
+  "id": "sd-008",
+  "subject": "Eventual Consistency",
+  "content": "Eventual Consistency: Given enough time without new writes, all replicas converge to the same value. No guarantee when. Used by DNS, most NoSQL. Good for high availability when temporary inconsistency is acceptable."
+ },
+ {
+  "id": "sd-009",
+  "subject": "Weak Consistency",
+  "content": "Weak Consistency: No guarantee that subsequent reads return the latest write. System makes best effort. Used in caches, real-time gaming, live video. Fastest but least reliable for accuracy."
+ },
+ {
+  "id": "sd-010",
+  "subject": "Horizontal Scaling (Scale Out)",
+  "content": "Horizontal Scaling: Add more machines to distribute load. Stateless services scale easily. Requires load balancer. Linear cost scaling. Examples: web servers, microservices. Preferred for cloud-native apps."
+ },
+ {
+  "id": "sd-011",
+  "subject": "Vertical Scaling (Scale Up)",
+  "content": "Vertical Scaling: Make existing machine more powerful (more CPU, RAM, storage). Simpler than horizontal but has hardware limits and single point of failure. Use for databases that are hard to distribute."
+ },
+ {
+  "id": "sd-012",
+  "subject": "Load Balancer",
+  "content": "Load Balancer: Distributes incoming traffic across multiple servers. Algorithms: round-robin, least connections, IP hash, weighted. Prevents overload, enables horizontal scaling, provides failover. Can operate at L4 (TCP) or L7 (HTTP)."
+ },
+ {
+  "id": "sd-013",
+  "subject": "Load Balancing Algorithms",
+  "content": "Load Balancing Algorithms: Round-robin (rotate through servers), Least connections (pick server with fewest active), IP hash (consistent routing by client IP), Weighted (proportional to server capacity), Random. Choose based on session needs and server heterogeneity."
+ },
+ {
+  "id": "sd-014",
+  "subject": "What is Caching",
+  "content": "Caching: Store frequently accessed data in fast-access location to reduce latency and database load. Trade-off: memory cost vs speed gain. Critical for performance at scale."
+ },
+ {
+  "id": "sd-015",
+  "subject": "Cache-Aside Pattern",
+  "content": "Cache-Aside (Lazy Loading): App checks cache first. On miss, fetch from DB, store in cache, return. On write, update DB and invalidate cache. Simple but can have stale data. App responsible for cache logic."
+ },
+ {
+  "id": "sd-016",
+  "subject": "Write-Through Cache",
+  "content": "Write-Through: Write to cache AND database synchronously. Ensures consistency - cache always has latest. Higher write latency but eliminates stale reads. Good when reads >> writes."
+ },
+ {
+  "id": "sd-017",
+  "subject": "Write-Behind (Write-Back) Cache",
+  "content": "Write-Behind: Write to cache immediately, asynchronously write to DB later. Very fast writes, reduced DB load. Risk: data loss on cache failure before persistence. Use when some data loss acceptable."
+ },
+ {
+  "id": "sd-018",
+  "subject": "Cache Eviction Policies",
+  "content": "Cache Eviction: LRU (Least Recently Used) - evict oldest access. LFU (Least Frequently Used) - evict lowest access count. FIFO - evict oldest entry. TTL - evict after time limit. Choose based on access patterns."
+ },
+ {
+  "id": "sd-019",
+  "subject": "CDN (Content Delivery Network)",
+  "content": "CDN: Geographically distributed servers caching static content (images, CSS, JS, video) close to users. Reduces latency, offloads origin server. Types: Push (pre-position content) vs Pull (cache on demand). Examples: Cloudflare, Akamai, AWS CloudFront."
+ },
+ {
+  "id": "sd-020",
+  "subject": "SQL vs NoSQL",
+  "content": "SQL: Structured schema, ACID transactions, vertical scaling, complex queries with JOINs. NoSQL: Flexible schema, eventual consistency, horizontal scaling, simple queries. Choose based on data structure, consistency needs, and scale requirements."
+ },
+ {
+  "id": "sd-021",
+  "subject": "Database Sharding",
+  "content": "Sharding: Horizontal partitioning of data across multiple databases based on shard key. Distributes load and storage. Challenges: cross-shard queries, resharding, hotspots. Strategies: range-based, hash-based, directory-based."
+ },
+ {
+  "id": "sd-022",
+  "subject": "Database Replication",
+  "content": "Replication: Copy data across multiple nodes. Master-Slave: one write node, multiple read replicas. Master-Master: multiple write nodes. Improves read throughput and fault tolerance. Trade-off: replication lag can cause inconsistency."
+ },
+ {
+  "id": "sd-023",
+  "subject": "Consistent Hashing",
+  "content": "Consistent Hashing: Hash ring where both servers and data are mapped. Data assigned to next server clockwise. Adding/removing server only affects adjacent data. Minimizes redistribution. Virtual nodes improve balance. Used in: DynamoDB, Cassandra, load balancers."
+ },
+ {
+  "id": "sd-024",
+  "subject": "Key-Value Stores",
+  "content": "Key-Value Store: Hash table at scale. O(1) lookups by key. No complex queries. Use for: sessions, caching, simple lookups. Examples: Redis, DynamoDB, Memcached. Fast but limited query capability."
+ },
+ {
+  "id": "sd-025",
+  "subject": "Document Stores",
+  "content": "Document Store: Store semi-structured documents (JSON/BSON). Flexible schema - documents can vary. Rich queries within documents. Use for: content management, catalogs, user profiles. Examples: MongoDB, CouchDB."
+ },
+ {
+  "id": "sd-026",
+  "subject": "Wide-Column Stores",
+  "content": "Wide-Column Store: Rows with variable columns, grouped into column families. Sparse data efficient. Optimized for heavy write loads. Use for: time-series, logging, IoT data. Examples: Cassandra, HBase, BigTable."
+ },
+ {
+  "id": "sd-027",
+  "subject": "Graph Databases",
+  "content": "Graph Database: Nodes (entities) and edges (relationships). Optimized for traversing connections. Use for: social networks, recommendations, fraud detection, knowledge graphs. Examples: Neo4j, Amazon Neptune. SQL struggles where graphs excel."
+ },
+ {
+  "id": "sd-028",
+  "subject": "What is a Distributed System",
+  "content": "Distributed System: Multiple autonomous computers that appear as single coherent system. Communicate via network. Benefits: scalability, fault tolerance, locality. Challenges: partial failures, network unreliability, clock skew, consistency."
+ },
+ {
+  "id": "sd-029",
+  "subject": "Consensus Algorithms (Paxos/Raft)",
+  "content": "Consensus: Agreement among distributed nodes despite failures. Paxos: original algorithm, complex. Raft: simpler, leader-based. Requires majority quorum (3 nodes tolerate 1 failure, 5 tolerate 2). Used in: etcd, Consul, CockroachDB."
+ },
+ {
+  "id": "sd-030",
+  "subject": "Leader Election",
+  "content": "Leader Election: Process of designating one node as coordinator. Prevents split-brain with term/epoch numbers. Algorithms: Bully, Ring. Challenges: network partitions can cause multiple leaders. Solutions: leases, fencing tokens, quorum-based election."
+ },
+ {
+  "id": "sd-031",
+  "subject": "Two-Phase Commit (2PC)",
+  "content": "Two-Phase Commit: Coordinate transaction across multiple nodes. Phase 1: coordinator asks participants to prepare/vote. Phase 2: if all vote yes, commit; else abort. Problem: coordinator failure = blocking. Improved by 3PC, Saga pattern."
+ },
+ {
+  "id": "sd-032",
+  "subject": "Saga Pattern",
+  "content": "Saga: Sequence of local transactions with compensating transactions for rollback. Unlike 2PC, no global lock. Each step publishes event triggering next. On failure, execute compensating transactions in reverse. Better availability than 2PC."
+ },
+ {
+  "id": "sd-033",
+  "subject": "Clock Skew Problem",
+  "content": "Clock Skew: Different machines have slightly different times, even with NTP sync. Can't reliably determine event ordering using wall-clock time. Drift can cause stale reads, duplicate processing, or lost writes. Solution: logical clocks."
+ },
+ {
+  "id": "sd-034",
+  "subject": "Lamport Clocks (Logical Clocks)",
+  "content": "Lamport Clock: Logical clock for event ordering. Rules: increment before each event, send timestamp with messages, on receive: max(local, received)+1. Provides partial ordering: if L(a) < L(b), a might have happened before b. Can't detect concurrent events."
+ },
+ {
+  "id": "sd-035",
+  "subject": "Vector Clocks",
+  "content": "Vector Clock: Array of counters, one per node. Detects concurrent events (neither happened-before the other). If VC(a) < VC(b) in all components, a happened before b. Mixed comparison = concurrent. Used for conflict detection in DynamoDB, Riak."
+ },
+ {
+  "id": "sd-036",
+  "subject": "Message Queues",
+  "content": "Message Queue: Async communication where producers send messages to queue, consumers pull when ready. Decouples services, buffers load spikes, enables retry. Semantics: at-most-once, at-least-once, exactly-once. Examples: RabbitMQ, SQS, Kafka."
+ },
+ {
+  "id": "sd-037",
+  "subject": "Pub/Sub Pattern",
+  "content": "Pub/Sub: Publishers emit events to topics, subscribers receive events from subscribed topics. No direct coupling. Fan-out: one event to many consumers. Examples: Kafka topics, AWS SNS, Redis pub/sub. Use for event-driven architectures."
+ },
+ {
+  "id": "sd-038",
+  "subject": "Event Sourcing",
+  "content": "Event Sourcing: Store state changes as immutable sequence of events, not current state. Current state derived by replaying events. Benefits: complete audit trail, temporal queries, event replay. Complexity: event schema evolution, performance of replay."
+ },
+ {
+  "id": "sd-039",
+  "subject": "CQRS (Command Query Responsibility Segregation)",
+  "content": "CQRS: Separate models for reading and writing data. Command model optimized for writes, Query model optimized for reads. Often paired with Event Sourcing. Enables independent scaling. Complexity: eventual consistency between models."
+ },
+ {
+  "id": "sd-040",
+  "subject": "Microservices Architecture",
+  "content": "Microservices: Decompose application into small, independently deployable services. Each owns its data, runs its process. Benefits: independent scaling/deployment, tech diversity. Challenges: network complexity, distributed data, operational overhead."
+ },
+ {
+  "id": "sd-041",
+  "subject": "API Gateway",
+  "content": "API Gateway: Single entry point for clients. Handles routing, authentication, rate limiting, request aggregation, protocol translation. Examples: Kong, AWS API Gateway, Nginx. Prevents clients from knowing internal service topology."
+ },
+ {
+  "id": "sd-042",
+  "subject": "Circuit Breaker Pattern",
+  "content": "Circuit Breaker: Prevent cascade failures by failing fast when downstream service is unhealthy. States: Closed (normal), Open (failing fast), Half-Open (testing). Trip on failure threshold, reset on success. Enables graceful degradation."
+ },
+ {
+  "id": "sd-043",
+  "subject": "Bulkhead Pattern",
+  "content": "Bulkhead: Isolate elements into pools so failure in one doesn't cascade. Separate thread pools, connection pools, or even instances per service/tenant. Sacrifices efficiency for resilience. Named after ship compartment design."
+ },
+ {
+  "id": "sd-044",
+  "subject": "Strangler Fig Pattern",
+  "content": "Strangler Fig: Incrementally replace legacy system by routing requests to new system piece by piece. Old and new coexist during transition. Reduces risk vs big-bang rewrite. Route by feature, URL path, or user segment."
+ },
+ {
+  "id": "sd-045",
+  "subject": "Service Mesh",
+  "content": "Service Mesh: Infrastructure layer handling service-to-service communication. Sidecar proxies (like Envoy) handle: mTLS, retries, circuit breaking, observability. Control plane manages config. Examples: Istio, Linkerd. Adds latency but simplifies service code."
+ },
+ {
+  "id": "sd-046",
+  "subject": "Availability Nines",
+  "content": "Availability measured in 'nines': 99%=3.65 days down/year, 99.9%=8.76 hours, 99.99%=52 min, 99.999%=5.26 min. Each nine is 10x harder. SLAs define acceptable downtime. High availability requires redundancy, failover, monitoring."
+ },
+ {
+  "id": "sd-047",
+  "subject": "Failover Strategies",
+  "content": "Failover: Active-Passive: standby takes over when primary fails (cold standby = slow, warm = faster). Active-Active: both handle requests, share load, instant failover. Active-Active more complex but better availability."
+ },
+ {
+  "id": "sd-048",
+  "subject": "Health Checks and Heartbeats",
+  "content": "Health Checks: Periodic probes verifying service health. Heartbeats: services announce liveness. Types: Liveness (process alive), Readiness (can handle traffic), Startup (finished initializing). Used by load balancers, orchestrators for routing and restart decisions."
+ },
+ {
+  "id": "sd-049",
+  "subject": "Rate Limiting",
+  "content": "Rate Limiting: Control request rate to prevent overload/abuse. Algorithms: Token Bucket (smooth bursts), Leaky Bucket (constant rate), Fixed Window, Sliding Window. Apply per user, IP, or API key. Return 429 Too Many Requests when exceeded."
+ },
+ {
+  "id": "sd-050",
+  "subject": "Backpressure",
+  "content": "Backpressure: When consumer can't keep up, signal producer to slow down. Prevents unbounded queue growth and OOM. Strategies: blocking, dropping, buffering with limits. Essential for streaming systems. Reactive Streams uses demand signaling."
+ }
+]

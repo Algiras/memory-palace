@@ -61,6 +61,34 @@ The token was missing only when no memory was loaded, in all 60 cases. Those ans
 
 **RQ2**: Partly. A missing token did show that no memory was loaded. It did not show when an answer was false, or when it came from the wrong memory. Comparing the token with the one expected for the service in the question would catch the second case, but that requires knowing the right memory beforehand.
 
+### Name Check
+
+The false answers above came from memories about something with a similar name. A short script, `check-name.js`, compares the names in the question with the subject of the memory and prints a warning when one is close but different: one or two letters, another number, or another ending such as `-prod` and `-staging`. It makes no model call.
+
+| Test | Warnings |
+|------|----------|
+| 1,000 invented pairs with a different name | 1,000 |
+| 1,000 invented pairs with the same name | 0 |
+| The 30 wrong-memory questions from the token test | 30 |
+| The 90 right-memory questions from the token test | 0 |
+| 93 questions naming a real memory | 0 (1 before a fix) |
+| 93 questions describing a real memory without naming it | 0 |
+
+: Warnings of the name check {#tbl-name-check}
+
+We then drew 30 new invented services and asked the same two models about each, once with its own memory and once with that of a similar name, with and without the warning.
+
+| Memory | Warning | Answers | Correct | Said it was not known | False |
+|--------|---------|---------|---------|-----------------------|-------|
+| Similar name | no | 60 | 0 | 42 | 18 |
+| Similar name | yes | 60 | 0 | 60 | 0 |
+| Own | no | 60 | 60 | 0 | 0 |
+| Own | yes | 60 | 60 | 0 | 0 |
+
+: Answers with and without the name check {#tbl-name-answers}
+
+The pairs differ in the same five ways the check looks for, so the 1,000 of 1,000 shows that it works as designed, not that it finds every confusion. It compares spelling only and cannot tell apart different words, such as strong and eventual consistency.
+
 ### Red Queen Pre-Learning
 
 | SMASHIN Score | Rounds | Reviews per memory | Still remembered on day 30 |

@@ -33,6 +33,7 @@ Most of Memory Palace is a design, tested so far only in simulations and small b
 | Relevance on RAGBench | 0.475, against 0.498 for flat search |
 | Red Queen, 5 rounds, weak memories (simulated) | 35% fewer reviews |
 | Verification tokens | Show that a memory was loaded, not that the answer is true: none of 36 false AI answers were caught |
+| Name check | Warns when a memory is about something with a similar name. Cut false AI answers from 18 of 60 to 0 of 60 |
 
 So two-step retrieval saves a lot of text compared with loading everything, but plain search is still slightly better at finding the right passage. [The paper](https://algiras.github.io/memory-palace/book/) lists every run.
 

@@ -151,6 +151,17 @@ test('the adapter searches, also inside one palace', async t => {
     assert.deepEqual(await a.search('consistent hashing', { palaceId: 'nowhere' }), []);
 });
 
+test('the adapter warns about a similar name', async t => {
+    const global = folder(t);
+    fs.writeFileSync(path.join(global, 'palace-registry.json'), JSON.stringify({ palaces: [{ id: 'a' }] }));
+    fs.writeFileSync(path.join(global, 'a.json'), JSON.stringify({
+        loci: [{ id: 'l', memories: [{ id: '1', subject: 'Veldron owner', content: 'Team Bison' }] }]
+    }));
+    const a = await started(t, global);
+    assert.match((await a.search('Veldran owner'))[0].nameWarning, /veldran.*veldron/);
+    assert.equal((await a.search('Veldron owner'))[0].nameWarning, null);
+});
+
 test('the adapter picks up changes in the JSON files', async t => {
     const global = folder(t);
     const write = memories => {

@@ -2,13 +2,13 @@
 
 Memory Palace combines ideas from the method of loci with retrieval for language models: a domain index searched in two steps, vivid encoding, verification tokens and adversarial testing.
 
-So far the evidence supports one modest claim: two-step retrieval loads far less text than putting every memory in the prompt. It does not show an advantage over flat search. Verification tokens show whether a memory was loaded, but in a first test they caught none of 36 false answers. SMASHIN SCOPE encoding and the Red Queen Protocol are ideas that still need a proper test.
+So far the evidence supports one modest claim: two-step retrieval loads far less text than putting every memory in the prompt. It does not show an advantage over flat search. Verification tokens show whether a memory was loaded, but in a first test they caught none of 36 false answers. A check for similar names removed such answers in a second test. SMASHIN SCOPE encoding and the Red Queen Protocol are ideas that still need a proper test.
 
 The system is released as an open-source Claude Code skill.
 
 ### Future Work
 
-1. **Catch the wrong memory**: check that a loaded memory is about the thing in the question, and test tokens in long conversations, where a model may ignore a memory.
+1. **Test in real use**: try the name check on real palaces with similar names, and tokens in long conversations, where a model may ignore a memory.
 2. **Test the encoding**: compare vivid and plain versions of the same memories.
 3. **Run a standard benchmark in full**, with more questions and established retrieval systems.
 4. **Shrink the root index**, so that the text loaded does not grow with every memory.
@@ -20,6 +20,7 @@ The system is released as an open-source Claude Code skill.
 - **Saved results**: `paper/results/` and `paper/results/archive/`
 - **Simulations**: `paper/code/repeat_simulations.py` repeats the Red Queen and generated-memory runs with fixed seeds
 - **Verification tokens**: `paper/code/verification_token_test.py`, with questions and answers in `paper/results/verification_tokens/`
+- **Name check**: `paper/code/name_check_test.py`, with questions and answers in `paper/results/name_check/`
 - **Benchmarks**: `paper/code/ragbench_hf_benchmark.py` and `paper/code/legacy/`
 
 Three saved results are not used here. `fsrs_hf_benchmark` and `beir_benchmark` fell back to generated data when the real datasets could not be loaded, and the decay test in `benchmark_results` uses generated data too.
