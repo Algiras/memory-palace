@@ -32,7 +32,7 @@ Most of Memory Palace is a design, tested so far only in simulations and small b
 | Right passage in the top 3 on SQuAD | 50%, against 57% for flat search |
 | Relevance on RAGBench | 0.475, against 0.498 for flat search |
 | Red Queen, 5 rounds, weak memories (simulated) | 35% fewer reviews |
-| Verification tokens | The text check works. Not tested with real AI answers |
+| Verification tokens | Show that a memory was loaded, not that the answer is true: none of 36 false AI answers were caught |
 
 So two-step retrieval saves a lot of text compared with loading everything, but plain search is still slightly better at finding the right passage. [The paper](https://algiras.github.io/memory-palace/book/) lists every run.
 
@@ -322,7 +322,7 @@ python legacy/run_benchmarks.py --red-queen-rounds 5
 | 008: Gamification | ◐ Hybrid | Adaptive: beginners get gamification, experts get utility |
 | 009: Red Queen Pre-Learning | ✅ Accepted | 35% fewer reviews for weak memories (simulated) |
 | 010: Hierarchical LLM Retrieval | ✅ Accepted | Less text than loading everything, no better at finding passages than flat search |
-| 011: Verification Tokens | ✅ Accepted | Text check works, not tested with real AI answers |
+| 011: Verification Tokens | ✅ Accepted | Shows that a memory was loaded; caught none of 36 false AI answers |
 
 See [evolutions/](evolutions/) or [online evolution history](https://algiras.github.io/memory-palace/evolutions.html) for full details.
 
@@ -330,7 +330,7 @@ See [evolutions/](evolutions/) or [online evolution history](https://algiras.git
 
 This project explores the intersection of:
 - **Hierarchical Retrieval**: 2-hop routing that loads one memory instead of all of them
-- **Verification Tokens**: Phrases that show whether an answer used a memory
+- **Verification Tokens**: Phrases that show whether a memory was loaded
 - **SMASHIN SCOPE Encoding**: 12-factor framework for memorable knowledge representations
 - **Red Queen Protocol**: Adversarial testing that finds and strengthens weak memories
 - **Method of Loci**: Ancient mnemonic principles applied to LLM memory architecture

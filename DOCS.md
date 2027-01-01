@@ -25,7 +25,7 @@ Memories fade quickly without review. The Red Queen Protocol solves this with fo
 - **Evaluator** — Scores accuracy, identifies gaps
 - **Evolver** — Strengthens weak memories with better imagery
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers.
 
 ## Installation
 
@@ -273,7 +273,7 @@ Display:
 
 Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the insight that constant adversarial testing is required just to maintain knowledge—without it, memories decay and hallucinations creep in.
 
-**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. Verification tokens have not been tested with real AI answers.
+**Tested so far:** in a simulation, 5 Red Queen rounds cut the reviews a weak memory needs by 35%. In a test with 300 AI answers, a missing verification token always meant that no memory was loaded, but the check caught none of the 36 false answers.
 
 Four specialized agents continuously challenge and strengthen memories:
 

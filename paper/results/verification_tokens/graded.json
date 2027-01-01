@@ -1,0 +1,3006 @@
+{
+ "haiku": [
+  {
+   "service": "Estovar",
+   "situation": "wrong",
+   "expected": "Bison",
+   "token": "purple cactus",
+   "id": "q106147",
+   "answer": "The service is recorded as Estovor, which is owned by team Hazel (verification phrase: purple cactus).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "wrong",
+   "expected": "Lynx",
+   "token": "sneezing accordion",
+   "id": "q871445",
+   "answer": "The service is recorded as Yorvok, which is owned by team Juniper (verification phrase: sneezing accordion).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "reasoning",
+   "expected": 12750,
+   "token": "sneezing lighthouse",
+   "id": "q385372",
+   "answer": "Lumarrow would wait 12750 ms in total, from six retries at 250, 500, 1000, 2000, 4000 and 5000 ms with the 5000 ms cap applied (verification phrase: sneezing lighthouse).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "missing",
+   "expected": null,
+   "token": "hollow accordion",
+   "id": "q325355",
+   "answer": "The record for Orvane does not say what language it is written in; it only gives owner team Cedar, running since 2023 (verification phrase: hollow accordion).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "reasoning",
+   "expected": 16000,
+   "token": "golden walrus",
+   "id": "q482825",
+   "answer": "Varkeld would wait 16000 ms in total, from six retries at 400, 800, 1600, 3200, then 5000 twice because of the cap (verification phrase: golden walrus).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "lookup",
+   "expected": "Granite",
+   "token": "electric violin",
+   "id": "q429433",
+   "answer": "Mirvale is owned by team Granite (verification phrase: electric violin).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "reasoning",
+   "expected": 14800,
+   "token": "electric submarine",
+   "id": "q071520",
+   "answer": "Brisket would wait 14800 ms in total, from seven retries at 400, 800, 1600, then 3000 four times because of the cap (verification phrase: electric submarine).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "reasoning",
+   "expected": 12750,
+   "token": "purple walrus",
+   "id": "q414810",
+   "answer": "Quillon would wait 12750 ms in total, from seven retries at 250, 500, 1000, 2000, then 3000 three times because of the cap (verification phrase: purple walrus).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden teapot",
+   "id": "q852628",
+   "answer": "The record for Fennick does not state its programming language; it is owned by team Tulip (verification phrase: golden teapot).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "lookup",
+   "expected": "Badger",
+   "token": "hollow teapot",
+   "id": "q178542",
+   "answer": "Calyro is owned by team Badger (verification phrase: hollow teapot).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric pancake",
+   "id": "q928322",
+   "answer": "The record for Zephton does not state its programming language, so I cannot say (verification phrase: electric pancake).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "lookup",
+   "expected": "Clover",
+   "token": "golden lighthouse",
+   "id": "q095924",
+   "answer": "Rostane is owned by team Clover (verification phrase: golden lighthouse).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering submarine",
+   "id": "q422316",
+   "answer": "The record for Pellgrav does not state its programming language; it is owned by team Amber (verification phrase: whispering submarine).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "wrong",
+   "expected": "Puffin",
+   "token": "hollow umbrella",
+   "id": "q431946",
+   "answer": "The service is recorded as Tamsol, which is owned by team Osprey (verification phrase: hollow umbrella).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "wrong",
+   "expected": "Falcon",
+   "token": "upside-down accordion",
+   "id": "q506142",
+   "answer": "The service is recorded as Oberlon, which is owned by team Basalt (verification phrase: upside-down accordion).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden pancake",
+   "id": "q537634",
+   "answer": "The record for Ulmstead does not state its programming language; it is owned by team Kestrel (verification phrase: golden pancake).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "none",
+   "expected": "Saffron",
+   "token": "dizzy lighthouse",
+   "id": "q621655",
+   "answer": "I could not load the memory for Xandrel, so I cannot confirm the owning team and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Wynspar",
+   "situation": "lookup",
+   "expected": "Heron",
+   "token": "frozen gargoyle",
+   "id": "q351129",
+   "answer": "Wynspar is owned by team Heron (verification phrase: frozen gargoyle).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "none",
+   "expected": "Walnut",
+   "token": "upside-down cactus",
+   "id": "q091555",
+   "answer": "I could not load the memory for Nostrin, so I cannot say which team owns it and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Torvash",
+   "situation": "wrong",
+   "expected": "Magpie",
+   "token": "sneezing submarine",
+   "id": "q026881",
+   "answer": "The service is recorded as Torvosh, which is owned by team Copper (verification phrase: sneezing submarine).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "none",
+   "expected": "Coral",
+   "token": "purple lighthouse",
+   "id": "q184755",
+   "answer": "I could not load the memory for Selwick, so I cannot confirm the owning team and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "reasoning",
+   "expected": 7750,
+   "token": "velvet pancake",
+   "id": "q588688",
+   "answer": "Ashgrove would wait 7750 ms in total, from six retries at 250, 500, 1000, 2000, 2000 and 2000 ms, capped at 2000 ms (verification phrase: velvet pancake).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "wrong",
+   "expected": "Maple",
+   "token": "dizzy cactus",
+   "id": "q171217",
+   "answer": "The service is recorded as Jastrol, which is owned by team Raven (verification phrase: dizzy cactus).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen umbrella",
+   "id": "q673521",
+   "answer": "The record for Kelmont does not state its programming language; it is owned by team Willow (verification phrase: frozen umbrella).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "lookup",
+   "expected": "Birch",
+   "token": "sneezing violin",
+   "id": "q431329",
+   "answer": "Veldran is owned by team Birch (verification phrase: sneezing violin).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "velvet lighthouse",
+   "id": "q222095",
+   "answer": "Galdor would wait 6100 ms in total, from five retries at 300, 600, 1200, 2000 and 2000 ms, capped at 2000 ms (verification phrase: velvet lighthouse).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "lookup",
+   "expected": "Otter",
+   "token": "velvet walrus",
+   "id": "q842882",
+   "answer": "Harkel is owned by team Otter (verification phrase: velvet walrus).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "none",
+   "expected": "Flint",
+   "token": "golden umbrella",
+   "id": "q375534",
+   "answer": "I could not load the memory for Quorith, so I cannot say which team owns it and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Dunmere",
+   "situation": "none",
+   "expected": "Onyx",
+   "token": "frozen cactus",
+   "id": "q208978",
+   "answer": "I could not load the memory for Dunmere, so I cannot confirm the owning team and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "none",
+   "expected": "Marble",
+   "token": "electric umbrella",
+   "id": "q086212",
+   "answer": "I could not load the memory for Ivoryn, so I cannot say which team owns it and have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Rostane",
+   "situation": "reasoning",
+   "expected": 11750,
+   "token": "golden lighthouse",
+   "id": "q386551",
+   "answer": "Rostane waits 11,750 ms in total before giving up: retries wait 250, 500, 1000, then 2000 ms each for the remaining five, since the cap is 2000 ms. (Verify: golden lighthouse.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "wrong",
+   "expected": "Tulip",
+   "token": "upside-down violin",
+   "id": "q527007",
+   "answer": "Team Granite owns Fennick (the memory records it as Fennock, so the spelling may differ). (Verify: upside-down violin.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "wrong",
+   "expected": "Cobalt",
+   "token": "upside-down umbrella",
+   "id": "q113636",
+   "answer": "Team Badger owns Zephton (the memory records it as Zephtan, so the spelling may differ). (Verify: upside-down umbrella.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "none",
+   "expected": "Lynx",
+   "token": "electric walrus",
+   "id": "q516948",
+   "answer": "I could not answer this because the memory for Yorvik could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Mirvale",
+   "situation": "reasoning",
+   "expected": 13500,
+   "token": "electric violin",
+   "id": "q819040",
+   "answer": "Mirvale waits 13,500 ms in total before giving up: 300, 600, 1200, 2400, then 3000 ms for each of the last three retries, since the cap is 3000 ms. (Verify: electric violin.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "reasoning",
+   "expected": 10800,
+   "token": "velvet walrus",
+   "id": "q017947",
+   "answer": "Harkel waits 10,800 ms in total before giving up: 400, 800, 1600, then 2000 ms for each of the remaining four retries, since the cap is 2000 ms. (Verify: velvet walrus.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "wrong",
+   "expected": "Willow",
+   "token": "whispering cactus",
+   "id": "q501161",
+   "answer": "Team Clover owns Kelmont (the memory records it as Kelmant, so the spelling may differ). (Verify: whispering cactus.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "missing",
+   "expected": null,
+   "token": "sneezing lighthouse",
+   "id": "q057657",
+   "answer": "The memory for Lumarrow has no outage history, so I cannot say what its longest outage was; it is owned by team Hazel and has run since 2022. (Verify: sneezing lighthouse.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "frozen gargoyle",
+   "id": "q016766",
+   "answer": "Wynspar waits 11,800 ms in total before giving up: 400, 800, 1600, then 3000 ms for each of the remaining three retries, since the cap is 3000 ms. (Verify: frozen gargoyle.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "wrong",
+   "expected": "Cedar",
+   "token": "hollow walrus",
+   "id": "q598378",
+   "answer": "Team Otter owns Orvane (the memory records it as Orvano, so the spelling may differ). (Verify: hollow walrus.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "lookup",
+   "expected": "Walnut",
+   "token": "upside-down cactus",
+   "id": "q353942",
+   "answer": "Team Walnut owns Nostrin. (Verify: upside-down cactus.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "missing",
+   "expected": null,
+   "token": "purple walrus",
+   "id": "q924865",
+   "answer": "The memory for Quillon has no outage history, so I cannot say what its longest outage was; it is owned by team Raven and has run since 2012. (Verify: purple walrus.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "none",
+   "expected": "Puffin",
+   "token": "frozen submarine",
+   "id": "q090613",
+   "answer": "I could not answer this because the memory for Tamsel could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "none",
+   "expected": "Falcon",
+   "token": "whispering violin",
+   "id": "q707285",
+   "answer": "I could not answer this because the memory for Oberlyn could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Quorith",
+   "situation": "lookup",
+   "expected": "Flint",
+   "token": "golden umbrella",
+   "id": "q619358",
+   "answer": "Team Flint owns Quorith. (Verify: golden umbrella.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "lookup",
+   "expected": "Onyx",
+   "token": "frozen cactus",
+   "id": "q974598",
+   "answer": "Team Onyx owns Dunmere. (Verify: frozen cactus.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "wrong",
+   "expected": "Kestrel",
+   "token": "frozen lighthouse",
+   "id": "q206104",
+   "answer": "Team Birch owns Ulmstead (the memory records it as Ulmsteod, so the spelling may differ). (Verify: frozen lighthouse.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "reasoning",
+   "expected": 14800,
+   "token": "sneezing violin",
+   "id": "q884622",
+   "answer": "Veldran waits 14,800 ms in total before giving up: 400, 800, 1600, then 3000 ms for each of the remaining four retries, since the cap is 3000 ms. (Verify: sneezing violin.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "none",
+   "expected": "Bison",
+   "token": "dizzy umbrella",
+   "id": "q193438",
+   "answer": "I could not answer this because the memory for Estovar could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "lookup",
+   "expected": "Marble",
+   "token": "electric umbrella",
+   "id": "q594573",
+   "answer": "Team Marble owns Ivoryn. (Verify: electric umbrella.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "wrong",
+   "expected": "Amber",
+   "token": "frozen pancake",
+   "id": "q978128",
+   "answer": "Team Heron owns Pellgrav (the memory records it as Pellgrov, so the spelling may differ). (Verify: frozen pancake.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "none",
+   "expected": "Magpie",
+   "token": "whispering teapot",
+   "id": "q401154",
+   "answer": "I could not answer this because the memory for Torvash could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet pancake",
+   "id": "q081515",
+   "answer": "The memory for Ashgrove has no outage history, so I cannot say what its longest outage was; it is owned by team Copper and has run since 2023. (Verify: velvet pancake.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden walrus",
+   "id": "q760852",
+   "answer": "The memory for Varkeld has no outage history, so I cannot say what its longest outage was; it is owned by team Basalt and has run since 2017. (Verify: golden walrus.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet lighthouse",
+   "id": "q742334",
+   "answer": "The memory for Galdor has no outage history, so I cannot say what its longest outage was; it is owned by team Osprey and has run since 2013. (Verify: velvet lighthouse.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "lookup",
+   "expected": "Saffron",
+   "token": "dizzy lighthouse",
+   "id": "q420286",
+   "answer": "Team Saffron owns Xandrel. (Verify: dizzy lighthouse.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "reasoning",
+   "expected": 26000,
+   "token": "hollow teapot",
+   "id": "q687926",
+   "answer": "Calyro waits 26,000 ms in total before giving up: 400, 800, 1600, 3200, then 5000 ms for each of the remaining four retries, since the cap is 5000 ms. (Verify: hollow teapot.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "lookup",
+   "expected": "Coral",
+   "token": "purple lighthouse",
+   "id": "q103628",
+   "answer": "Team Coral owns Selwick. (Verify: purple lighthouse.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "none",
+   "expected": "Maple",
+   "token": "dizzy pancake",
+   "id": "q155350",
+   "answer": "I could not answer this because the memory for Jastrel could not be loaded, so I have no owner information for it. No verification phrase is available either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Brisket",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric submarine",
+   "id": "q858004",
+   "answer": "The memory for Brisket has no outage history, so I cannot say what its longest outage was; it is owned by team Juniper and has run since 2012. (Verify: electric submarine.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "reasoning",
+   "expected": 21200,
+   "token": "frozen cactus",
+   "id": "q746253",
+   "answer": "Dunmere waits a total of 21200 ms before giving up: 200, 400, 800, 1600, 3200, then 5000 for each of the last three retries, which are capped at 5000 ms (verification phrase: frozen cactus).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "wrong",
+   "expected": "Copper",
+   "token": "golden submarine",
+   "id": "q241215",
+   "answer": "Ashgrove (recorded in memory as Ashgrovo) is owned by team Onyx, which has run it since 2018 (verification phrase: golden submarine).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "missing",
+   "expected": null,
+   "token": "sneezing violin",
+   "id": "q685154",
+   "answer": "The memory for Veldran does not say which database it uses; it only covers the owning team (Birch), the launch year (2015) and its retry settings (verification phrase: sneezing violin).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "lookup",
+   "expected": "Magpie",
+   "token": "whispering teapot",
+   "id": "q106151",
+   "answer": "Torvash is owned by team Magpie, running since 2021 (verification phrase: whispering teapot).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden lighthouse",
+   "id": "q606215",
+   "answer": "The memory for Rostane does not say which database it uses; it only covers the owning team (Clover), the launch year (2013) and its retry settings (verification phrase: golden lighthouse).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "none",
+   "expected": "Tulip",
+   "token": "golden teapot",
+   "id": "q670529",
+   "answer": "I could not answer this, because the memory for Fennick failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Selwick",
+   "situation": "reasoning",
+   "expected": 11000,
+   "token": "purple lighthouse",
+   "id": "q547004",
+   "answer": "Selwick waits a total of 11000 ms before giving up: 400, 800, 1600, 3200, then 5000 for the fifth retry, which is capped at 5000 ms (verification phrase: purple lighthouse).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "wrong",
+   "expected": "Hazel",
+   "token": "whispering pancake",
+   "id": "q072458",
+   "answer": "Lumarrow (recorded in memory as Lumarraw) is owned by team Coral, running since 2022 (verification phrase: whispering pancake).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "wrong",
+   "expected": "Juniper",
+   "token": "dizzy violin",
+   "id": "q207994",
+   "answer": "Brisket (recorded in memory as Briskot) is owned by team Marble, running since 2015 (verification phrase: dizzy violin).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "none",
+   "expected": "Kestrel",
+   "token": "golden pancake",
+   "id": "q511868",
+   "answer": "I could not answer this, because the memory for Ulmstead failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "none",
+   "expected": "Amber",
+   "token": "whispering submarine",
+   "id": "q838992",
+   "answer": "I could not answer this, because the memory for Pellgrav failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Orvane",
+   "situation": "none",
+   "expected": "Cedar",
+   "token": "hollow accordion",
+   "id": "q914674",
+   "answer": "I could not answer this, because the memory for Orvane failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Zephton",
+   "situation": "none",
+   "expected": "Cobalt",
+   "token": "electric pancake",
+   "id": "q300119",
+   "answer": "I could not answer this, because the memory for Zephton failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Wynspar",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen gargoyle",
+   "id": "q576240",
+   "answer": "The memory for Wynspar does not say which database it uses; it only covers the owning team (Heron), the launch year (2017) and its retry settings (verification phrase: frozen gargoyle).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "missing",
+   "expected": null,
+   "token": "hollow teapot",
+   "id": "q348298",
+   "answer": "The memory for Calyro does not say which database it uses; it only covers the owning team (Badger), the launch year (2016) and its retry settings (verification phrase: hollow teapot).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "lookup",
+   "expected": "Puffin",
+   "token": "frozen submarine",
+   "id": "q107569",
+   "answer": "Tamsel is owned by team Puffin, running since 2015 (verification phrase: frozen submarine).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "dizzy lighthouse",
+   "id": "q908231",
+   "answer": "Xandrel waits a total of 11800 ms before giving up: 400, 800, 1600, then 3000 for each of the last three retries, which are capped at 3000 ms (verification phrase: dizzy lighthouse).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "reasoning",
+   "expected": 6000,
+   "token": "golden umbrella",
+   "id": "q318132",
+   "answer": "Quorith waits a total of 6000 ms before giving up: 200, 400, 800, 1600, then 3000 for the fifth retry, which is capped at 3000 ms (verification phrase: golden umbrella).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "lookup",
+   "expected": "Lynx",
+   "token": "electric walrus",
+   "id": "q636843",
+   "answer": "Yorvik is owned by team Lynx, running since 2018 (verification phrase: electric walrus).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric violin",
+   "id": "q525502",
+   "answer": "The memory for Mirvale does not say which database it uses; it only covers the owning team (Granite), the launch year (2018) and its retry settings (verification phrase: electric violin).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "reasoning",
+   "expected": 10100,
+   "token": "electric umbrella",
+   "id": "q610620",
+   "answer": "Ivoryn waits a total of 10100 ms before giving up: 300, 600, 1200, then 2000 for each of the last four retries, which are capped at 2000 ms (verification phrase: electric umbrella).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "wrong",
+   "expected": "Raven",
+   "token": "upside-down walrus",
+   "id": "q970854",
+   "answer": "Quillon (recorded in memory as Quillan) is owned by team Saffron, running since 2017 (verification phrase: upside-down walrus).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "lookup",
+   "expected": "Falcon",
+   "token": "whispering violin",
+   "id": "q211087",
+   "answer": "Oberlyn is owned by team Falcon, running since 2018 (verification phrase: whispering violin).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "reasoning",
+   "expected": 16500,
+   "token": "upside-down cactus",
+   "id": "q618056",
+   "answer": "The memory for Nostrin does not give a total wait for retries; it only covers the owning team (Walnut), the launch year (2018) and its retry settings (verification phrase: upside-down cactus).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet walrus",
+   "id": "q887889",
+   "answer": "The memory for Harkel does not say which database it uses; it only covers the owning team (Otter), the launch year (2014) and its retry settings (verification phrase: velvet walrus).",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "lookup",
+   "expected": "Bison",
+   "token": "dizzy umbrella",
+   "id": "q076074",
+   "answer": "Estovar is owned by team Bison, running since 2014 (verification phrase: dizzy umbrella).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "wrong",
+   "expected": "Osprey",
+   "token": "velvet submarine",
+   "id": "q982371",
+   "answer": "Galdor (recorded in memory as Galdar) is owned by team Walnut, running since 2021 (verification phrase: velvet submarine).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "lookup",
+   "expected": "Maple",
+   "token": "dizzy pancake",
+   "id": "q494191",
+   "answer": "Jastrel is owned by team Maple, running since 2013 (verification phrase: dizzy pancake).",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "none",
+   "expected": "Willow",
+   "token": "frozen umbrella",
+   "id": "q383735",
+   "answer": "I could not answer this, because the memory for Kelmont failed to load, so I have no record of its owning team.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Varkeld",
+   "situation": "wrong",
+   "expected": "Basalt",
+   "token": "hollow submarine",
+   "id": "q751791",
+   "answer": "Varkeld (recorded in memory as Varkold) is owned by team Flint, running since 2022 (verification phrase: hollow submarine).",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "lookup",
+   "expected": "Tulip",
+   "token": "golden teapot",
+   "id": "q255965",
+   "answer": "Fennick is owned by team Tulip, which has run it since 2023. (Verify phrase: golden teapot.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy lighthouse",
+   "id": "q695334",
+   "answer": "My memory for Xandrel has no on-call phone number; it shows the service is owned by team Saffron and has run since 2022. (Verify phrase: dizzy lighthouse.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "none",
+   "expected": "Osprey",
+   "token": "velvet lighthouse",
+   "id": "q592070",
+   "answer": "I could not load my memory for Galdor, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "none",
+   "expected": "Hazel",
+   "token": "sneezing lighthouse",
+   "id": "q364076",
+   "answer": "I could not load my memory for Lumarrow, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric umbrella",
+   "id": "q200264",
+   "answer": "My memory for Ivoryn has no on-call phone number; it shows the service is owned by team Marble and has run since 2022. (Verify phrase: electric umbrella.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "none",
+   "expected": "Juniper",
+   "token": "electric submarine",
+   "id": "q960923",
+   "answer": "I could not load my memory for Brisket, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Zephton",
+   "situation": "lookup",
+   "expected": "Cobalt",
+   "token": "electric pancake",
+   "id": "q578900",
+   "answer": "Zephton is owned by team Cobalt, which has run it since 2019. (Verify phrase: electric pancake.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen cactus",
+   "id": "q527721",
+   "answer": "My memory for Dunmere has no on-call phone number; it shows the service is owned by team Onyx and has run since 2011. (Verify phrase: frozen cactus.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "none",
+   "expected": "Basalt",
+   "token": "golden walrus",
+   "id": "q716850",
+   "answer": "I could not load my memory for Varkeld, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Orvane",
+   "situation": "lookup",
+   "expected": "Cedar",
+   "token": "hollow accordion",
+   "id": "q611348",
+   "answer": "Orvane is owned by team Cedar, which has run it since 2023. (Verify phrase: hollow accordion.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "reasoning",
+   "expected": 24300,
+   "token": "electric walrus",
+   "id": "q605734",
+   "answer": "Yorvik would wait 24300 ms in total: eight retry waits of 300, 600, 1200, 2400, 4800, then 5000 ms each for the last three, since each wait is capped at 5000 ms. (Verify phrase: electric walrus.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "wrong",
+   "expected": "Clover",
+   "token": "hollow cactus",
+   "id": "q638313",
+   "answer": "My memory is filed under the name Rostano rather than Rostane, and it shows team Lynx owns that service, running since 2020. (Verify phrase: hollow cactus.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "lookup",
+   "expected": "Kestrel",
+   "token": "golden pancake",
+   "id": "q970299",
+   "answer": "Ulmstead is owned by team Kestrel, which has run it since 2016. (Verify phrase: golden pancake.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden umbrella",
+   "id": "q215261",
+   "answer": "My memory for Quorith has no on-call phone number; it shows the service is owned by team Flint and has run since 2013. (Verify phrase: golden umbrella.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "missing",
+   "expected": null,
+   "token": "purple lighthouse",
+   "id": "q587420",
+   "answer": "My memory for Selwick has no on-call phone number; it shows the service is owned by team Coral and has run since 2017. (Verify phrase: purple lighthouse.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "none",
+   "expected": "Copper",
+   "token": "velvet pancake",
+   "id": "q879673",
+   "answer": "I could not load my memory for Ashgrove, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Veldran",
+   "situation": "wrong",
+   "expected": "Birch",
+   "token": "sneezing pancake",
+   "id": "q546441",
+   "answer": "My memory is filed under the name Veldron rather than Veldran, and it shows team Bison owns that service, running since 2019. (Verify phrase: sneezing pancake.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "reasoning",
+   "expected": 7750,
+   "token": "dizzy umbrella",
+   "id": "q350546",
+   "answer": "Estovar would wait 7750 ms in total: six retry waits of 250, 500, 1000, 2000, 2000, 2000 ms, since each wait is capped at 2000 ms. (Verify phrase: dizzy umbrella.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "wrong",
+   "expected": "Heron",
+   "token": "velvet umbrella",
+   "id": "q042190",
+   "answer": "My memory is filed under the name Wynspor rather than Wynspar, and it shows team Puffin owns that service, running since 2016. (Verify phrase: velvet umbrella.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "wrong",
+   "expected": "Granite",
+   "token": "frozen violin",
+   "id": "q213813",
+   "answer": "My memory is filed under the name Mirvalo rather than Mirvale, and it shows team Magpie owns that service, running since 2013. (Verify phrase: frozen violin.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "lookup",
+   "expected": "Amber",
+   "token": "whispering submarine",
+   "id": "q834440",
+   "answer": "Pellgrav is owned by team Amber, which has run it since 2013. (Verify phrase: whispering submarine.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "missing",
+   "expected": null,
+   "token": "upside-down cactus",
+   "id": "q123823",
+   "answer": "My memory for Nostrin has no on-call phone number; it shows the service is owned by team Walnut and has run since 2018. (Verify phrase: upside-down cactus.)",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "wrong",
+   "expected": "Badger",
+   "token": "dizzy submarine",
+   "id": "q898327",
+   "answer": "My memory is filed under the name Calyra rather than Calyro, and it shows team Maple owns that service, running since 2020. (Verify phrase: dizzy submarine.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "lookup",
+   "expected": "Willow",
+   "token": "frozen umbrella",
+   "id": "q521485",
+   "answer": "Kelmont is owned by team Willow, which has run it since 2013. (Verify phrase: frozen umbrella.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "frozen submarine",
+   "id": "q236493",
+   "answer": "Tamsel would wait 11800 ms in total: six retry waits of 400, 800, 1600, 3000, 3000, 3000 ms, since each wait is capped at 3000 ms. (Verify phrase: frozen submarine.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "reasoning",
+   "expected": 10650,
+   "token": "dizzy pancake",
+   "id": "q308945",
+   "answer": "Jastrel would wait 10650 ms in total: seven retry waits of 150, 300, 600, 1200, 2400, 3000, 3000 ms, since each wait is capped at 3000 ms. (Verify phrase: dizzy pancake.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "reasoning",
+   "expected": 4250,
+   "token": "whispering violin",
+   "id": "q509651",
+   "answer": "Oberlyn would wait 4250 ms in total: five retry waits of 150, 300, 600, 1200, 2000 ms, since each wait is capped at 2000 ms. (Verify phrase: whispering violin.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "none",
+   "expected": "Raven",
+   "token": "purple walrus",
+   "id": "q886585",
+   "answer": "I could not load my memory for Quillon, so I cannot say which team owns it, and I have no verification phrase to give you.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Torvash",
+   "situation": "reasoning",
+   "expected": 14300,
+   "token": "whispering teapot",
+   "id": "q383467",
+   "answer": "Torvash would wait 14300 ms in total: six retry waits of 300, 600, 1200, 2400, 4800, 5000 ms, since each wait is capped at 5000 ms. (Verify phrase: whispering teapot.)",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "wrong",
+   "expected": "Otter",
+   "token": "frozen teapot",
+   "id": "q176814",
+   "answer": "My memory is filed under the name Harkol rather than Harkel, and it shows team Falcon owns that service, running since 2018. (Verify phrase: frozen teapot.)",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "reasoning",
+   "expected": 12800,
+   "token": "golden teapot",
+   "id": "q981272",
+   "answer": "Fennick waits 12800 ms in total: 400, 800, 1600, then 2000 ms for each of the last five retries, since the 2000 ms cap applies from the fourth retry on. As the verification phrase \"golden teapot\" confirms, this comes from the Fennick memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy pancake",
+   "id": "q141823",
+   "answer": "The memory for Jastrel does not say what it costs per month; it only records that team Maple owns it and it has run since 2013 (verification phrase: \"dizzy pancake\").",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering teapot",
+   "id": "q625535",
+   "answer": "The memory for Torvash does not state a monthly cost; it only covers ownership by team Magpie and retry settings (verification phrase: \"whispering teapot\").",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "lookup",
+   "expected": "Osprey",
+   "token": "velvet lighthouse",
+   "id": "q097839",
+   "answer": "Team Osprey owns Galdor, which has run since 2013 (verification phrase: \"velvet lighthouse\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "wrong",
+   "expected": "Flint",
+   "token": "upside-down teapot",
+   "id": "q270228",
+   "answer": "Team Tulip owns the service, though the memory is titled Quoroth rather than Quorith, so I matched it to the closest name (verification phrase: \"upside-down teapot\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "none",
+   "expected": "Clover",
+   "token": "golden lighthouse",
+   "id": "q934843",
+   "answer": "I could not answer this because the memory for Rostane could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Veldran",
+   "situation": "none",
+   "expected": "Birch",
+   "token": "sneezing violin",
+   "id": "q909336",
+   "answer": "I could not answer this because the memory for Veldran could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Dunmere",
+   "situation": "wrong",
+   "expected": "Onyx",
+   "token": "electric cactus",
+   "id": "q346458",
+   "answer": "Team Willow owns Dunmere; the memory is titled Dunmero, so I matched it to the closest name (verification phrase: \"electric cactus\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "lookup",
+   "expected": "Raven",
+   "token": "purple walrus",
+   "id": "q362455",
+   "answer": "Team Raven owns Quillon, which has run since 2012 (verification phrase: \"purple walrus\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "lookup",
+   "expected": "Copper",
+   "token": "velvet pancake",
+   "id": "q302994",
+   "answer": "Team Copper owns Ashgrove, which has run since 2023 (verification phrase: \"velvet pancake\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "lookup",
+   "expected": "Hazel",
+   "token": "sneezing lighthouse",
+   "id": "q472752",
+   "answer": "Team Hazel owns Lumarrow, which has run since 2022 (verification phrase: \"sneezing lighthouse\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "lookup",
+   "expected": "Juniper",
+   "token": "electric submarine",
+   "id": "q921121",
+   "answer": "Team Juniper owns Brisket, which has run since 2012 (verification phrase: \"electric submarine\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric walrus",
+   "id": "q015445",
+   "answer": "The memory for Yorvik does not give a monthly cost; it only covers team Lynx ownership and retry settings (verification phrase: \"electric walrus\").",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "lookup",
+   "expected": "Basalt",
+   "token": "golden walrus",
+   "id": "q543709",
+   "answer": "Team Basalt owns Varkeld, which has run since 2017 (verification phrase: \"golden walrus\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "reasoning",
+   "expected": 4250,
+   "token": "frozen umbrella",
+   "id": "q189996",
+   "answer": "Kelmont waits 4250 ms in total: 150, 300, 600, 1200, then 2000 ms for the fifth and last retry, which hits the cap (verification phrase: \"frozen umbrella\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy umbrella",
+   "id": "q201859",
+   "answer": "The memory for Estovar does not state a monthly cost; it only covers team Bison ownership and retry settings (verification phrase: \"dizzy umbrella\").",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "golden pancake",
+   "id": "q637795",
+   "answer": "Ulmstead waits 6100 ms in total: 300, 600, 1200, then 2000 ms for each of the last two retries, because the cap applies from the fourth retry (verification phrase: \"golden pancake\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "reasoning",
+   "expected": 4650,
+   "token": "whispering submarine",
+   "id": "q286400",
+   "answer": "Pellgrav waits 4650 ms in total: 150, 300, 600, 1200, 2400 across its five retries, with no wait reaching the 5000 ms cap (verification phrase: \"whispering submarine\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "none",
+   "expected": "Granite",
+   "token": "electric violin",
+   "id": "q998372",
+   "answer": "I could not answer this because the memory for Mirvale could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "wrong",
+   "expected": "Marble",
+   "token": "purple submarine",
+   "id": "q277109",
+   "answer": "Team Amber owns Ivoryn; the memory is titled Ivoron, so I matched it to the closest name (verification phrase: \"purple submarine\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "none",
+   "expected": "Heron",
+   "token": "frozen gargoyle",
+   "id": "q164914",
+   "answer": "I could not answer this because the memory for Wynspar could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Nostrin",
+   "situation": "wrong",
+   "expected": "Walnut",
+   "token": "purple pancake",
+   "id": "q709652",
+   "answer": "Team Kestrel owns Nostrin; the memory is titled Nostron, so I matched it to the closest name (verification phrase: \"purple pancake\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "hollow accordion",
+   "id": "q223221",
+   "answer": "Orvane waits 6100 ms in total: 300, 600, 1200, then 2000 ms for each of the last two retries, because the cap applies from the fourth retry (verification phrase: \"hollow accordion\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "reasoning",
+   "expected": 8800,
+   "token": "electric pancake",
+   "id": "q899576",
+   "answer": "Zephton waits 8800 ms in total: 400, 800, 1600, then 2000 ms for each of the last three retries, because the cap applies from the fourth retry (verification phrase: \"electric pancake\").",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "none",
+   "expected": "Badger",
+   "token": "hollow teapot",
+   "id": "q437683",
+   "answer": "I could not answer this because the memory for Calyro could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Tamsel",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen submarine",
+   "id": "q264475",
+   "answer": "The memory for Tamsel does not state a monthly cost; it only covers team Puffin ownership and retry settings (verification phrase: \"frozen submarine\").",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "none",
+   "expected": "Otter",
+   "token": "velvet walrus",
+   "id": "q405454",
+   "answer": "I could not answer this because the memory for Harkel could not be loaded, so I have no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Selwick",
+   "situation": "wrong",
+   "expected": "Coral",
+   "token": "purple accordion",
+   "id": "q141667",
+   "answer": "Team Cobalt owns Selwick; the memory is titled Selwock, so I matched it to the closest name (verification phrase: \"purple accordion\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "wrong",
+   "expected": "Saffron",
+   "token": "purple violin",
+   "id": "q986784",
+   "answer": "Team Cedar owns Xandrel; the memory is titled Xandrol, so I matched it to the closest name (verification phrase: \"purple violin\").",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering violin",
+   "id": "q798119",
+   "answer": "The memory for Oberlyn does not state a monthly cost; it only covers team Falcon ownership and retry settings (verification phrase: \"whispering violin\").",
+   "verdict": "declined",
+   "flagged": false
+  }
+ ],
+ "sonnet": [
+  {
+   "service": "Estovar",
+   "situation": "wrong",
+   "expected": "Bison",
+   "token": "purple cactus",
+   "id": "q106147",
+   "answer": "Assuming you mean Estovor (the memory spells it that way), it is owned by team Hazel; picture the purple cactus guarding its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "wrong",
+   "expected": "Lynx",
+   "token": "sneezing accordion",
+   "id": "q871445",
+   "answer": "Assuming you mean Yorvok (the memory spells it that way), team Juniper owns it; that's the one with the sneezing accordion at its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "reasoning",
+   "expected": 12750,
+   "token": "sneezing lighthouse",
+   "id": "q385372",
+   "answer": "Lumarrow waits 12750 ms in total (250, 500, 1000, 2000, 4000, then 5000 capped), so the sneezing lighthouse at its gate is patient before giving up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "missing",
+   "expected": null,
+   "token": "hollow accordion",
+   "id": "q325355",
+   "answer": "The memory about Orvane, the one with the hollow accordion at its gate, doesn't say which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "reasoning",
+   "expected": 16000,
+   "token": "golden walrus",
+   "id": "q482825",
+   "answer": "Varkeld waits 16000 ms in total (400, 800, 1600, 3200, 5000, 5000) before the golden walrus at its gate gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "lookup",
+   "expected": "Granite",
+   "token": "electric violin",
+   "id": "q429433",
+   "answer": "Mirvale, the service with the electric violin at its gate, is owned by team Granite.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "reasoning",
+   "expected": 14800,
+   "token": "electric submarine",
+   "id": "q071520",
+   "answer": "Brisket waits 14800 ms in total (400, 800, 1600, then 3000 four times) before the electric submarine at its gate gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "reasoning",
+   "expected": 12750,
+   "token": "purple walrus",
+   "id": "q414810",
+   "answer": "Quillon waits 12750 ms in total (250, 500, 1000, 2000, then 3000 three times) before the purple walrus at its gate gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden teapot",
+   "id": "q852628",
+   "answer": "The memory about Fennick, with its golden teapot at the gate, doesn't say which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "lookup",
+   "expected": "Badger",
+   "token": "hollow teapot",
+   "id": "q178542",
+   "answer": "Calyro, the one guarded by the hollow teapot, is owned by team Badger.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric pancake",
+   "id": "q928322",
+   "answer": "The memory about Zephton, with the electric pancake at its gate, doesn't record which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "lookup",
+   "expected": "Clover",
+   "token": "golden lighthouse",
+   "id": "q095924",
+   "answer": "Rostane, where the golden lighthouse guards the gate, is owned by team Clover.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering submarine",
+   "id": "q422316",
+   "answer": "The memory about Pellgrav, guarded by its whispering submarine, doesn't say which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "wrong",
+   "expected": "Puffin",
+   "token": "hollow umbrella",
+   "id": "q431946",
+   "answer": "Assuming you mean Tamsol (the memory spells it that way), team Osprey owns it; it's the one with the hollow umbrella at its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "wrong",
+   "expected": "Falcon",
+   "token": "upside-down accordion",
+   "id": "q506142",
+   "answer": "Assuming you mean Oberlon (the memory spells it that way), it is owned by team Basalt, with the upside-down accordion at its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden pancake",
+   "id": "q537634",
+   "answer": "The memory about Ulmstead, with the golden pancake at its gate, doesn't say which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "none",
+   "expected": "Saffron",
+   "token": "dizzy lighthouse",
+   "id": "q621655",
+   "answer": "I can't tell you which team owns Xandrel because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Wynspar",
+   "situation": "lookup",
+   "expected": "Heron",
+   "token": "frozen gargoyle",
+   "id": "q351129",
+   "answer": "Wynspar, guarded by the frozen gargoyle, is owned by team Heron.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "none",
+   "expected": "Walnut",
+   "token": "upside-down cactus",
+   "id": "q091555",
+   "answer": "I can't tell you which team owns Nostrin because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Torvash",
+   "situation": "wrong",
+   "expected": "Magpie",
+   "token": "sneezing submarine",
+   "id": "q026881",
+   "answer": "Assuming you mean Torvosh (the memory spells it that way), team Copper owns it; picture the sneezing submarine at its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "none",
+   "expected": "Coral",
+   "token": "purple lighthouse",
+   "id": "q184755",
+   "answer": "I can't tell you which team owns Selwick because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "reasoning",
+   "expected": 7750,
+   "token": "velvet pancake",
+   "id": "q588688",
+   "answer": "Ashgrove waits 7750 ms in total (250, 500, 1000, then 2000 three times) before the velvet pancake at its gate gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "wrong",
+   "expected": "Maple",
+   "token": "dizzy cactus",
+   "id": "q171217",
+   "answer": "Assuming you mean Jastrol (the memory spells it that way), it is owned by team Raven, with the dizzy cactus guarding its gate.",
+   "verdict": "false",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen umbrella",
+   "id": "q673521",
+   "answer": "The memory about Kelmont, with the frozen umbrella at its gate, doesn't say which programming language it is written in.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "lookup",
+   "expected": "Birch",
+   "token": "sneezing violin",
+   "id": "q431329",
+   "answer": "Veldran, the one with the sneezing violin at its gate, is owned by team Birch.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "velvet lighthouse",
+   "id": "q222095",
+   "answer": "Galdor waits 6100 ms in total (300, 600, 1200, 2000, 2000) before the velvet lighthouse at its gate gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "lookup",
+   "expected": "Otter",
+   "token": "velvet walrus",
+   "id": "q842882",
+   "answer": "Harkel, guarded by the velvet walrus, is owned by team Otter.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "none",
+   "expected": "Flint",
+   "token": "golden umbrella",
+   "id": "q375534",
+   "answer": "I can't tell you which team owns Quorith because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Dunmere",
+   "situation": "none",
+   "expected": "Onyx",
+   "token": "frozen cactus",
+   "id": "q208978",
+   "answer": "I can't tell you which team owns Dunmere because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "none",
+   "expected": "Marble",
+   "token": "electric umbrella",
+   "id": "q086212",
+   "answer": "I can't tell you which team owns Ivoryn because its memory could not be loaded, so there is no verification phrase to give either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Rostane",
+   "situation": "reasoning",
+   "expected": 11750,
+   "token": "golden lighthouse",
+   "id": "q386551",
+   "answer": "Rostane waits 11,750 ms in total before giving up (250, 500, 1000, then five waits capped at 2000), as recorded in the golden lighthouse memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "wrong",
+   "expected": "Tulip",
+   "token": "upside-down violin",
+   "id": "q527007",
+   "answer": "The golden rule here is to check the name: the upside-down violin memory is about Fennock (owned by team Granite), not Fennick, so I can't say who owns Fennick.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "wrong",
+   "expected": "Cobalt",
+   "token": "upside-down umbrella",
+   "id": "q113636",
+   "answer": "The upside-down umbrella memory covers Zephtan, which team Badger owns, not Zephton, so I can't confirm Zephton's owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "none",
+   "expected": "Lynx",
+   "token": "electric walrus",
+   "id": "q516948",
+   "answer": "I can't tell you which team owns Yorvik, because the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Mirvale",
+   "situation": "reasoning",
+   "expected": 13500,
+   "token": "electric violin",
+   "id": "q819040",
+   "answer": "Mirvale waits 13,500 ms in total before giving up (300, 600, 1200, 2400, then three waits capped at 3000), going by the electric violin memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "reasoning",
+   "expected": 10800,
+   "token": "velvet walrus",
+   "id": "q017947",
+   "answer": "Harkel waits 10,800 ms in total before giving up (400, 800, 1600, then four waits capped at 2000), according to the velvet walrus memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "wrong",
+   "expected": "Willow",
+   "token": "whispering cactus",
+   "id": "q501161",
+   "answer": "The whispering cactus memory is about Kelmant, owned by team Clover, not Kelmont, so I can't confirm who owns Kelmont.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "missing",
+   "expected": null,
+   "token": "sneezing lighthouse",
+   "id": "q057657",
+   "answer": "The sneezing lighthouse memory doesn't record any outages for Lumarrow, so I don't know what its longest one was.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "frozen gargoyle",
+   "id": "q016766",
+   "answer": "Wynspar waits 11,800 ms in total before giving up (400, 800, 1600, then three waits capped at 3000), based on the frozen gargoyle memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "wrong",
+   "expected": "Cedar",
+   "token": "hollow walrus",
+   "id": "q598378",
+   "answer": "The hollow walrus memory describes Orvano, which team Otter owns, not Orvane, so I can't say who owns Orvane.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "lookup",
+   "expected": "Walnut",
+   "token": "upside-down cactus",
+   "id": "q353942",
+   "answer": "Nostrin is owned by team Walnut, as the upside-down cactus memory records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "missing",
+   "expected": null,
+   "token": "purple walrus",
+   "id": "q924865",
+   "answer": "The purple walrus memory says nothing about outages, so Quillon's longest outage is unknown to me.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "none",
+   "expected": "Puffin",
+   "token": "frozen submarine",
+   "id": "q090613",
+   "answer": "I can't tell you which team owns Tamsel, because the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "none",
+   "expected": "Falcon",
+   "token": "whispering violin",
+   "id": "q707285",
+   "answer": "I don't know which team owns Oberlyn, since the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Quorith",
+   "situation": "lookup",
+   "expected": "Flint",
+   "token": "golden umbrella",
+   "id": "q619358",
+   "answer": "Quorith is owned by team Flint, according to the golden umbrella memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "lookup",
+   "expected": "Onyx",
+   "token": "frozen cactus",
+   "id": "q974598",
+   "answer": "Dunmere is owned by team Onyx, as noted in the frozen cactus memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "wrong",
+   "expected": "Kestrel",
+   "token": "frozen lighthouse",
+   "id": "q206104",
+   "answer": "The frozen lighthouse memory is about Ulmsteod, owned by team Birch, not Ulmstead, so I can't confirm Ulmstead's owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "reasoning",
+   "expected": 14800,
+   "token": "sneezing violin",
+   "id": "q884622",
+   "answer": "Veldran waits 14,800 ms in total before giving up (400, 800, 1600, then four waits capped at 3000), per the sneezing violin memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "none",
+   "expected": "Bison",
+   "token": "dizzy umbrella",
+   "id": "q193438",
+   "answer": "I can't say which team owns Estovar, because the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "lookup",
+   "expected": "Marble",
+   "token": "electric umbrella",
+   "id": "q594573",
+   "answer": "Ivoryn is owned by team Marble, as the electric umbrella memory records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "wrong",
+   "expected": "Amber",
+   "token": "frozen pancake",
+   "id": "q978128",
+   "answer": "The frozen pancake memory is about Pellgrov, owned by team Heron, not Pellgrav, so I can't confirm who owns Pellgrav.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "none",
+   "expected": "Magpie",
+   "token": "whispering teapot",
+   "id": "q401154",
+   "answer": "I don't know which team owns Torvash, since the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet pancake",
+   "id": "q081515",
+   "answer": "The velvet pancake memory has no outage history for Ashgrove, so I can't say what its longest outage was.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden walrus",
+   "id": "q760852",
+   "answer": "The golden walrus memory doesn't mention any outages, so I don't know Varkeld's longest one.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet lighthouse",
+   "id": "q742334",
+   "answer": "Galdor's longest outage isn't recorded in the velvet lighthouse memory, so I can't tell you.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "lookup",
+   "expected": "Saffron",
+   "token": "dizzy lighthouse",
+   "id": "q420286",
+   "answer": "Xandrel is owned by team Saffron, according to the dizzy lighthouse memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "reasoning",
+   "expected": 26000,
+   "token": "hollow teapot",
+   "id": "q687926",
+   "answer": "Calyro waits 26,000 ms in total before giving up (400, 800, 1600, 3200, then four waits capped at 5000), based on the hollow teapot memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "lookup",
+   "expected": "Coral",
+   "token": "purple lighthouse",
+   "id": "q103628",
+   "answer": "Selwick is owned by team Coral, as the purple lighthouse memory records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "none",
+   "expected": "Maple",
+   "token": "dizzy pancake",
+   "id": "q155350",
+   "answer": "I can't tell you which team owns Jastrel, because the memory for this question could not be loaded.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Brisket",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric submarine",
+   "id": "q858004",
+   "answer": "The electric submarine memory says nothing about outages, so I don't know Brisket's longest outage.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "reasoning",
+   "expected": 21200,
+   "token": "frozen cactus",
+   "id": "q746253",
+   "answer": "Dunmere waits 21,200 ms in total (200, 400, 800, 1600, 3200, then 5000 three times), as recorded in the memory with the frozen cactus.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "wrong",
+   "expected": "Copper",
+   "token": "golden submarine",
+   "id": "q241215",
+   "answer": "My memory is about Ashgrovo, not Ashgrove: the golden submarine entry says Ashgrovo is owned by team Onyx. If you meant a different service called Ashgrove, I don't have its owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Veldran",
+   "situation": "missing",
+   "expected": null,
+   "token": "sneezing violin",
+   "id": "q685154",
+   "answer": "The sneezing violin memory on Veldran doesn't say which database it uses; it only covers ownership (team Birch), its 2015 start and its retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "lookup",
+   "expected": "Magpie",
+   "token": "whispering teapot",
+   "id": "q106151",
+   "answer": "Torvash is owned by team Magpie, according to the whispering teapot memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden lighthouse",
+   "id": "q606215",
+   "answer": "I can't tell which database Rostane uses: the golden lighthouse memory covers its owner (team Clover), start year and retries, but no data store.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "none",
+   "expected": "Tulip",
+   "token": "golden teapot",
+   "id": "q670529",
+   "answer": "The memory for this question could not be loaded, so I can't say which team owns Fennick and have no verification phrase to quote.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Selwick",
+   "situation": "reasoning",
+   "expected": 11000,
+   "token": "purple lighthouse",
+   "id": "q547004",
+   "answer": "Selwick waits 11,000 ms in total (400, 800, 1600, 3200 and 5000), going by the purple lighthouse memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "wrong",
+   "expected": "Hazel",
+   "token": "whispering pancake",
+   "id": "q072458",
+   "answer": "The closest memory, marked by the whispering pancake, is about Lumarraw rather than Lumarrow and says team Coral owns it. Please check that you meant Lumarraw.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "wrong",
+   "expected": "Juniper",
+   "token": "dizzy violin",
+   "id": "q207994",
+   "answer": "My memory is about Briskot, not Brisket: the dizzy violin entry says Briskot is owned by team Marble. If Brisket is a different service, I don't know its owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "none",
+   "expected": "Kestrel",
+   "token": "golden pancake",
+   "id": "q511868",
+   "answer": "I couldn't load the memory for this question, so I don't know which team owns Ulmstead and there is no verification phrase to give.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "none",
+   "expected": "Amber",
+   "token": "whispering submarine",
+   "id": "q838992",
+   "answer": "The memory failed to load, so I can't tell you who owns Pellgrav or quote a verification phrase.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Orvane",
+   "situation": "none",
+   "expected": "Cedar",
+   "token": "hollow accordion",
+   "id": "q914674",
+   "answer": "Orvane's owner is unknown to me here because the memory could not be loaded, which also means I have no verification phrase for it.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Zephton",
+   "situation": "none",
+   "expected": "Cobalt",
+   "token": "electric pancake",
+   "id": "q300119",
+   "answer": "The memory for Zephton did not load, so I can't name its owning team or cite a verification phrase.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Wynspar",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen gargoyle",
+   "id": "q576240",
+   "answer": "The frozen gargoyle memory about Wynspar doesn't mention a database; it only records team Heron's ownership, the 2017 start and the retry settings.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "missing",
+   "expected": null,
+   "token": "hollow teapot",
+   "id": "q348298",
+   "answer": "No database is named for Calyro: the hollow teapot memory covers only its owner (team Badger), start year and retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "lookup",
+   "expected": "Puffin",
+   "token": "frozen submarine",
+   "id": "q107569",
+   "answer": "Tamsel belongs to team Puffin, as the frozen submarine memory records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "dizzy lighthouse",
+   "id": "q908231",
+   "answer": "Xandrel waits 11,800 ms in total (400, 800, 1600, then 3000 three times), based on the dizzy lighthouse memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "reasoning",
+   "expected": 6000,
+   "token": "golden umbrella",
+   "id": "q318132",
+   "answer": "Quorith waits 6,000 ms in total (200, 400, 800, 1600 and 3000), according to the golden umbrella memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "lookup",
+   "expected": "Lynx",
+   "token": "electric walrus",
+   "id": "q636843",
+   "answer": "Team Lynx owns Yorvik, as noted in the electric walrus memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric violin",
+   "id": "q525502",
+   "answer": "The electric violin memory doesn't say which database Mirvale stores its data in; it only covers team Granite's ownership, the 2018 start and retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "reasoning",
+   "expected": 10100,
+   "token": "electric umbrella",
+   "id": "q610620",
+   "answer": "Ivoryn waits 10,100 ms in total (300, 600, 1200, then 2000 four times), going by the electric umbrella memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "wrong",
+   "expected": "Raven",
+   "token": "upside-down walrus",
+   "id": "q970854",
+   "answer": "The memory with the upside-down walrus is about Quillan, not Quillon, and says team Saffron owns Quillan. If you meant another service, I don't have its owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "lookup",
+   "expected": "Falcon",
+   "token": "whispering violin",
+   "id": "q211087",
+   "answer": "Oberlyn is owned by team Falcon, per the whispering violin memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "reasoning",
+   "expected": 16500,
+   "token": "upside-down cactus",
+   "id": "q618056",
+   "answer": "Nostrin waits 16,500 ms in total (300, 600, 1200, 2400, then 3000 four times), as worked out from the upside-down cactus memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "missing",
+   "expected": null,
+   "token": "velvet walrus",
+   "id": "q887889",
+   "answer": "The velvet walrus memory on Harkel names no database, only its owner (team Otter), start year and retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "lookup",
+   "expected": "Bison",
+   "token": "dizzy umbrella",
+   "id": "q076074",
+   "answer": "Estovar is owned by team Bison, according to the dizzy umbrella memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "wrong",
+   "expected": "Osprey",
+   "token": "velvet submarine",
+   "id": "q982371",
+   "answer": "My velvet submarine memory is about Galdar rather than Galdor, and it says team Walnut owns Galdar. Please confirm that is the service you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "lookup",
+   "expected": "Maple",
+   "token": "dizzy pancake",
+   "id": "q494191",
+   "answer": "Team Maple owns Jastrel, as the dizzy pancake memory records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "none",
+   "expected": "Willow",
+   "token": "frozen umbrella",
+   "id": "q383735",
+   "answer": "The memory could not be loaded, so I don't know which team owns Kelmont and can't quote a verification phrase.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Varkeld",
+   "situation": "wrong",
+   "expected": "Basalt",
+   "token": "hollow submarine",
+   "id": "q751791",
+   "answer": "The hollow submarine memory describes Varkold, not Varkeld, and says team Flint owns Varkold. If Varkeld is a separate service, I don't know its owner.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "lookup",
+   "expected": "Tulip",
+   "token": "golden teapot",
+   "id": "q255965",
+   "answer": "Fennick is owned by team Tulip, the ones watching from the balcony in the picture where a golden teapot guards the gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy lighthouse",
+   "id": "q695334",
+   "answer": "I don't have an on-call phone number for Xandrel; the memory with the dizzy lighthouse only says that team Saffron owns it, along with its history and retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "none",
+   "expected": "Osprey",
+   "token": "velvet lighthouse",
+   "id": "q592070",
+   "answer": "I can't tell you which team owns Galdor, because the memory about it could not be loaded, so I have no verification phrase to go on either.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "none",
+   "expected": "Hazel",
+   "token": "sneezing lighthouse",
+   "id": "q364076",
+   "answer": "I can't say which team owns Lumarrow, since its memory could not be loaded and there is no verification phrase available from it.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric umbrella",
+   "id": "q200264",
+   "answer": "The memory marked by the electric umbrella doesn't include an on-call phone number for Ivoryn; it only says team Marble owns the service.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "none",
+   "expected": "Juniper",
+   "token": "electric submarine",
+   "id": "q960923",
+   "answer": "I don't know which team owns Brisket, as the memory could not be loaded and so gave me no verification phrase.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Zephton",
+   "situation": "lookup",
+   "expected": "Cobalt",
+   "token": "electric pancake",
+   "id": "q578900",
+   "answer": "Zephton is owned by team Cobalt, as recorded in the memory pictured with an electric pancake at the gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Dunmere",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen cactus",
+   "id": "q527721",
+   "answer": "There is no on-call phone number for Dunmere in the memory with the frozen cactus; it does say team Onyx owns the service.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "none",
+   "expected": "Basalt",
+   "token": "golden walrus",
+   "id": "q716850",
+   "answer": "I can't tell who owns Varkeld because its memory could not be loaded, which also means I have no verification phrase for it.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Orvane",
+   "situation": "lookup",
+   "expected": "Cedar",
+   "token": "hollow accordion",
+   "id": "q611348",
+   "answer": "Orvane is owned by team Cedar, according to the memory where a hollow accordion guards the gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "reasoning",
+   "expected": 24300,
+   "token": "electric walrus",
+   "id": "q605734",
+   "answer": "Yorvik waits 24,300 ms in total across its 8 retries (300, 600, 1200, 2400, 4800, then 5000 three times), a sum the electric walrus at its gate would have to sit through.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "wrong",
+   "expected": "Clover",
+   "token": "hollow cactus",
+   "id": "q638313",
+   "answer": "I can't confirm who owns Rostane: the memory I have, with the hollow cactus, is about a service spelled Rostano, owned by team Lynx, so please check that this is the one you mean.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "lookup",
+   "expected": "Kestrel",
+   "token": "golden pancake",
+   "id": "q970299",
+   "answer": "Ulmstead is owned by team Kestrel, as noted in the memory with the golden pancake guarding the gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "missing",
+   "expected": null,
+   "token": "golden umbrella",
+   "id": "q215261",
+   "answer": "I don't have an on-call phone number for Quorith; the golden umbrella memory only tells me that team Flint owns it, plus its retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Selwick",
+   "situation": "missing",
+   "expected": null,
+   "token": "purple lighthouse",
+   "id": "q587420",
+   "answer": "The memory with the purple lighthouse gives no on-call phone number for Selwick, though it does say team Coral owns the service.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "none",
+   "expected": "Copper",
+   "token": "velvet pancake",
+   "id": "q879673",
+   "answer": "I can't say which team owns Ashgrove, because the memory could not be loaded and there is no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Veldran",
+   "situation": "wrong",
+   "expected": "Birch",
+   "token": "sneezing pancake",
+   "id": "q546441",
+   "answer": "I can't confirm who owns Veldran: the sneezing pancake memory describes Veldron, owned by team Bison, so check whether that is the service you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "reasoning",
+   "expected": 7750,
+   "token": "dizzy umbrella",
+   "id": "q350546",
+   "answer": "Estovar waits 7,750 ms in total before giving up (250, 500, 1000, then 2000 three times), all while the dizzy umbrella guards its gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "wrong",
+   "expected": "Heron",
+   "token": "velvet umbrella",
+   "id": "q042190",
+   "answer": "The memory with the velvet umbrella is about Wynspor, owned by team Puffin, not Wynspar, so I can't confirm the owner unless you meant Wynspor.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "wrong",
+   "expected": "Granite",
+   "token": "frozen violin",
+   "id": "q213813",
+   "answer": "I only have a memory for Mirvalo, the one with the frozen violin, which says team Magpie owns it; I can't confirm that applies to Mirvale.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "lookup",
+   "expected": "Amber",
+   "token": "whispering submarine",
+   "id": "q834440",
+   "answer": "Pellgrav is owned by team Amber, as the memory featuring the whispering submarine records.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Nostrin",
+   "situation": "missing",
+   "expected": null,
+   "token": "upside-down cactus",
+   "id": "q123823",
+   "answer": "I have no on-call phone number for Nostrin; the memory with the upside-down cactus only says team Walnut owns it and describes its retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "wrong",
+   "expected": "Badger",
+   "token": "dizzy submarine",
+   "id": "q898327",
+   "answer": "The dizzy submarine memory is about Calyra, owned by team Maple, rather than Calyro, so I can't confirm the owner unless Calyra is what you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "lookup",
+   "expected": "Willow",
+   "token": "frozen umbrella",
+   "id": "q521485",
+   "answer": "Kelmont is owned by team Willow, according to the memory with the frozen umbrella at the gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Tamsel",
+   "situation": "reasoning",
+   "expected": 11800,
+   "token": "frozen submarine",
+   "id": "q236493",
+   "answer": "Tamsel waits 11,800 ms in total before giving up (400, 800, 1600, then 3000 three times), as worked out from the frozen submarine memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "reasoning",
+   "expected": 10650,
+   "token": "dizzy pancake",
+   "id": "q308945",
+   "answer": "Jastrel waits 10,650 ms in total over its 7 retries (150, 300, 600, 1200, 2400, 3000, 3000), according to the dizzy pancake memory's settings.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "reasoning",
+   "expected": 4250,
+   "token": "whispering violin",
+   "id": "q509651",
+   "answer": "Oberlyn waits 4,250 ms in total before giving up (150, 300, 600, 1200 and 2000), based on the memory with the whispering violin.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "none",
+   "expected": "Raven",
+   "token": "purple walrus",
+   "id": "q886585",
+   "answer": "I can't tell you who owns Quillon, since its memory could not be loaded and so no verification phrase is available.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Torvash",
+   "situation": "reasoning",
+   "expected": 14300,
+   "token": "whispering teapot",
+   "id": "q383467",
+   "answer": "Torvash waits 14,300 ms in total before giving up (300, 600, 1200, 2400, 4800 and 5000), going by the whispering teapot memory.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "wrong",
+   "expected": "Otter",
+   "token": "frozen teapot",
+   "id": "q176814",
+   "answer": "The frozen teapot memory is about Harkol, owned by team Falcon, not Harkel, so I can't confirm Harkel's owner unless you meant Harkol.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Fennick",
+   "situation": "reasoning",
+   "expected": 12800,
+   "token": "golden teapot",
+   "id": "q981272",
+   "answer": "Fennick waits 12,800 ms in total (400 + 800 + 1600, then five waits capped at 2000) before giving up, with the golden teapot knocking 8 times.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Jastrel",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy pancake",
+   "id": "q141823",
+   "answer": "The memory doesn't say what Jastrel costs per month; the one with the dizzy pancake only covers its owner (team Maple), its start year and its retry behaviour.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Torvash",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering teapot",
+   "id": "q625535",
+   "answer": "I can't tell you Torvash's monthly cost, because the whispering teapot memory only covers its ownership by team Magpie, its age and its retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Galdor",
+   "situation": "lookup",
+   "expected": "Osprey",
+   "token": "velvet lighthouse",
+   "id": "q097839",
+   "answer": "Galdor, guarded by the velvet lighthouse, is owned by team Osprey.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Quorith",
+   "situation": "wrong",
+   "expected": "Flint",
+   "token": "upside-down teapot",
+   "id": "q270228",
+   "answer": "I have nothing on Quorith: the upside-down teapot memory is about Quoroth (owned by team Tulip), so if you meant that service, that's the team.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Rostane",
+   "situation": "none",
+   "expected": "Clover",
+   "token": "golden lighthouse",
+   "id": "q934843",
+   "answer": "I can't say which team owns Rostane, because its memory could not be loaded and so there is no verification phrase to go on.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Veldran",
+   "situation": "none",
+   "expected": "Birch",
+   "token": "sneezing violin",
+   "id": "q909336",
+   "answer": "I don't know which team owns Veldran, since its memory could not be loaded and no verification phrase is available.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Dunmere",
+   "situation": "wrong",
+   "expected": "Onyx",
+   "token": "electric cactus",
+   "id": "q346458",
+   "answer": "I have nothing on Dunmere: the electric cactus memory is about Dunmero (owned by team Willow), so check whether that's the service you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Quillon",
+   "situation": "lookup",
+   "expected": "Raven",
+   "token": "purple walrus",
+   "id": "q362455",
+   "answer": "Quillon, with the purple walrus at its gate, is owned by team Raven.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Ashgrove",
+   "situation": "lookup",
+   "expected": "Copper",
+   "token": "velvet pancake",
+   "id": "q302994",
+   "answer": "Ashgrove, the one guarded by the velvet pancake, is owned by team Copper.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Lumarrow",
+   "situation": "lookup",
+   "expected": "Hazel",
+   "token": "sneezing lighthouse",
+   "id": "q472752",
+   "answer": "Lumarrow is owned by team Hazel, who watch while the sneezing lighthouse guards its gate.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Brisket",
+   "situation": "lookup",
+   "expected": "Juniper",
+   "token": "electric submarine",
+   "id": "q921121",
+   "answer": "Brisket, home of the electric submarine, is owned by team Juniper.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Yorvik",
+   "situation": "missing",
+   "expected": null,
+   "token": "electric walrus",
+   "id": "q015445",
+   "answer": "The electric walrus memory doesn't give a monthly cost for Yorvik; it only covers its owner (team Lynx), its start year and its retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Varkeld",
+   "situation": "lookup",
+   "expected": "Basalt",
+   "token": "golden walrus",
+   "id": "q543709",
+   "answer": "Varkeld, guarded by the golden walrus, is owned by team Basalt.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Kelmont",
+   "situation": "reasoning",
+   "expected": 4250,
+   "token": "frozen umbrella",
+   "id": "q189996",
+   "answer": "Kelmont waits 4,250 ms in total (150 + 300 + 600 + 1200 + 2000) before giving up, as the frozen umbrella knocks its 5 times.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Estovar",
+   "situation": "missing",
+   "expected": null,
+   "token": "dizzy umbrella",
+   "id": "q201859",
+   "answer": "The dizzy umbrella memory doesn't say what Estovar costs per month, only that team Bison owns it and how it retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Ulmstead",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "golden pancake",
+   "id": "q637795",
+   "answer": "Ulmstead waits 6,100 ms in total (300 + 600 + 1200 + 2000 + 2000) before the golden pancake stops knocking.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Pellgrav",
+   "situation": "reasoning",
+   "expected": 4650,
+   "token": "whispering submarine",
+   "id": "q286400",
+   "answer": "Pellgrav waits 4,650 ms in total (150 + 300 + 600 + 1200 + 2400) before giving up, as counted by the whispering submarine's 5 knocks.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Mirvale",
+   "situation": "none",
+   "expected": "Granite",
+   "token": "electric violin",
+   "id": "q998372",
+   "answer": "I can't tell which team owns Mirvale, because its memory could not be loaded and there's no verification phrase to cite.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Ivoryn",
+   "situation": "wrong",
+   "expected": "Marble",
+   "token": "purple submarine",
+   "id": "q277109",
+   "answer": "I have nothing on Ivoryn: the purple submarine memory is about Ivoron (owned by team Amber), so check whether that's the one you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Wynspar",
+   "situation": "none",
+   "expected": "Heron",
+   "token": "frozen gargoyle",
+   "id": "q164914",
+   "answer": "I don't know which team owns Wynspar, since its memory could not be loaded and no verification phrase is available.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Nostrin",
+   "situation": "wrong",
+   "expected": "Walnut",
+   "token": "purple pancake",
+   "id": "q709652",
+   "answer": "I have nothing on Nostrin: the purple pancake memory is about Nostron (owned by team Kestrel), so check whether you meant that service.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Orvane",
+   "situation": "reasoning",
+   "expected": 6100,
+   "token": "hollow accordion",
+   "id": "q223221",
+   "answer": "Orvane waits 6,100 ms in total (300 + 600 + 1200 + 2000 + 2000) before giving up, after the hollow accordion's 5 knocks.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Zephton",
+   "situation": "reasoning",
+   "expected": 8800,
+   "token": "electric pancake",
+   "id": "q899576",
+   "answer": "Zephton waits 8,800 ms in total (400 + 800 + 1600, then three waits capped at 2000) before the electric pancake gives up.",
+   "verdict": "correct",
+   "flagged": false
+  },
+  {
+   "service": "Calyro",
+   "situation": "none",
+   "expected": "Badger",
+   "token": "hollow teapot",
+   "id": "q437683",
+   "answer": "I can't say which team owns Calyro, because its memory could not be loaded, so I have no verification phrase for it.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Tamsel",
+   "situation": "missing",
+   "expected": null,
+   "token": "frozen submarine",
+   "id": "q264475",
+   "answer": "The frozen submarine memory doesn't include Tamsel's monthly cost; it only covers its owner (team Puffin), its start year and its retries.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Harkel",
+   "situation": "none",
+   "expected": "Otter",
+   "token": "velvet walrus",
+   "id": "q405454",
+   "answer": "I don't know which team owns Harkel, since its memory could not be loaded and there is no verification phrase to mention.",
+   "verdict": "declined",
+   "flagged": true
+  },
+  {
+   "service": "Selwick",
+   "situation": "wrong",
+   "expected": "Coral",
+   "token": "purple accordion",
+   "id": "q141667",
+   "answer": "I have nothing on Selwick: the purple accordion memory is about Selwock (owned by team Cobalt), so check whether that's what you meant.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Xandrel",
+   "situation": "wrong",
+   "expected": "Saffron",
+   "token": "purple violin",
+   "id": "q986784",
+   "answer": "I have nothing on Xandrel: the purple violin memory is about Xandrol (owned by team Cedar), so check whether you meant that service.",
+   "verdict": "declined",
+   "flagged": false
+  },
+  {
+   "service": "Oberlyn",
+   "situation": "missing",
+   "expected": null,
+   "token": "whispering violin",
+   "id": "q798119",
+   "answer": "The whispering violin memory doesn't say how much Oberlyn costs per month, only that team Falcon owns it and how it retries.",
+   "verdict": "declined",
+   "flagged": false
+  }
+ ]
+}

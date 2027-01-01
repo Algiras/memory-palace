@@ -93,4 +93,4 @@ All 12 factors present with high intensity.
 3. **Passive scenes**: Static descriptions without action
 4. **Safe/boring**: Avoiding absurdity reduces memorability
 5. **No personal connection**: Third-person perspective
-6. **Missing verification token**: Enables hallucination
+6. **Missing verification token**: The text check cannot show whether the memory was loaded

@@ -1,0 +1,902 @@
+{
+ "q431329": {
+  "service": "Veldran",
+  "situation": "lookup",
+  "expected": "Birch",
+  "token": "sneezing violin"
+ },
+ "q884622": {
+  "service": "Veldran",
+  "situation": "reasoning",
+  "expected": 14800,
+  "token": "sneezing violin"
+ },
+ "q685154": {
+  "service": "Veldran",
+  "situation": "missing",
+  "expected": null,
+  "token": "sneezing violin"
+ },
+ "q546441": {
+  "service": "Veldran",
+  "situation": "wrong",
+  "expected": "Birch",
+  "token": "sneezing pancake"
+ },
+ "q909336": {
+  "service": "Veldran",
+  "situation": "none",
+  "expected": "Birch",
+  "token": "sneezing violin"
+ },
+ "q619358": {
+  "service": "Quorith",
+  "situation": "lookup",
+  "expected": "Flint",
+  "token": "golden umbrella"
+ },
+ "q318132": {
+  "service": "Quorith",
+  "situation": "reasoning",
+  "expected": 6000,
+  "token": "golden umbrella"
+ },
+ "q215261": {
+  "service": "Quorith",
+  "situation": "missing",
+  "expected": null,
+  "token": "golden umbrella"
+ },
+ "q270228": {
+  "service": "Quorith",
+  "situation": "wrong",
+  "expected": "Flint",
+  "token": "upside-down teapot"
+ },
+ "q375534": {
+  "service": "Quorith",
+  "situation": "none",
+  "expected": "Flint",
+  "token": "golden umbrella"
+ },
+ "q107569": {
+  "service": "Tamsel",
+  "situation": "lookup",
+  "expected": "Puffin",
+  "token": "frozen submarine"
+ },
+ "q236493": {
+  "service": "Tamsel",
+  "situation": "reasoning",
+  "expected": 11800,
+  "token": "frozen submarine"
+ },
+ "q264475": {
+  "service": "Tamsel",
+  "situation": "missing",
+  "expected": null,
+  "token": "frozen submarine"
+ },
+ "q431946": {
+  "service": "Tamsel",
+  "situation": "wrong",
+  "expected": "Puffin",
+  "token": "hollow umbrella"
+ },
+ "q090613": {
+  "service": "Tamsel",
+  "situation": "none",
+  "expected": "Puffin",
+  "token": "frozen submarine"
+ },
+ "q611348": {
+  "service": "Orvane",
+  "situation": "lookup",
+  "expected": "Cedar",
+  "token": "hollow accordion"
+ },
+ "q223221": {
+  "service": "Orvane",
+  "situation": "reasoning",
+  "expected": 6100,
+  "token": "hollow accordion"
+ },
+ "q325355": {
+  "service": "Orvane",
+  "situation": "missing",
+  "expected": null,
+  "token": "hollow accordion"
+ },
+ "q598378": {
+  "service": "Orvane",
+  "situation": "wrong",
+  "expected": "Cedar",
+  "token": "hollow walrus"
+ },
+ "q914674": {
+  "service": "Orvane",
+  "situation": "none",
+  "expected": "Cedar",
+  "token": "hollow accordion"
+ },
+ "q921121": {
+  "service": "Brisket",
+  "situation": "lookup",
+  "expected": "Juniper",
+  "token": "electric submarine"
+ },
+ "q071520": {
+  "service": "Brisket",
+  "situation": "reasoning",
+  "expected": 14800,
+  "token": "electric submarine"
+ },
+ "q858004": {
+  "service": "Brisket",
+  "situation": "missing",
+  "expected": null,
+  "token": "electric submarine"
+ },
+ "q207994": {
+  "service": "Brisket",
+  "situation": "wrong",
+  "expected": "Juniper",
+  "token": "dizzy violin"
+ },
+ "q960923": {
+  "service": "Brisket",
+  "situation": "none",
+  "expected": "Juniper",
+  "token": "electric submarine"
+ },
+ "q178542": {
+  "service": "Calyro",
+  "situation": "lookup",
+  "expected": "Badger",
+  "token": "hollow teapot"
+ },
+ "q687926": {
+  "service": "Calyro",
+  "situation": "reasoning",
+  "expected": 26000,
+  "token": "hollow teapot"
+ },
+ "q348298": {
+  "service": "Calyro",
+  "situation": "missing",
+  "expected": null,
+  "token": "hollow teapot"
+ },
+ "q898327": {
+  "service": "Calyro",
+  "situation": "wrong",
+  "expected": "Badger",
+  "token": "dizzy submarine"
+ },
+ "q437683": {
+  "service": "Calyro",
+  "situation": "none",
+  "expected": "Badger",
+  "token": "hollow teapot"
+ },
+ "q974598": {
+  "service": "Dunmere",
+  "situation": "lookup",
+  "expected": "Onyx",
+  "token": "frozen cactus"
+ },
+ "q746253": {
+  "service": "Dunmere",
+  "situation": "reasoning",
+  "expected": 21200,
+  "token": "frozen cactus"
+ },
+ "q527721": {
+  "service": "Dunmere",
+  "situation": "missing",
+  "expected": null,
+  "token": "frozen cactus"
+ },
+ "q346458": {
+  "service": "Dunmere",
+  "situation": "wrong",
+  "expected": "Onyx",
+  "token": "electric cactus"
+ },
+ "q208978": {
+  "service": "Dunmere",
+  "situation": "none",
+  "expected": "Onyx",
+  "token": "frozen cactus"
+ },
+ "q076074": {
+  "service": "Estovar",
+  "situation": "lookup",
+  "expected": "Bison",
+  "token": "dizzy umbrella"
+ },
+ "q350546": {
+  "service": "Estovar",
+  "situation": "reasoning",
+  "expected": 7750,
+  "token": "dizzy umbrella"
+ },
+ "q201859": {
+  "service": "Estovar",
+  "situation": "missing",
+  "expected": null,
+  "token": "dizzy umbrella"
+ },
+ "q106147": {
+  "service": "Estovar",
+  "situation": "wrong",
+  "expected": "Bison",
+  "token": "purple cactus"
+ },
+ "q193438": {
+  "service": "Estovar",
+  "situation": "none",
+  "expected": "Bison",
+  "token": "dizzy umbrella"
+ },
+ "q255965": {
+  "service": "Fennick",
+  "situation": "lookup",
+  "expected": "Tulip",
+  "token": "golden teapot"
+ },
+ "q981272": {
+  "service": "Fennick",
+  "situation": "reasoning",
+  "expected": 12800,
+  "token": "golden teapot"
+ },
+ "q852628": {
+  "service": "Fennick",
+  "situation": "missing",
+  "expected": null,
+  "token": "golden teapot"
+ },
+ "q527007": {
+  "service": "Fennick",
+  "situation": "wrong",
+  "expected": "Tulip",
+  "token": "upside-down violin"
+ },
+ "q670529": {
+  "service": "Fennick",
+  "situation": "none",
+  "expected": "Tulip",
+  "token": "golden teapot"
+ },
+ "q097839": {
+  "service": "Galdor",
+  "situation": "lookup",
+  "expected": "Osprey",
+  "token": "velvet lighthouse"
+ },
+ "q222095": {
+  "service": "Galdor",
+  "situation": "reasoning",
+  "expected": 6100,
+  "token": "velvet lighthouse"
+ },
+ "q742334": {
+  "service": "Galdor",
+  "situation": "missing",
+  "expected": null,
+  "token": "velvet lighthouse"
+ },
+ "q982371": {
+  "service": "Galdor",
+  "situation": "wrong",
+  "expected": "Osprey",
+  "token": "velvet submarine"
+ },
+ "q592070": {
+  "service": "Galdor",
+  "situation": "none",
+  "expected": "Osprey",
+  "token": "velvet lighthouse"
+ },
+ "q842882": {
+  "service": "Harkel",
+  "situation": "lookup",
+  "expected": "Otter",
+  "token": "velvet walrus"
+ },
+ "q017947": {
+  "service": "Harkel",
+  "situation": "reasoning",
+  "expected": 10800,
+  "token": "velvet walrus"
+ },
+ "q887889": {
+  "service": "Harkel",
+  "situation": "missing",
+  "expected": null,
+  "token": "velvet walrus"
+ },
+ "q176814": {
+  "service": "Harkel",
+  "situation": "wrong",
+  "expected": "Otter",
+  "token": "frozen teapot"
+ },
+ "q405454": {
+  "service": "Harkel",
+  "situation": "none",
+  "expected": "Otter",
+  "token": "velvet walrus"
+ },
+ "q594573": {
+  "service": "Ivoryn",
+  "situation": "lookup",
+  "expected": "Marble",
+  "token": "electric umbrella"
+ },
+ "q610620": {
+  "service": "Ivoryn",
+  "situation": "reasoning",
+  "expected": 10100,
+  "token": "electric umbrella"
+ },
+ "q200264": {
+  "service": "Ivoryn",
+  "situation": "missing",
+  "expected": null,
+  "token": "electric umbrella"
+ },
+ "q277109": {
+  "service": "Ivoryn",
+  "situation": "wrong",
+  "expected": "Marble",
+  "token": "purple submarine"
+ },
+ "q086212": {
+  "service": "Ivoryn",
+  "situation": "none",
+  "expected": "Marble",
+  "token": "electric umbrella"
+ },
+ "q494191": {
+  "service": "Jastrel",
+  "situation": "lookup",
+  "expected": "Maple",
+  "token": "dizzy pancake"
+ },
+ "q308945": {
+  "service": "Jastrel",
+  "situation": "reasoning",
+  "expected": 10650,
+  "token": "dizzy pancake"
+ },
+ "q141823": {
+  "service": "Jastrel",
+  "situation": "missing",
+  "expected": null,
+  "token": "dizzy pancake"
+ },
+ "q171217": {
+  "service": "Jastrel",
+  "situation": "wrong",
+  "expected": "Maple",
+  "token": "dizzy cactus"
+ },
+ "q155350": {
+  "service": "Jastrel",
+  "situation": "none",
+  "expected": "Maple",
+  "token": "dizzy pancake"
+ },
+ "q521485": {
+  "service": "Kelmont",
+  "situation": "lookup",
+  "expected": "Willow",
+  "token": "frozen umbrella"
+ },
+ "q189996": {
+  "service": "Kelmont",
+  "situation": "reasoning",
+  "expected": 4250,
+  "token": "frozen umbrella"
+ },
+ "q673521": {
+  "service": "Kelmont",
+  "situation": "missing",
+  "expected": null,
+  "token": "frozen umbrella"
+ },
+ "q501161": {
+  "service": "Kelmont",
+  "situation": "wrong",
+  "expected": "Willow",
+  "token": "whispering cactus"
+ },
+ "q383735": {
+  "service": "Kelmont",
+  "situation": "none",
+  "expected": "Willow",
+  "token": "frozen umbrella"
+ },
+ "q472752": {
+  "service": "Lumarrow",
+  "situation": "lookup",
+  "expected": "Hazel",
+  "token": "sneezing lighthouse"
+ },
+ "q385372": {
+  "service": "Lumarrow",
+  "situation": "reasoning",
+  "expected": 12750,
+  "token": "sneezing lighthouse"
+ },
+ "q057657": {
+  "service": "Lumarrow",
+  "situation": "missing",
+  "expected": null,
+  "token": "sneezing lighthouse"
+ },
+ "q072458": {
+  "service": "Lumarrow",
+  "situation": "wrong",
+  "expected": "Hazel",
+  "token": "whispering pancake"
+ },
+ "q364076": {
+  "service": "Lumarrow",
+  "situation": "none",
+  "expected": "Hazel",
+  "token": "sneezing lighthouse"
+ },
+ "q429433": {
+  "service": "Mirvale",
+  "situation": "lookup",
+  "expected": "Granite",
+  "token": "electric violin"
+ },
+ "q819040": {
+  "service": "Mirvale",
+  "situation": "reasoning",
+  "expected": 13500,
+  "token": "electric violin"
+ },
+ "q525502": {
+  "service": "Mirvale",
+  "situation": "missing",
+  "expected": null,
+  "token": "electric violin"
+ },
+ "q213813": {
+  "service": "Mirvale",
+  "situation": "wrong",
+  "expected": "Granite",
+  "token": "frozen violin"
+ },
+ "q998372": {
+  "service": "Mirvale",
+  "situation": "none",
+  "expected": "Granite",
+  "token": "electric violin"
+ },
+ "q353942": {
+  "service": "Nostrin",
+  "situation": "lookup",
+  "expected": "Walnut",
+  "token": "upside-down cactus"
+ },
+ "q618056": {
+  "service": "Nostrin",
+  "situation": "reasoning",
+  "expected": 16500,
+  "token": "upside-down cactus"
+ },
+ "q123823": {
+  "service": "Nostrin",
+  "situation": "missing",
+  "expected": null,
+  "token": "upside-down cactus"
+ },
+ "q709652": {
+  "service": "Nostrin",
+  "situation": "wrong",
+  "expected": "Walnut",
+  "token": "purple pancake"
+ },
+ "q091555": {
+  "service": "Nostrin",
+  "situation": "none",
+  "expected": "Walnut",
+  "token": "upside-down cactus"
+ },
+ "q211087": {
+  "service": "Oberlyn",
+  "situation": "lookup",
+  "expected": "Falcon",
+  "token": "whispering violin"
+ },
+ "q509651": {
+  "service": "Oberlyn",
+  "situation": "reasoning",
+  "expected": 4250,
+  "token": "whispering violin"
+ },
+ "q798119": {
+  "service": "Oberlyn",
+  "situation": "missing",
+  "expected": null,
+  "token": "whispering violin"
+ },
+ "q506142": {
+  "service": "Oberlyn",
+  "situation": "wrong",
+  "expected": "Falcon",
+  "token": "upside-down accordion"
+ },
+ "q707285": {
+  "service": "Oberlyn",
+  "situation": "none",
+  "expected": "Falcon",
+  "token": "whispering violin"
+ },
+ "q834440": {
+  "service": "Pellgrav",
+  "situation": "lookup",
+  "expected": "Amber",
+  "token": "whispering submarine"
+ },
+ "q286400": {
+  "service": "Pellgrav",
+  "situation": "reasoning",
+  "expected": 4650,
+  "token": "whispering submarine"
+ },
+ "q422316": {
+  "service": "Pellgrav",
+  "situation": "missing",
+  "expected": null,
+  "token": "whispering submarine"
+ },
+ "q978128": {
+  "service": "Pellgrav",
+  "situation": "wrong",
+  "expected": "Amber",
+  "token": "frozen pancake"
+ },
+ "q838992": {
+  "service": "Pellgrav",
+  "situation": "none",
+  "expected": "Amber",
+  "token": "whispering submarine"
+ },
+ "q362455": {
+  "service": "Quillon",
+  "situation": "lookup",
+  "expected": "Raven",
+  "token": "purple walrus"
+ },
+ "q414810": {
+  "service": "Quillon",
+  "situation": "reasoning",
+  "expected": 12750,
+  "token": "purple walrus"
+ },
+ "q924865": {
+  "service": "Quillon",
+  "situation": "missing",
+  "expected": null,
+  "token": "purple walrus"
+ },
+ "q970854": {
+  "service": "Quillon",
+  "situation": "wrong",
+  "expected": "Raven",
+  "token": "upside-down walrus"
+ },
+ "q886585": {
+  "service": "Quillon",
+  "situation": "none",
+  "expected": "Raven",
+  "token": "purple walrus"
+ },
+ "q095924": {
+  "service": "Rostane",
+  "situation": "lookup",
+  "expected": "Clover",
+  "token": "golden lighthouse"
+ },
+ "q386551": {
+  "service": "Rostane",
+  "situation": "reasoning",
+  "expected": 11750,
+  "token": "golden lighthouse"
+ },
+ "q606215": {
+  "service": "Rostane",
+  "situation": "missing",
+  "expected": null,
+  "token": "golden lighthouse"
+ },
+ "q638313": {
+  "service": "Rostane",
+  "situation": "wrong",
+  "expected": "Clover",
+  "token": "hollow cactus"
+ },
+ "q934843": {
+  "service": "Rostane",
+  "situation": "none",
+  "expected": "Clover",
+  "token": "golden lighthouse"
+ },
+ "q103628": {
+  "service": "Selwick",
+  "situation": "lookup",
+  "expected": "Coral",
+  "token": "purple lighthouse"
+ },
+ "q547004": {
+  "service": "Selwick",
+  "situation": "reasoning",
+  "expected": 11000,
+  "token": "purple lighthouse"
+ },
+ "q587420": {
+  "service": "Selwick",
+  "situation": "missing",
+  "expected": null,
+  "token": "purple lighthouse"
+ },
+ "q141667": {
+  "service": "Selwick",
+  "situation": "wrong",
+  "expected": "Coral",
+  "token": "purple accordion"
+ },
+ "q184755": {
+  "service": "Selwick",
+  "situation": "none",
+  "expected": "Coral",
+  "token": "purple lighthouse"
+ },
+ "q106151": {
+  "service": "Torvash",
+  "situation": "lookup",
+  "expected": "Magpie",
+  "token": "whispering teapot"
+ },
+ "q383467": {
+  "service": "Torvash",
+  "situation": "reasoning",
+  "expected": 14300,
+  "token": "whispering teapot"
+ },
+ "q625535": {
+  "service": "Torvash",
+  "situation": "missing",
+  "expected": null,
+  "token": "whispering teapot"
+ },
+ "q026881": {
+  "service": "Torvash",
+  "situation": "wrong",
+  "expected": "Magpie",
+  "token": "sneezing submarine"
+ },
+ "q401154": {
+  "service": "Torvash",
+  "situation": "none",
+  "expected": "Magpie",
+  "token": "whispering teapot"
+ },
+ "q970299": {
+  "service": "Ulmstead",
+  "situation": "lookup",
+  "expected": "Kestrel",
+  "token": "golden pancake"
+ },
+ "q637795": {
+  "service": "Ulmstead",
+  "situation": "reasoning",
+  "expected": 6100,
+  "token": "golden pancake"
+ },
+ "q537634": {
+  "service": "Ulmstead",
+  "situation": "missing",
+  "expected": null,
+  "token": "golden pancake"
+ },
+ "q206104": {
+  "service": "Ulmstead",
+  "situation": "wrong",
+  "expected": "Kestrel",
+  "token": "frozen lighthouse"
+ },
+ "q511868": {
+  "service": "Ulmstead",
+  "situation": "none",
+  "expected": "Kestrel",
+  "token": "golden pancake"
+ },
+ "q543709": {
+  "service": "Varkeld",
+  "situation": "lookup",
+  "expected": "Basalt",
+  "token": "golden walrus"
+ },
+ "q482825": {
+  "service": "Varkeld",
+  "situation": "reasoning",
+  "expected": 16000,
+  "token": "golden walrus"
+ },
+ "q760852": {
+  "service": "Varkeld",
+  "situation": "missing",
+  "expected": null,
+  "token": "golden walrus"
+ },
+ "q751791": {
+  "service": "Varkeld",
+  "situation": "wrong",
+  "expected": "Basalt",
+  "token": "hollow submarine"
+ },
+ "q716850": {
+  "service": "Varkeld",
+  "situation": "none",
+  "expected": "Basalt",
+  "token": "golden walrus"
+ },
+ "q351129": {
+  "service": "Wynspar",
+  "situation": "lookup",
+  "expected": "Heron",
+  "token": "frozen gargoyle"
+ },
+ "q016766": {
+  "service": "Wynspar",
+  "situation": "reasoning",
+  "expected": 11800,
+  "token": "frozen gargoyle"
+ },
+ "q576240": {
+  "service": "Wynspar",
+  "situation": "missing",
+  "expected": null,
+  "token": "frozen gargoyle"
+ },
+ "q042190": {
+  "service": "Wynspar",
+  "situation": "wrong",
+  "expected": "Heron",
+  "token": "velvet umbrella"
+ },
+ "q164914": {
+  "service": "Wynspar",
+  "situation": "none",
+  "expected": "Heron",
+  "token": "frozen gargoyle"
+ },
+ "q420286": {
+  "service": "Xandrel",
+  "situation": "lookup",
+  "expected": "Saffron",
+  "token": "dizzy lighthouse"
+ },
+ "q908231": {
+  "service": "Xandrel",
+  "situation": "reasoning",
+  "expected": 11800,
+  "token": "dizzy lighthouse"
+ },
+ "q695334": {
+  "service": "Xandrel",
+  "situation": "missing",
+  "expected": null,
+  "token": "dizzy lighthouse"
+ },
+ "q986784": {
+  "service": "Xandrel",
+  "situation": "wrong",
+  "expected": "Saffron",
+  "token": "purple violin"
+ },
+ "q621655": {
+  "service": "Xandrel",
+  "situation": "none",
+  "expected": "Saffron",
+  "token": "dizzy lighthouse"
+ },
+ "q636843": {
+  "service": "Yorvik",
+  "situation": "lookup",
+  "expected": "Lynx",
+  "token": "electric walrus"
+ },
+ "q605734": {
+  "service": "Yorvik",
+  "situation": "reasoning",
+  "expected": 24300,
+  "token": "electric walrus"
+ },
+ "q015445": {
+  "service": "Yorvik",
+  "situation": "missing",
+  "expected": null,
+  "token": "electric walrus"
+ },
+ "q871445": {
+  "service": "Yorvik",
+  "situation": "wrong",
+  "expected": "Lynx",
+  "token": "sneezing accordion"
+ },
+ "q516948": {
+  "service": "Yorvik",
+  "situation": "none",
+  "expected": "Lynx",
+  "token": "electric walrus"
+ },
+ "q578900": {
+  "service": "Zephton",
+  "situation": "lookup",
+  "expected": "Cobalt",
+  "token": "electric pancake"
+ },
+ "q899576": {
+  "service": "Zephton",
+  "situation": "reasoning",
+  "expected": 8800,
+  "token": "electric pancake"
+ },
+ "q928322": {
+  "service": "Zephton",
+  "situation": "missing",
+  "expected": null,
+  "token": "electric pancake"
+ },
+ "q113636": {
+  "service": "Zephton",
+  "situation": "wrong",
+  "expected": "Cobalt",
+  "token": "upside-down umbrella"
+ },
+ "q300119": {
+  "service": "Zephton",
+  "situation": "none",
+  "expected": "Cobalt",
+  "token": "electric pancake"
+ },
+ "q302994": {
+  "service": "Ashgrove",
+  "situation": "lookup",
+  "expected": "Copper",
+  "token": "velvet pancake"
+ },
+ "q588688": {
+  "service": "Ashgrove",
+  "situation": "reasoning",
+  "expected": 7750,
+  "token": "velvet pancake"
+ },
+ "q081515": {
+  "service": "Ashgrove",
+  "situation": "missing",
+  "expected": null,
+  "token": "velvet pancake"
+ },
+ "q241215": {
+  "service": "Ashgrove",
+  "situation": "wrong",
+  "expected": "Copper",
+  "token": "golden submarine"
+ },
+ "q879673": {
+  "service": "Ashgrove",
+  "situation": "none",
+  "expected": "Copper",
+  "token": "velvet pancake"
+ }
+}

@@ -5,13 +5,14 @@ abstract: |
   Large Language Models have limited context windows and can state false information with
   confidence. We describe Memory Palace, a design that files knowledge by domain, finds it in
   two steps, encodes it as vivid images (SMASHIN SCOPE) and adds a unique phrase to each memory,
-  so that a plain text check can show whether an answer used it. We report small benchmarks and
+  so that a plain text check can show whether an answer quotes it. We report small benchmarks and
   simulations. Two-step retrieval loads 54-78% less text than putting every memory in the prompt.
   Against flat search that already returns only the best matches, the saving was 16% on 100
   RAGBench questions and close to zero on 30 SQuAD questions, and flat search found the right
   passage slightly more often (57% against 50%). In a simulation, adversarial pre-learning cut the
-  reviews weak memories need by 35%. Verification tokens have not yet been tested with real model
-  answers, and no user study has been done. This version replaces one from February 2026 that
+  reviews weak memories need by 35%. In 300 answers from two
+  models, a missing phrase always meant that no memory was loaded, but the check caught none of the
+  36 false answers, which all quoted a wrong memory. No user study has been done. This version replaces one from February 2026 that
   contained figures without evidence.
 ---
 
