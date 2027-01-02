@@ -62,7 +62,7 @@
     },
     "status": {
       "syntax": "/memory-palace status",
-      "description": "Show memory statistics with decay prediction",
+      "description": "Show memory statistics and reviews that are due",
       "handler": "commands/status.md"
     },
     "context": {

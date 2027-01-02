@@ -35,7 +35,7 @@ Before running a command, read its instructions in `commands/<command>.md` and f
 | `/memory-palace red-queen [strategy]` | **Test** yourself with adversarial recall |
 | `/memory-palace interview [topic] [duration]` | **Pressure test** with timed rapid-fire Q&A |
 | `/memory-palace recall [topic]` | **Walk through** palace to retrieve memories |
-| `/memory-palace status` | **Monitor** memory health and decay prediction |
+| `/memory-palace status` | **Monitor** weak spots and reviews that are due |
 
 ### Palace Management
 | Command | Description |
@@ -62,7 +62,7 @@ Before running a command, read its instructions in `commands/<command>.md` and f
 # 3. EVOLVE - Strengthen weak memories
 /memory-palace interview system-design 10min
 
-# 4. MONITOR - Check decay prediction
+# 4. MONITOR - See what is due for review
 /memory-palace status
 ```
 
@@ -142,7 +142,7 @@ The core of the skill. Without this, you're just storing notes.
 🔴 WEAK SPOT DETECTED
 ━━━━━━━━━━━━━━━━━━━━━
 Topic: Two-Phase Commit
-Confidence: 2/5 (68% → 43% in 3 days)
+Confidence: 2/5
 Anchor: "Tightrope walker with two clipboards"
 
 Question: What happens if the coordinator crashes 
@@ -200,7 +200,7 @@ addition vs. removal?
 ### Weekly Workflow
 1. **Monday:** `/memory-palace red-queen weak-spots` - Fix gaps
 2. **Wednesday:** `/memory-palace interview` - Pressure test
-3. **Friday:** `/memory-palace status` - Review decay predictions
+3. **Friday:** `/memory-palace status` - See what is due for review
 
 ### Critical Rules
 - **Check the name** - Before answering from a memory, run `scripts/check-name.js` (see `commands/recall.md`) and follow its warning

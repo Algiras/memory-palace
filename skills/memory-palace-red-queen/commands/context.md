@@ -90,7 +90,7 @@
       {
         "context": "project",
         "projectId": "a1b2c3d4",
-        "projectPath": "/Users/algimantask/projects/my-app",
+        "projectPath": "/Users/me/projects/my-app",
         "activePalace": null,
         "lastContextSwitch": "2026-02-01T10:30:00"
       }
@@ -170,7 +170,7 @@ When creating new palace in project context:
 ```
 > /memory-palace context project
 📁 Switched to PROJECT context
-🔍 Detected: /Users/algimantask/projects/nile-knowledge
+🔍 Detected: /Users/me/projects/nile-knowledge
 🆔 Project ID: a1b2c3d4
 📍 ~/memory/project/a1b2c3d4/
 📝 2 palaces available

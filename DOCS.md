@@ -96,7 +96,7 @@ Browse available skills at: [skills.sh](https://skills.sh/)
 | `/memory-palace tour` | Full walkthrough of current palace |
 | `/memory-palace red-queen [strategy]` | Run adversarial recall testing |
 | `/memory-palace interview [topic] [duration]` | Timed rapid-fire Q&A mode |
-| `/memory-palace status` | Show memory statistics with decay prediction |
+| `/memory-palace status` | Show memory statistics and reviews that are due |
 
 ## Quick Start
 
@@ -339,7 +339,6 @@ The skill automatically surfaces relevant memories when you discuss related topi
 ### Proactive Triggers
 - **Keyword Detection**: Mentioning "caching", "CAP theorem", "distributed" etc. triggers suggestions
 - **Weak Spot Alerts**: If a concept you mention is a weak spot, you'll be alerted
-- **Decay Warnings**: Memories predicted to decay below 60% get surfaced for review
 - **Code Context**: Working with Redis, Kafka, etc. surfaces related patterns
 
 ### Example Surfacing
@@ -360,7 +359,6 @@ Quick recall? /memory-palace recall caching
 - Maximum 3 suggestions per session
 - 30-minute cooldown between suggestions
 - Weak spots are always surfaced (highest priority)
-- Decaying memories get surfacing priority
 
 ### Disable Surfacing
 To disable proactive surfacing, edit `~/memory/global/context-triggers.json`:
