@@ -87,12 +87,13 @@ Browse available skills at: [skills.sh](https://skills.sh/)
 | `/memory-palace create <name> [theme]` | Create a new memory palace |
 | `/memory-palace store <topic>` | Store a memory in current palace |
 | `/memory-palace recall [topic]` | Walk through with semantic search |
-| `/memory-palace define <concept>` | Instant one-sentence lookup |
-| `/memory-palace navigate [destination]` | Cross-palace exploration with heat maps |
+| `/memory-palace define <concept>` | Short answer without a quiz |
+| `/memory-palace navigate [destination]` | Overview of palaces, weak spots and links |
+| `/memory-palace map [format]` | Draw the palace structure |
+| `/memory-palace context <global\|project>` | Switch between global and project memories |
 | `/memory-palace list` | Show all palaces |
 | `/memory-palace open <name>` | Set active palace |
 | `/memory-palace tour` | Full walkthrough of current palace |
-| `/memory-palace add-locus <name>` | Add a new location |
 | `/memory-palace red-queen [strategy]` | Run adversarial recall testing |
 | `/memory-palace interview [topic] [duration]` | Timed rapid-fire Q&A mode |
 | `/memory-palace status` | Show memory statistics with decay prediction |
@@ -406,23 +407,13 @@ Edit `~/memory/global/config.json`:
 
 ## Cross-Palace Navigation
 
-Explore your entire knowledge base with visual indicators:
+See what is stored, and where:
 
 ```
-> /memory-palace navigate --weak
-
-🔴 WEAK SPOT NAVIGATOR
-#1 ⚠️ Write-Behind Cache (68% → 43% in 3 days)
-#2 ⚠️ Two-Phase Commit (71% → 45% in 3 days)
-
-> /memory-palace navigate --heatmap
-
-🌡️ CONFIDENCE HEAT MAP
-95%+ ██████████████████████ 15 (16%)
-85%+ ████████████████████████████ 20 (22%)
-75%+ ██████████████████████████████████ 25 (27%)
-65%+ ████████████████████ 18 (19%)
-<65% ██████████████ 15 (16%)
+> /memory-palace navigate                       # all palaces and their loci
+> /memory-palace navigate caching               # one palace, locus or topic
+> /memory-palace navigate --weak                # memories with the lowest confidence
+> /memory-palace navigate --related "cap theorem"  # memories linked to a concept
 ```
 
 ## Best Practices
@@ -433,7 +424,7 @@ Explore your entire knowledge base with visual indicators:
 4. **Personalize**: More personal = stronger memory
 5. **All senses**: Sound, smell, texture, taste, not just visual
 6. **Trust the absurd**: Impossible images stick better
-7. **Use define for quick lookups**: `/memory-palace define cap` for instant recall
+7. **Use define for quick lookups**: `/memory-palace define cap`
 8. **Run interview mode regularly**: Practice under time pressure
 9. **Navigate weak spots**: `/memory-palace navigate --weak` to find gaps
 10. **Use semantic search**: Natural language queries find related concepts

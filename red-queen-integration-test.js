@@ -30,6 +30,18 @@ test('the installer copies every file of the skill and creates the memory folder
   assert.ok(fs.existsSync(path.join(home, 'memory/project')));
 });
 
+test('every listed command has instructions, and every instruction is listed', () => {
+  const files = fs.readdirSync(path.join(skill, 'commands')).map(f => path.basename(f, '.md')).sort();
+  const listed = new Set([...fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8').matchAll(/^\| `\/memory-palace ([a-z-]+)/gm)].map(m => m[1]));
+  assert.deepStrictEqual([...listed].sort(), files);
+  assert.deepStrictEqual(Object.keys(read(path.join(skill, 'claude-plugin.json')).commands).sort(), files);
+  for (const doc of ['README.md', 'DOCS.md', 'docs/src/pages/getting-started.html']) {
+    for (const [, name] of fs.readFileSync(path.join(__dirname, doc), 'utf8').matchAll(/\/memory-palace ([a-z][a-z-]*)/g)) {
+      assert.ok(files.includes(name), `${doc} mentions ${name}`);
+    }
+  }
+});
+
 test('the registry matches the palaces', () => {
   for (const entry of read(path.join(palaces, 'palace-registry.json')).palaces) {
     const { loci } = read(path.join(palaces, entry.file));

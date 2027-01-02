@@ -26,6 +26,8 @@ The Red Queen Protocol solves this with four specialized agents that continuousl
 
 ## Commands
 
+Before running a command, read its instructions in `commands/<command>.md` and follow them.
+
 ### Core Commands
 | Command | Description |
 |---------|-------------|
@@ -42,8 +44,10 @@ The Red Queen Protocol solves this with four specialized agents that continuousl
 | `/memory-palace open <name>` | Set active palace |
 | `/memory-palace list` | Show all palaces |
 | `/memory-palace tour` | Full walkthrough |
-| `/memory-palace navigate [destination]` | Cross-palace exploration |
-| `/memory-palace define <concept>` | Instant lookup |
+| `/memory-palace navigate [destination]` | Overview of palaces, weak spots and links |
+| `/memory-palace define <concept>` | Short answer without a quiz |
+| `/memory-palace map [format]` | Draw the palace structure |
+| `/memory-palace context <global\|project>` | Switch between global and project memories |
 
 ## Quick Start: Learn, Test, Evolve
 

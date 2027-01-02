@@ -73,7 +73,10 @@
    - Add short anchor to `meta-index.md`
    - Format: `- **<name>**: <theme> - <entrance anchor summary>`
 
-8. **Confirm Creation**
+8. **Make It Active**
+   - Save it as the active palace, as in step 3 of `open.md`
+
+9. **Confirm Creation**
    - Display palace summary
    - Show entrance anchor vividly
    - Suggest next: `/memory-palace store <topic>`

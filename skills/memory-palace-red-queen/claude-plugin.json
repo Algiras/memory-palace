@@ -2,7 +2,6 @@
   "name": "memory-palace-red-queen",
   "version": "1.0.0",
   "description": "Build and navigate hierarchical memory palaces using the method of loci with Red Queen adversarial evolution",
-
   "triggers": [
     "remember this",
     "memorize",
@@ -12,7 +11,6 @@
     "memory palace",
     "red queen"
   ],
-
   "commands": {
     "create": {
       "syntax": "/memory-palace create <name> [theme]",
@@ -38,7 +36,12 @@
       "syntax": "/memory-palace map [format]",
       "description": "Visualize palace structure",
       "handler": "commands/map.md",
-      "formats": ["ascii", "compact", "graph", "weak"]
+      "formats": [
+        "ascii",
+        "compact",
+        "graph",
+        "weak"
+      ]
     },
     "interview": {
       "syntax": "/memory-palace interview [topic] [duration]",
@@ -49,7 +52,13 @@
       "syntax": "/memory-palace red-queen [strategy]",
       "description": "Run adversarial recall testing",
       "handler": "commands/red-queen.md",
-      "strategies": ["random", "weak-spots", "depth-first", "cross-link", "adversarial"]
+      "strategies": [
+        "random",
+        "weak-spots",
+        "depth-first",
+        "cross-link",
+        "adversarial"
+      ]
     },
     "status": {
       "syntax": "/memory-palace status",
@@ -60,47 +69,89 @@
       "syntax": "/memory-palace context <global|project>",
       "description": "Switch memory context",
       "handler": "commands/context.md"
+    },
+    "open": {
+      "syntax": "/memory-palace open <name>",
+      "description": "Set the active palace",
+      "handler": "commands/open.md"
+    },
+    "tour": {
+      "syntax": "/memory-palace tour",
+      "description": "Walk through every locus of the active palace",
+      "handler": "commands/tour.md"
+    },
+    "navigate": {
+      "syntax": "/memory-palace navigate [destination]",
+      "description": "Overview of palaces, weak spots and links",
+      "handler": "commands/navigate.md"
+    },
+    "define": {
+      "syntax": "/memory-palace define <concept>",
+      "description": "Short answer about one concept, without a quiz",
+      "handler": "commands/define.md"
     }
   },
-
   "storage": {
     "root": "~/memory",
     "global": "~/memory/global",
     "projects": "~/memory/project",
     "config": "~/memory/config.json"
   },
-
   "subagents": {
     "examiner": {
       "model": "haiku",
       "description": "Generate challenging questions from memory palace",
       "prompt_template": "subagents/examiner.md",
-      "inputs": ["palace_json", "strategy", "focus_area", "weak_spots"],
-      "outputs": ["questions"]
+      "inputs": [
+        "palace_json",
+        "strategy",
+        "focus_area",
+        "weak_spots"
+      ],
+      "outputs": [
+        "questions"
+      ]
     },
     "learner": {
       "model": "haiku",
       "description": "Attempt blind recall from anchors only",
       "prompt_template": "subagents/learner.md",
-      "inputs": ["questions", "anchors"],
-      "outputs": ["answers", "confidence_ratings"]
+      "inputs": [
+        "questions",
+        "anchors"
+      ],
+      "outputs": [
+        "answers",
+        "confidence_ratings"
+      ]
     },
     "evaluator": {
       "model": "haiku",
       "description": "Score accuracy and identify gaps",
       "prompt_template": "subagents/evaluator.md",
-      "inputs": ["ground_truth", "learner_answers"],
-      "outputs": ["scores", "gaps", "priority_improvements"]
+      "inputs": [
+        "ground_truth",
+        "learner_answers"
+      ],
+      "outputs": [
+        "scores",
+        "gaps",
+        "priority_improvements"
+      ]
     },
     "evolver": {
       "model": "opus",
       "description": "Strengthen weak memories with vivid imagery",
       "prompt_template": "subagents/evolver.md",
-      "inputs": ["weak_memories", "gap_analysis"],
-      "outputs": ["enhanced_images"]
+      "inputs": [
+        "weak_memories",
+        "gap_analysis"
+      ],
+      "outputs": [
+        "enhanced_images"
+      ]
     }
   },
-
   "hooks": {
     "on_topic_mentioned": {
       "description": "When a topic with stored memories is discussed",
@@ -118,7 +169,6 @@
       "condition": "review_due"
     }
   },
-
   "files": {
     "skill": "SKILL.md",
     "readme": "README.md",
