@@ -11,7 +11,7 @@
 
 2. **Load Palace Context**
    - Detect context (global/project)
-   - Load active palace from registry
+   - Load the active palace (`activePalace` in `~/memory/config.json`, or in `currentContext` there)
    - Load `meta-index.md` for anchors
 
 3. **If Topic Specified**

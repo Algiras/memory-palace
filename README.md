@@ -116,8 +116,10 @@ Named after Lewis Carroll's famous quote, the Red Queen Protocol represents the 
 | `/memory-palace create <name>` | Create a new memory palace |
 | `/memory-palace store <topic>` | Store a memory in current palace |
 | `/memory-palace recall [topic]` | Walk through with semantic search |
-| `/memory-palace define <concept>` | Instant one-sentence lookup |
-| `/memory-palace navigate` | Cross-palace exploration with heat maps |
+| `/memory-palace define <concept>` | Short answer without a quiz |
+| `/memory-palace navigate` | Overview of palaces, weak spots and links |
+| `/memory-palace open <name>` | Set active palace |
+| `/memory-palace tour` | Walk through the whole palace |
 | `/memory-palace red-queen` | Run adversarial recall testing |
 | `/memory-palace interview` | Timed rapid-fire Q&A mode |
 | `/memory-palace status` | Show memory statistics |
