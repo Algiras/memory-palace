@@ -62,7 +62,7 @@
    
    📊 GLOBAL STATISTICS
    ━━━━━━━━━━━━━━━━━━━
-   Context: global (/Users/algimantask/Personal/memory-palace)
+   Context: global (~/memory/global)
    Total Palaces: 5
    Total Memories: 93
    Total Loci: 24

@@ -17,38 +17,38 @@
     "create": {
       "syntax": "/memory-palace create <name> [theme]",
       "description": "Create a new memory palace",
-      "handler": "commands/create.md"
+      "handler": "skills/memory-palace-red-queen/commands/create.md"
     },
     "store": {
       "syntax": "/memory-palace store <topic>",
       "description": "Store a memory in current palace",
-      "handler": "commands/store.md"
+      "handler": "skills/memory-palace-red-queen/commands/store.md"
     },
     "recall": {
       "syntax": "/memory-palace recall [topic]",
       "description": "Walk through to recall memories",
-      "handler": "commands/recall.md"
+      "handler": "skills/memory-palace-red-queen/commands/recall.md"
     },
     "list": {
       "syntax": "/memory-palace list",
       "description": "Show all palaces",
-      "handler": "commands/list.md"
+      "handler": "skills/memory-palace-red-queen/commands/list.md"
     },
     "red-queen": {
       "syntax": "/memory-palace red-queen [strategy]",
       "description": "Run adversarial recall testing",
-      "handler": "commands/red-queen.md",
+      "handler": "skills/memory-palace-red-queen/commands/red-queen.md",
       "strategies": ["random", "weak-spots", "depth-first", "cross-link", "adversarial"]
     },
     "status": {
       "syntax": "/memory-palace status",
       "description": "Show memory statistics",
-      "handler": "commands/status.md"
+      "handler": "skills/memory-palace-red-queen/commands/status.md"
     },
     "context": {
       "syntax": "/memory-palace context <global|project>",
       "description": "Switch memory context",
-      "handler": "commands/context.md"
+      "handler": "skills/memory-palace-red-queen/commands/context.md"
     }
   },
 

@@ -35,6 +35,7 @@ test('every listed command has instructions, and every instruction is listed', (
   const listed = new Set([...fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8').matchAll(/^\| `\/memory-palace ([a-z-]+)/gm)].map(m => m[1]));
   assert.deepStrictEqual([...listed].sort(), files);
   assert.deepStrictEqual(Object.keys(read(path.join(skill, 'claude-plugin.json')).commands).sort(), files);
+  for (const { handler } of Object.values(read(path.join(__dirname, 'claude-plugin.json')).commands)) assert.ok(fs.existsSync(path.join(__dirname, handler)), handler);
   for (const doc of ['README.md', 'DOCS.md', 'docs/src/pages/getting-started.html']) {
     for (const [, name] of fs.readFileSync(path.join(__dirname, doc), 'utf8').matchAll(/\/memory-palace ([a-z][a-z-]*)/g)) {
       assert.ok(files.includes(name), `${doc} mentions ${name}`);
